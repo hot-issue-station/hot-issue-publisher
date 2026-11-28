@@ -1,50 +1,53 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-11-28T22:58+09:00",
+ "checkedAt": "2026-11-29T02:48+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "j3LgR6hsgPk",
    "title": "병권 씨 7만 원 보내셨죠",
-   "views": 1300,
-   "viewsText": "조회수 1.3천회",
+   "views": 1700,
+   "viewsText": "조회수 1.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 400
   },
   {
    "id": "H0oMRvG24ME",
    "title": "꼰대 vs 조언",
-   "views": 785,
-   "viewsText": "조회수 785회",
+   "views": 1100,
+   "viewsText": "조회수 1.1천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 315
   },
   {
    "id": "PCy26LeGIOw",
    "title": "전 세계에서 불러주는 아주 최고의 사람이 됐다가 간경화 걸려서 가라",
-   "views": 1900,
-   "viewsText": "조회수 1.9천회",
+   "views": 2500,
+   "viewsText": "조회수 2.5천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 600
   },
   {
    "id": "4_31Lr1PZEQ",
    "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 3800,
-   "viewsText": "조회수 3.8천회",
+   "views": 4300,
+   "viewsText": "조회수 4.3천회",
    "published": "",
    "kind": "short",
-   "gain": 1600
+   "gain": 500
   },
   {
    "id": "kRlR1YYaf58",
    "title": "나도 말 좀 하자",
-   "views": 2100,
-   "viewsText": "조회수 2.1천회",
+   "views": 2200,
+   "viewsText": "조회수 2.2천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 100
   },
   {
    "id": "wEyblYB8_5k",
@@ -53,7 +56,7 @@
    "viewsText": "조회수 1.3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "ClbUf7jM_iM",
@@ -62,7 +65,7 @@
    "viewsText": "조회수 2.2천회",
    "published": "",
    "kind": "short",
-   "gain": 400
+   "gain": 0
   },
   {
    "id": "CyLfcNbzsgM",
@@ -71,16 +74,16 @@
    "viewsText": "조회수 3.1천회",
    "published": "",
    "kind": "short",
-   "gain": 400
+   "gain": 0
   },
   {
    "id": "uwZKTkvHgWo",
    "title": "일본 의료계도 한국화 되고 있다고? #일본 #shorts #스브스뉴스",
-   "views": 5000,
-   "viewsText": "조회수 5천회",
+   "views": 5100,
+   "viewsText": "조회수 5.1천회",
    "published": "",
    "kind": "short",
-   "gain": 500
+   "gain": 100
   },
   {
    "id": "Idxf2CIVpa4",
@@ -89,7 +92,7 @@
    "viewsText": "조회수 3.2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "QrEi5mDqnkY",
@@ -98,7 +101,7 @@
    "viewsText": "조회수 4.4천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "HimIuWwzJnE",
@@ -107,7 +110,7 @@
    "viewsText": "조회수 1.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "RhPkw9_bvEo",
@@ -116,7 +119,7 @@
    "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "BM6xiPxwNxo",
@@ -125,7 +128,7 @@
    "viewsText": "조회수 2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "yb3X_ux-TRM",
@@ -134,34 +137,34 @@
    "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
-   "gain": 4200
+   "gain": 0
   },
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 2900,
-   "viewsText": "조회수 2.9천회",
+   "views": 3500,
+   "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 400
+   "gain": 600
   },
   {
    "id": "NjXfRwPyMdw",
    "title": "꽉 묶인 봉지에 버려진 눈도 못 뜬 새끼 고양이들 #고양이 #shorts #스브스뉴스",
-   "views": 8700,
-   "viewsText": "조회수 8.7천회",
+   "views": 8800,
+   "viewsText": "조회수 8.8천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "8t6NG9_Tjt4",
    "title": "수능 날 화장실 휴지통에서 발견된 ‘휴지 뭉치’의 정체 #수능 #shorts #스브스뉴스",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
+   "views": 13000,
+   "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "JQgsnxMvNZo",
@@ -175,11 +178,11 @@
   {
    "id": "8yMt7MH2C6o",
    "title": "술자리에서 나르시시스트가 위험한 이유",
-   "views": 6400,
-   "viewsText": "조회수 6.4천회",
+   "views": 6600,
+   "viewsText": "조회수 6.6천회",
    "published": "",
    "kind": "short",
-   "gain": 600
+   "gain": 200
   },
   {
    "id": "27P_Z6WStxE",
@@ -197,7 +200,7 @@
    "viewsText": "조회수 9천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 0
   },
   {
    "id": "PcOWHA81IJY",
@@ -229,11 +232,11 @@
   {
    "id": "ZhLZHImIb1E",
    "title": "추억의 드라마 속 ‘그곳’으로 직접 떠날 수 있는 핫플 여행지  #shorts / 스브스뉴스",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
+   "views": 13000,
+   "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "JOYjvxU9AMs",
@@ -269,7 +272,7 @@
    "viewsText": "조회수 6.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "vDHKpDygPZY",
