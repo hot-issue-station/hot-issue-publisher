@@ -1,44 +1,44 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-11-29T02:48+09:00",
+ "checkedAt": "2026-11-29T05:31+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "j3LgR6hsgPk",
    "title": "병권 씨 7만 원 보내셨죠",
-   "views": 1700,
-   "viewsText": "조회수 1.7천회",
+   "views": 1800,
+   "viewsText": "조회수 1.8천회",
    "published": "",
    "kind": "short",
-   "gain": 400
+   "gain": 100
   },
   {
    "id": "H0oMRvG24ME",
    "title": "꼰대 vs 조언",
-   "views": 1100,
-   "viewsText": "조회수 1.1천회",
+   "views": 1200,
+   "viewsText": "조회수 1.2천회",
    "published": "",
    "kind": "short",
-   "gain": 315
+   "gain": 100
   },
   {
    "id": "PCy26LeGIOw",
    "title": "전 세계에서 불러주는 아주 최고의 사람이 됐다가 간경화 걸려서 가라",
-   "views": 2500,
-   "viewsText": "조회수 2.5천회",
+   "views": 2800,
+   "viewsText": "조회수 2.8천회",
    "published": "",
    "kind": "short",
-   "gain": 600
+   "gain": 300
   },
   {
    "id": "4_31Lr1PZEQ",
    "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 4300,
-   "viewsText": "조회수 4.3천회",
+   "views": 4500,
+   "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 500
+   "gain": 200
   },
   {
    "id": "kRlR1YYaf58",
@@ -47,7 +47,7 @@
    "viewsText": "조회수 2.2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "wEyblYB8_5k",
@@ -61,11 +61,11 @@
   {
    "id": "ClbUf7jM_iM",
    "title": "훠궈에 지 국물 내 국물이 어딨어",
-   "views": 2200,
-   "viewsText": "조회수 2.2천회",
+   "views": 2300,
+   "viewsText": "조회수 2.3천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "CyLfcNbzsgM",
@@ -83,7 +83,7 @@
    "viewsText": "조회수 5.1천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "Idxf2CIVpa4",
@@ -97,11 +97,11 @@
   {
    "id": "QrEi5mDqnkY",
    "title": "이번 겨울에 스키장 가실 건가요? #스키장 #shorts #스브스뉴스",
-   "views": 4400,
-   "viewsText": "조회수 4.4천회",
+   "views": 4500,
+   "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "HimIuWwzJnE",
@@ -142,11 +142,11 @@
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 3500,
-   "viewsText": "조회수 3.5천회",
+   "views": 4200,
+   "viewsText": "조회수 4.2천회",
    "published": "",
    "kind": "short",
-   "gain": 600
+   "gain": 700
   },
   {
    "id": "NjXfRwPyMdw",
@@ -155,7 +155,7 @@
    "viewsText": "조회수 8.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "8t6NG9_Tjt4",
@@ -164,7 +164,7 @@
    "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "JQgsnxMvNZo",
@@ -178,11 +178,11 @@
   {
    "id": "8yMt7MH2C6o",
    "title": "술자리에서 나르시시스트가 위험한 이유",
-   "views": 6600,
-   "viewsText": "조회수 6.6천회",
+   "views": 6700,
+   "viewsText": "조회수 6.7천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "27P_Z6WStxE",
@@ -205,11 +205,11 @@
   {
    "id": "PcOWHA81IJY",
    "title": "글로벌 인재와 기업이 만났다? 외국인취업채용박람회 후기 #취업 #shorts #스브스뉴스",
-   "views": 6000,
-   "viewsText": "조회수 6천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 4000
   },
   {
    "id": "z4Iick_S-fY",
@@ -232,8 +232,8 @@
   {
    "id": "ZhLZHImIb1E",
    "title": "추억의 드라마 속 ‘그곳’으로 직접 떠날 수 있는 핫플 여행지  #shorts / 스브스뉴스",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
+   "views": 14000,
+   "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short",
    "gain": 1000
