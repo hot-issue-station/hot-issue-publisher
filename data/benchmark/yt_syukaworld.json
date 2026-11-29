@@ -3,20 +3,33 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-11-29T12:28+09:00",
+ "checkedAt": "2026-11-29T23:00+09:00",
  "videos": [
+  {
+   "id": "XsE_CO2EuPQ",
+   "title": "골드만삭스 출신 ETF 대표 \"반도체는 이미 너무 붐빈다\"",
+   "published": "2026-11-29T10:23:01+00:00",
+   "url": "https://www.youtube.com/watch?v=XsE_CO2EuPQ",
+   "shorts": false,
+   "views": 52599,
+   "likes": 509,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 143011.5,
+   "multiple": 0.4
+  },
   {
    "id": "Dw2OJPvt3co",
    "title": "돈 못 벌 팔자 바꿀 수 있는 방법",
    "published": "2026-11-29T02:38:26+00:00",
    "url": "https://www.youtube.com/shorts/Dw2OJPvt3co",
    "shorts": true,
-   "views": 3402,
-   "likes": 88,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 122130,
-   "multiple": 0.0
+   "views": 43470,
+   "likes": 455,
+   "viewsGain": 40068,
+   "isNew": false,
+   "median": 133046,
+   "multiple": 0.3
   },
   {
    "id": "utFDHSWfDLg",
@@ -24,12 +37,12 @@
    "published": "2026-11-29T02:37:32+00:00",
    "url": "https://www.youtube.com/shorts/utFDHSWfDLg",
    "shorts": true,
-   "views": 5083,
-   "likes": 115,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 122130,
-   "multiple": 0.0
+   "views": 57685,
+   "likes": 595,
+   "viewsGain": 52602,
+   "isNew": false,
+   "median": 133046,
+   "multiple": 0.4
   },
   {
    "id": "AAB_D0LQoVs",
@@ -37,12 +50,12 @@
    "published": "2026-11-28T09:00:38+00:00",
    "url": "https://www.youtube.com/watch?v=AAB_D0LQoVs",
    "shorts": false,
-   "views": 157382,
-   "likes": 1336,
-   "viewsGain": 25446,
+   "views": 213054,
+   "likes": 1573,
+   "viewsGain": 55672,
    "isNew": false,
-   "median": 148593.5,
-   "multiple": 1.1
+   "median": 143011.5,
+   "multiple": 1.5
   },
   {
    "id": "yqPEhob6ryE",
@@ -50,25 +63,25 @@
    "published": "2026-11-28T08:01:11+00:00",
    "url": "https://www.youtube.com/shorts/yqPEhob6ryE",
    "shorts": true,
-   "views": 122130,
-   "likes": 753,
-   "viewsGain": 8135,
+   "views": 133046,
+   "likes": 793,
+   "viewsGain": 10916,
    "isNew": false,
-   "median": 122130,
+   "median": 133046,
    "multiple": 1.0
   },
   {
    "id": "ovUPoUQcA8U",
-   "title": "한 달에 AI 비용 얼마나 써요?",
+   "title": "AI 회사들은 돈을 얼마나 벌고 있을까?",
    "published": "2026-11-28T04:00:32+00:00",
    "url": "https://www.youtube.com/watch?v=ovUPoUQcA8U",
    "shorts": false,
-   "views": 114174,
-   "likes": 615,
-   "viewsGain": 10301,
+   "views": 138325,
+   "likes": 698,
+   "viewsGain": 24151,
    "isNew": false,
-   "median": 148593.5,
-   "multiple": 0.8
+   "median": 143011.5,
+   "multiple": 1.0
   },
   {
    "id": "2GM7yzsyQyE",
@@ -76,11 +89,11 @@
    "published": "2026-11-28T01:39:00+00:00",
    "url": "https://www.youtube.com/shorts/2GM7yzsyQyE",
    "shorts": true,
-   "views": 28295,
-   "likes": 297,
-   "viewsGain": 1153,
+   "views": 29681,
+   "likes": 302,
+   "viewsGain": 1386,
    "isNew": false,
-   "median": 122130,
+   "median": 133046,
    "multiple": 0.2
   },
   {
@@ -89,12 +102,12 @@
    "published": "2026-11-27T08:00:07+00:00",
    "url": "https://www.youtube.com/shorts/13Xil66kz_c",
    "shorts": true,
-   "views": 160098,
-   "likes": 2585,
-   "viewsGain": 2380,
+   "views": 164443,
+   "likes": 2631,
+   "viewsGain": 4345,
    "isNew": false,
-   "median": 122130,
-   "multiple": 1.3
+   "median": 133046,
+   "multiple": 1.2
   },
   {
    "id": "UL0jvyJ8oQw",
@@ -102,11 +115,11 @@
    "published": "2026-11-27T06:47:50+00:00",
    "url": "https://www.youtube.com/watch?v=UL0jvyJ8oQw",
    "shorts": false,
-   "views": 118921,
-   "likes": 614,
-   "viewsGain": 814,
+   "views": 120655,
+   "likes": 621,
+   "viewsGain": 1734,
    "isNew": false,
-   "median": 148593.5,
+   "median": 143011.5,
    "multiple": 0.8
   },
   {
@@ -115,12 +128,12 @@
    "published": "2026-11-27T02:52:59+00:00",
    "url": "https://www.youtube.com/shorts/bAAg3rlE7mI",
    "shorts": true,
-   "views": 68692,
-   "likes": 593,
-   "viewsGain": 1082,
+   "views": 70124,
+   "likes": 602,
+   "viewsGain": 1432,
    "isNew": false,
-   "median": 122130,
-   "multiple": 0.6
+   "median": 133046,
+   "multiple": 0.5
   },
   {
    "id": "7LtVUPQK5cQ",
@@ -128,11 +141,11 @@
    "published": "2026-11-27T02:43:41+00:00",
    "url": "https://www.youtube.com/shorts/7LtVUPQK5cQ",
    "shorts": true,
-   "views": 137888,
-   "likes": 855,
-   "viewsGain": 1521,
+   "views": 140331,
+   "likes": 863,
+   "viewsGain": 2443,
    "isNew": false,
-   "median": 122130,
+   "median": 133046,
    "multiple": 1.1
   },
   {
@@ -141,11 +154,11 @@
    "published": "2026-11-26T06:35:34+00:00",
    "url": "https://www.youtube.com/watch?v=LPDBEZVXd8k",
    "shorts": false,
-   "views": 146875,
-   "likes": 942,
-   "viewsGain": -35,
+   "views": 147698,
+   "likes": 944,
+   "viewsGain": 823,
    "isNew": false,
-   "median": 148593.5,
+   "median": 143011.5,
    "multiple": 1.0
   },
   {
@@ -154,12 +167,12 @@
    "published": "2026-11-26T03:04:44+00:00",
    "url": "https://www.youtube.com/shorts/m448Hr6RbpE",
    "shorts": true,
-   "views": 267824,
-   "likes": 1346,
-   "viewsGain": 1647,
+   "views": 273527,
+   "likes": 1376,
+   "viewsGain": 5703,
    "isNew": false,
-   "median": 122130,
-   "multiple": 2.2
+   "median": 133046,
+   "multiple": 2.1
   },
   {
    "id": "da6VbUcLKjY",
@@ -167,12 +180,12 @@
    "published": "2026-11-25T11:47:27+00:00",
    "url": "https://www.youtube.com/watch?v=da6VbUcLKjY",
    "shorts": false,
-   "views": 150312,
-   "likes": 1013,
-   "viewsGain": 561,
+   "views": 152036,
+   "likes": 1019,
+   "viewsGain": 1724,
    "isNew": false,
-   "median": 148593.5,
-   "multiple": 1.0
+   "median": 143011.5,
+   "multiple": 1.1
   },
   {
    "id": "CiQuUgrJOvY",
@@ -180,33 +193,20 @@
    "published": "2026-11-25T09:00:08+00:00",
    "url": "https://www.youtube.com/shorts/CiQuUgrJOvY",
    "shorts": true,
-   "views": 167435,
-   "likes": 1204,
-   "viewsGain": 3742,
+   "views": 175380,
+   "likes": 1274,
+   "viewsGain": 7945,
    "isNew": false,
-   "median": 122130,
-   "multiple": 1.4
-  },
-  {
-   "id": "g_IDje5CpGQ",
-   "title": "주식은 팔자다. 그러니까 다 팔자(?)",
-   "published": "2026-11-25T08:48:21+00:00",
-   "url": "https://www.youtube.com/watch?v=g_IDje5CpGQ",
-   "shorts": false,
-   "views": 251110,
-   "likes": 1388,
-   "viewsGain": 4361,
-   "isNew": false,
-   "median": 148593.5,
-   "multiple": 1.7
+   "median": 133046,
+   "multiple": 1.3
   }
  ],
  "viral": [
   {
    "title": "시장이 맞고 내가 틀렸다",
    "url": "https://www.youtube.com/shorts/m448Hr6RbpE",
-   "views": 267824,
-   "multiple": 2.2,
+   "views": 273527,
+   "multiple": 2.1,
    "shorts": true
   }
  ]

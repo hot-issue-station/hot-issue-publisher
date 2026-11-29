@@ -1,7 +1,7 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-11-29T12:28+09:00",
+ "checkedAt": "2026-11-29T22:59+09:00",
  "subscribers": "246만",
  "videos": [
   {
@@ -11,16 +11,16 @@
    "viewsText": "조회수 147만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "kfK-LENbEUo",
    "title": "정작가의 컴백을 축하합니다",
-   "views": 1940000,
-   "viewsText": "조회수 194만회",
+   "views": 1950000,
+   "viewsText": "조회수 195만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "DKDmFgXzxs8",
@@ -52,11 +52,11 @@
   {
    "id": "xCvbDeMKm3E",
    "title": "두 번째 급습",
-   "views": 6340000,
-   "viewsText": "조회수 634만회",
+   "views": 6350000,
+   "viewsText": "조회수 635만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "GsYq_ouLAMQ",
@@ -101,7 +101,7 @@
    "viewsText": "조회수 337만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "o-B0F16GwL0",
@@ -110,7 +110,7 @@
    "viewsText": "조회수 1388만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "gNJrbCSN2TM",
@@ -268,11 +268,11 @@
   {
    "id": "ORksT1QDf3k",
    "title": "화난 갸루",
-   "views": 7570000,
-   "viewsText": "조회수 757만회",
+   "views": 7580000,
+   "viewsText": "조회수 758만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "6cPEEeEAKiM",
@@ -286,11 +286,11 @@
   {
    "id": "OmjUI2EQiPw",
    "title": "학창시절 인기",
-   "views": 1340000,
-   "viewsText": "조회수 134만회",
+   "views": 1350000,
+   "viewsText": "조회수 135만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "XJQMnwcMvcw",
@@ -313,11 +313,11 @@
   {
    "id": "nHY4EK0kVH0",
    "title": "저한테 왜 그러시는 거예요",
-   "views": 6980000,
-   "viewsText": "조회수 698만회",
+   "views": 6990000,
+   "viewsText": "조회수 699만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "hrFWuCyHXpY",
@@ -358,11 +358,11 @@
   {
    "id": "IQ4MGDgdr5I",
    "title": "뒤올",
-   "views": 2500000,
-   "viewsText": "조회수 250만회",
+   "views": 2510000,
+   "viewsText": "조회수 251만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   }
  ]
 }

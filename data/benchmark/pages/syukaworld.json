@@ -1,17 +1,17 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-11-29T12:28+09:00",
+ "checkedAt": "2026-11-29T22:59+09:00",
  "subscribers": "374만",
  "videos": [
   {
    "id": "F67XTSCwwQE",
    "title": "감히 황제 자리를 탐한 자",
-   "views": 550000,
-   "viewsText": "조회수 55만회",
+   "views": 570000,
+   "viewsText": "조회수 57만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 20000
   },
   {
    "id": "7RK0-KngzOo",
@@ -313,11 +313,11 @@
   {
    "id": "ZhA3YmvkSI0",
    "title": "수많은 개미들을 울린 코스피 레전드 무빙",
-   "views": 840000,
-   "viewsText": "조회수 84만회",
+   "views": 850000,
+   "viewsText": "조회수 85만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7EuhhqsuuRg",
