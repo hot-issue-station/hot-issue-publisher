@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-11-29T23:00+09:00",
+ "checkedAt": "2026-11-30T03:15+09:00",
  "videos": [
   {
    "id": "hXzmW7QJ6O8",
@@ -11,11 +11,11 @@
    "published": "2026-11-28T04:00:09+00:00",
    "url": "https://www.youtube.com/shorts/hXzmW7QJ6O8",
    "shorts": true,
-   "views": 4165,
-   "likes": 12,
-   "viewsGain": 1341,
+   "views": 4478,
+   "likes": 14,
+   "viewsGain": 313,
    "isNew": false,
-   "median": 6721,
+   "median": 6993,
    "multiple": 0.6
   },
   {
@@ -24,11 +24,11 @@
    "published": "2026-11-28T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/hpYeFzB7Weg",
    "shorts": true,
-   "views": 5364,
-   "likes": 42,
-   "viewsGain": 1287,
+   "views": 5934,
+   "likes": 44,
+   "viewsGain": 570,
    "isNew": false,
-   "median": 6721,
+   "median": 6993,
    "multiple": 0.8
   },
   {
@@ -37,12 +37,12 @@
    "published": "2026-11-27T23:00:04+00:00",
    "url": "https://www.youtube.com/shorts/qCt7ThVG1N0",
    "shorts": true,
-   "views": 22497,
-   "likes": 168,
-   "viewsGain": 1647,
+   "views": 23673,
+   "likes": 178,
+   "viewsGain": 1176,
    "isNew": false,
-   "median": 6721,
-   "multiple": 3.3
+   "median": 6993,
+   "multiple": 3.4
   },
   {
    "id": "LHqM_I-eIRw",
@@ -50,11 +50,11 @@
    "published": "2026-11-27T09:58:23+00:00",
    "url": "https://www.youtube.com/watch?v=LHqM_I-eIRw",
    "shorts": false,
-   "views": 49252,
+   "views": 50350,
    "likes": 213,
-   "viewsGain": 3049,
+   "viewsGain": 1098,
    "isNew": false,
-   "median": 85850.5,
+   "median": 87397.5,
    "multiple": 0.6
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-11-27T08:30:16+00:00",
    "url": "https://www.youtube.com/watch?v=cULsTY9GBuo",
    "shorts": false,
-   "views": 56004,
-   "likes": 208,
-   "viewsGain": 2748,
+   "views": 56883,
+   "likes": 210,
+   "viewsGain": 879,
    "isNew": false,
-   "median": 85850.5,
+   "median": 87397.5,
    "multiple": 0.7
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-11-27T04:00:25+00:00",
    "url": "https://www.youtube.com/shorts/UzczY-i4a8g",
    "shorts": true,
-   "views": 4897,
-   "likes": 21,
-   "viewsGain": 265,
+   "views": 5111,
+   "likes": 23,
+   "viewsGain": 214,
    "isNew": false,
-   "median": 6721,
+   "median": 6993,
    "multiple": 0.7
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-11-26T23:00:05+00:00",
    "url": "https://www.youtube.com/shorts/pC8PrVAycNI",
    "shorts": true,
-   "views": 6721,
-   "likes": 85,
-   "viewsGain": 604,
+   "views": 6993,
+   "likes": 87,
+   "viewsGain": 272,
    "isNew": false,
-   "median": 6721,
+   "median": 6993,
    "multiple": 1.0
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-11-26T09:02:24+00:00",
    "url": "https://www.youtube.com/watch?v=bR1nz9XoLx0",
    "shorts": false,
-   "views": 68592,
-   "likes": 370,
-   "viewsGain": 6362,
+   "views": 70177,
+   "likes": 372,
+   "viewsGain": 1585,
    "isNew": false,
-   "median": 85850.5,
+   "median": 87397.5,
    "multiple": 0.8
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-11-26T08:30:29+00:00",
    "url": "https://www.youtube.com/watch?v=J1S0EHHCCHY",
    "shorts": false,
-   "views": 103109,
-   "likes": 390,
-   "viewsGain": 7215,
+   "views": 104618,
+   "likes": 393,
+   "viewsGain": 1509,
    "isNew": false,
-   "median": 85850.5,
+   "median": 87397.5,
    "multiple": 1.2
   },
   {
@@ -128,12 +128,12 @@
    "published": "2026-11-25T23:00:31+00:00",
    "url": "https://www.youtube.com/shorts/7lymCCg10U4",
    "shorts": true,
-   "views": 9220,
-   "likes": 151,
-   "viewsGain": 449,
+   "views": 9365,
+   "likes": 154,
+   "viewsGain": 145,
    "isNew": false,
-   "median": 6721,
-   "multiple": 1.4
+   "median": 6993,
+   "multiple": 1.3
   },
   {
    "id": "X9sD3AwspQ4",
@@ -141,12 +141,12 @@
    "published": "2026-11-25T09:53:44+00:00",
    "url": "https://www.youtube.com/watch?v=X9sD3AwspQ4",
    "shorts": false,
-   "views": 64415,
+   "views": 64659,
    "likes": 315,
-   "viewsGain": 843,
+   "viewsGain": 244,
    "isNew": false,
-   "median": 85850.5,
-   "multiple": 0.8
+   "median": 87397.5,
+   "multiple": 0.7
   },
   {
    "id": "YMBbQzpjexg",
@@ -154,11 +154,11 @@
    "published": "2026-11-25T09:00:14+00:00",
    "url": "https://www.youtube.com/watch?v=YMBbQzpjexg",
    "shorts": false,
-   "views": 258724,
-   "likes": 838,
-   "viewsGain": 3938,
+   "views": 260298,
+   "likes": 840,
+   "viewsGain": 1574,
    "isNew": false,
-   "median": 85850.5,
+   "median": 87397.5,
    "multiple": 3.0
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-11-25T08:30:14+00:00",
    "url": "https://www.youtube.com/watch?v=Nn_kaMW9nkY",
    "shorts": false,
-   "views": 193017,
-   "likes": 939,
-   "viewsGain": 4785,
+   "views": 195404,
+   "likes": 936,
+   "viewsGain": 2387,
    "isNew": false,
-   "median": 85850.5,
+   "median": 87397.5,
    "multiple": 2.2
   },
   {
@@ -180,12 +180,12 @@
    "published": "2026-11-25T03:00:29+00:00",
    "url": "https://www.youtube.com/shorts/CnZGi2F1T3M",
    "shorts": true,
-   "views": 18823,
-   "likes": 115,
-   "viewsGain": 150,
+   "views": 18893,
+   "likes": 116,
+   "viewsGain": 70,
    "isNew": false,
-   "median": 6721,
-   "multiple": 2.8
+   "median": 6993,
+   "multiple": 2.7
   },
   {
    "id": "ur4wbtV0nt4",
@@ -193,48 +193,48 @@
    "published": "2026-11-24T09:54:19+00:00",
    "url": "https://www.youtube.com/watch?v=ur4wbtV0nt4",
    "shorts": false,
-   "views": 177960,
-   "likes": 926,
-   "viewsGain": 1209,
+   "views": 178318,
+   "likes": 924,
+   "viewsGain": 358,
    "isNew": false,
-   "median": 85850.5,
-   "multiple": 2.1
+   "median": 87397.5,
+   "multiple": 2.0
   }
  ],
  "viral": [
   {
    "title": "우주 종말을 피할 수 없는 이유 #shorts",
    "url": "https://www.youtube.com/shorts/qCt7ThVG1N0",
-   "views": 22497,
-   "multiple": 3.3,
+   "views": 23673,
+   "multiple": 3.4,
    "shorts": true
   },
   {
    "title": "멕시코 킹핀 제거 작전…‘기관총, 유탄 발사기, 장갑차’로 무장한 조직의 극렬 저항 / 14F",
    "url": "https://www.youtube.com/watch?v=YMBbQzpjexg",
-   "views": 258724,
+   "views": 260298,
    "multiple": 3.0,
    "shorts": false
   },
   {
    "title": "가성비 된 3대 진미 근황 #shorts",
    "url": "https://www.youtube.com/shorts/CnZGi2F1T3M",
-   "views": 18823,
-   "multiple": 2.8,
+   "views": 18893,
+   "multiple": 2.7,
    "shorts": true
   },
   {
    "title": "우크라이나 전쟁 끝낼 수 있을까…미·중·러 정상회담 뒤 러시아의 계산 / 14F",
    "url": "https://www.youtube.com/watch?v=Nn_kaMW9nkY",
-   "views": 193017,
+   "views": 195404,
    "multiple": 2.2,
    "shorts": false
   },
   {
    "title": "외국인들 마음 훔쳐간 K-과자… 초코파이, 카스타드, 고래밥 렛츠고? / 14F",
    "url": "https://www.youtube.com/watch?v=ur4wbtV0nt4",
-   "views": 177960,
-   "multiple": 2.1,
+   "views": 178318,
+   "multiple": 2.0,
    "shorts": false
   }
  ]

@@ -1,7 +1,7 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-11-29T22:59+09:00",
+ "checkedAt": "2026-11-30T03:15+09:00",
  "subscribers": "374만",
  "videos": [
   {
@@ -11,7 +11,7 @@
    "viewsText": "조회수 57만회",
    "published": "",
    "kind": "short",
-   "gain": 20000
+   "gain": 0
   },
   {
    "id": "7RK0-KngzOo",
@@ -106,11 +106,11 @@
   {
    "id": "QvMjNxpMmPo",
    "title": "수능 주식 문제 1타 강사",
-   "views": 230000,
-   "viewsText": "조회수 23만회",
+   "views": 240000,
+   "viewsText": "조회수 24만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "prQUpQh_gko",
@@ -142,11 +142,11 @@
   {
    "id": "zOt7Z_v8AXE",
    "title": "적금 깨고 주식 사도 되나요?",
-   "views": 520000,
-   "viewsText": "조회수 52만회",
+   "views": 530000,
+   "viewsText": "조회수 53만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "UfwnDQNYiLI",
@@ -317,7 +317,7 @@
    "viewsText": "조회수 85만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "7EuhhqsuuRg",
