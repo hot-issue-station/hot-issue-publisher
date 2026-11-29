@@ -1,7 +1,7 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-11-30T03:15+09:00",
+ "checkedAt": "2026-11-30T05:51+09:00",
  "subscribers": "246만",
  "videos": [
   {
@@ -11,7 +11,7 @@
    "viewsText": "조회수 148만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "kfK-LENbEUo",
@@ -43,11 +43,11 @@
   {
    "id": "mFM2hP5LEhM",
    "title": "스팸 원이 에디션(?)",
-   "views": 3270000,
-   "viewsText": "조회수 327만회",
+   "views": 3280000,
+   "viewsText": "조회수 328만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "xCvbDeMKm3E",
@@ -164,7 +164,7 @@
    "viewsText": "조회수 580만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "tDs3mcabrFM",
@@ -200,7 +200,7 @@
    "viewsText": "조회수 122만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "beKjAiS8n44",
@@ -259,11 +259,11 @@
   {
    "id": "P5GHz5HW9Uk",
    "title": "우리도 리센느야",
-   "views": 6450000,
-   "viewsText": "조회수 645만회",
+   "views": 6460000,
+   "viewsText": "조회수 646만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "ORksT1QDf3k",
@@ -335,7 +335,7 @@
    "viewsText": "조회수 551만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "xsNWeKpL5IQ",

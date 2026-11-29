@@ -1,7 +1,7 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-11-30T03:15+09:00",
+ "checkedAt": "2026-11-30T05:51+09:00",
  "subscribers": "544만",
  "videos": [
   {
@@ -11,7 +11,7 @@
    "viewsText": "조회수 5천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "yebrsY-yRoc",
@@ -34,11 +34,11 @@
   {
    "id": "WbH2WGIQ3Bg",
    "title": "항공사에 닥친 '연료비 폭탄' #shorts / YTN",
-   "views": 15000,
-   "viewsText": "조회수 1.5만회",
+   "views": 16000,
+   "viewsText": "조회수 1.6만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "qEBsj_50WjM",
@@ -137,7 +137,7 @@
    "viewsText": "조회수 2만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "aHP64hD0m3Y",
@@ -146,7 +146,7 @@
    "viewsText": "조회수 4.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "eVY-2TJ7QQY",
@@ -254,7 +254,7 @@
    "viewsText": "조회수 8.7만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "JHZ4SFVKgGU",
@@ -268,11 +268,11 @@
   {
    "id": "6rDoMevFl_w",
    "title": "진기명기 #shorts / YTN",
-   "views": 3400,
-   "viewsText": "조회수 3.4천회",
+   "views": 3500,
+   "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "nb4fTxTkltc",
@@ -308,16 +308,16 @@
    "viewsText": "조회수 6.4천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "IU-OBvElaFY",
    "title": "FBI가 보고한 '충격 내용' #shorts / YTN",
-   "views": 8900,
-   "viewsText": "조회수 8.9천회",
+   "views": 9000,
+   "viewsText": "조회수 9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "frmKxmI21Xg",

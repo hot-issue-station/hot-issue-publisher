@@ -1,32 +1,32 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-11-30T03:15+09:00",
+ "checkedAt": "2026-11-30T05:51+09:00",
  "subscribers": "239만",
  "videos": [
   {
    "id": "hXzmW7QJ6O8",
    "title": "광화문에서 전국 빵집 털어왔습니다🥖 #shorts",
-   "views": 4400,
-   "viewsText": "조회수 4.4천회",
+   "views": 4500,
+   "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 100
   },
   {
    "id": "hpYeFzB7Weg",
    "title": "최근에 캐비어 먹어본 사람? #shorts",
-   "views": 5900,
-   "viewsText": "조회수 5.9천회",
+   "views": 6000,
+   "viewsText": "조회수 6천회",
    "published": "",
    "kind": "short",
-   "gain": 600
+   "gain": 100
   },
   {
    "id": "qCt7ThVG1N0",
    "title": "우주 종말을 피할 수 없는 이유 #shorts",
-   "views": 23000,
-   "viewsText": "조회수 2.3만회",
+   "views": 24000,
+   "viewsText": "조회수 2.4만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -38,22 +38,22 @@
    "viewsText": "조회수 5.1천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 0
   },
   {
    "id": "pC8PrVAycNI",
    "title": "크리스토퍼 놀란 감독이 틀렸다? #shorts",
-   "views": 6900,
-   "viewsText": "조회수 6.9천회",
+   "views": 7000,
+   "viewsText": "조회수 7천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "7lymCCg10U4",
    "title": "솔로는 엔트로피가 높다? #shorts",
-   "views": 9300,
-   "viewsText": "조회수 9.3천회",
+   "views": 9400,
+   "viewsText": "조회수 9.4천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -110,7 +110,7 @@
    "viewsText": "조회수 7.4천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "Tr0LbpRFtFk",
@@ -236,7 +236,7 @@
    "viewsText": "조회수 32만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "G63QFaqloJQ",
