@@ -1,23 +1,23 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-11-29T05:31+09:00",
+ "checkedAt": "2026-11-29T12:28+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "j3LgR6hsgPk",
    "title": "병권 씨 7만 원 보내셨죠",
-   "views": 1800,
-   "viewsText": "조회수 1.8천회",
+   "views": 2000,
+   "viewsText": "조회수 2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 200
   },
   {
    "id": "H0oMRvG24ME",
    "title": "꼰대 vs 조언",
-   "views": 1200,
-   "viewsText": "조회수 1.2천회",
+   "views": 1300,
+   "viewsText": "조회수 1.3천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -25,29 +25,29 @@
   {
    "id": "PCy26LeGIOw",
    "title": "전 세계에서 불러주는 아주 최고의 사람이 됐다가 간경화 걸려서 가라",
-   "views": 2800,
-   "viewsText": "조회수 2.8천회",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 500
   },
   {
    "id": "4_31Lr1PZEQ",
    "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 4500,
-   "viewsText": "조회수 4.5천회",
+   "views": 5800,
+   "viewsText": "조회수 5.8천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 1300
   },
   {
    "id": "kRlR1YYaf58",
    "title": "나도 말 좀 하자",
-   "views": 2200,
-   "viewsText": "조회수 2.2천회",
+   "views": 2300,
+   "viewsText": "조회수 2.3천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "wEyblYB8_5k",
@@ -61,8 +61,8 @@
   {
    "id": "ClbUf7jM_iM",
    "title": "훠궈에 지 국물 내 국물이 어딨어",
-   "views": 2300,
-   "viewsText": "조회수 2.3천회",
+   "views": 2400,
+   "viewsText": "조회수 2.4천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -70,29 +70,29 @@
   {
    "id": "CyLfcNbzsgM",
    "title": "\"의사 양성에 드는 돈이 얼만데;;\" 칼 빼든 일본 #의사 #shorts #스브스뉴스",
-   "views": 3100,
-   "viewsText": "조회수 3.1천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "uwZKTkvHgWo",
-   "title": "일본 의료계도 한국화 되고 있다고? #일본 #shorts #스브스뉴스",
-   "views": 5100,
-   "viewsText": "조회수 5.1천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "Idxf2CIVpa4",
-   "title": "13살 김주애, 사실 후계자 아닐 것? #북한 #shorts #스브스뉴스",
    "views": 3200,
    "viewsText": "조회수 3.2천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
+  },
+  {
+   "id": "uwZKTkvHgWo",
+   "title": "일본 의료계도 한국화 되고 있다고? #일본 #shorts #스브스뉴스",
+   "views": 5200,
+   "viewsText": "조회수 5.2천회",
+   "published": "",
+   "kind": "short",
+   "gain": 100
+  },
+  {
+   "id": "Idxf2CIVpa4",
+   "title": "13살 김주애, 사실 후계자 아닐 것? #북한 #shorts #스브스뉴스",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
+   "published": "",
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "QrEi5mDqnkY",
@@ -101,7 +101,7 @@
    "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "HimIuWwzJnE",
@@ -133,20 +133,20 @@
   {
    "id": "yb3X_ux-TRM",
    "title": "※술자리 특※ 나 빼고 다 담배 피러 감",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
+   "views": 14000,
+   "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 4200,
-   "viewsText": "조회수 4.2천회",
+   "views": 6400,
+   "viewsText": "조회수 6.4천회",
    "published": "",
    "kind": "short",
-   "gain": 700
+   "gain": 2200
   },
   {
    "id": "NjXfRwPyMdw",
@@ -178,11 +178,11 @@
   {
    "id": "8yMt7MH2C6o",
    "title": "술자리에서 나르시시스트가 위험한 이유",
-   "views": 6700,
-   "viewsText": "조회수 6.7천회",
+   "views": 7100,
+   "viewsText": "조회수 7.1천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 400
   },
   {
    "id": "27P_Z6WStxE",
@@ -209,7 +209,7 @@
    "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 4000
+   "gain": 0
   },
   {
    "id": "z4Iick_S-fY",
@@ -232,8 +232,8 @@
   {
    "id": "ZhLZHImIb1E",
    "title": "추억의 드라마 속 ‘그곳’으로 직접 떠날 수 있는 핫플 여행지  #shorts / 스브스뉴스",
-   "views": 14000,
-   "viewsText": "조회수 1.4만회",
+   "views": 15000,
+   "viewsText": "조회수 1.5만회",
    "published": "",
    "kind": "short",
    "gain": 1000
