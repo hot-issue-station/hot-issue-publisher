@@ -1,23 +1,23 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-11-30T12:55+09:00",
+ "checkedAt": "2026-12-01T01:41+09:00",
  "subscribers": "239만",
  "videos": [
   {
    "id": "hXzmW7QJ6O8",
    "title": "광화문에서 전국 빵집 털어왔습니다🥖 #shorts",
-   "views": 4600,
-   "viewsText": "조회수 4.6천회",
+   "views": 5000,
+   "viewsText": "조회수 5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 400
   },
   {
    "id": "hpYeFzB7Weg",
    "title": "최근에 캐비어 먹어본 사람? #shorts",
-   "views": 6600,
-   "viewsText": "조회수 6.6천회",
+   "views": 7200,
+   "viewsText": "조회수 7.2천회",
    "published": "",
    "kind": "short",
    "gain": 600
@@ -25,8 +25,8 @@
   {
    "id": "qCt7ThVG1N0",
    "title": "우주 종말을 피할 수 없는 이유 #shorts",
-   "views": 27000,
-   "viewsText": "조회수 2.7만회",
+   "views": 30000,
+   "viewsText": "조회수 3만회",
    "published": "",
    "kind": "short",
    "gain": 3000
@@ -34,20 +34,20 @@
   {
    "id": "UzczY-i4a8g",
    "title": "Korea is living 2050 #shorts",
-   "views": 5100,
-   "viewsText": "조회수 5.1천회",
+   "views": 5400,
+   "viewsText": "조회수 5.4천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 300
   },
   {
    "id": "pC8PrVAycNI",
    "title": "크리스토퍼 놀란 감독이 틀렸다? #shorts",
-   "views": 7200,
-   "viewsText": "조회수 7.2천회",
+   "views": 7500,
+   "viewsText": "조회수 7.5천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 300
   },
   {
    "id": "7lymCCg10U4",
@@ -56,7 +56,7 @@
    "viewsText": "조회수 9.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "CnZGi2F1T3M",
@@ -70,11 +70,11 @@
   {
    "id": "NyxPbpN3Uyo",
    "title": "한국인 드립에 감동한 영국 소시지 아저씨#shorts",
-   "views": 7300,
-   "viewsText": "조회수 7.3천회",
+   "views": 7400,
+   "viewsText": "조회수 7.4천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "VKzh4gQvEIU",
@@ -83,7 +83,7 @@
    "viewsText": "조회수 2만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "1SOf5BtCrok",

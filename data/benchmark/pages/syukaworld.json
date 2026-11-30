@@ -1,17 +1,17 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-11-30T12:55+09:00",
+ "checkedAt": "2026-12-01T01:41+09:00",
  "subscribers": "374만",
  "videos": [
   {
    "id": "F67XTSCwwQE",
    "title": "감히 황제 자리를 탐한 자",
-   "views": 570000,
-   "viewsText": "조회수 57만회",
+   "views": 580000,
+   "viewsText": "조회수 58만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7RK0-KngzOo",
@@ -25,11 +25,11 @@
   {
    "id": "xhzS_pawX9Y",
    "title": "슈카 서울대 입학 해명",
-   "views": 850000,
-   "viewsText": "조회수 85만회",
+   "views": 860000,
+   "viewsText": "조회수 86만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "NINJ94H2s04",

@@ -1,23 +1,47 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-11-30T12:55+09:00",
+ "checkedAt": "2026-12-01T01:41+09:00",
  "subscribers": "145만",
  "videos": [
   {
+   "id": "wszShS-sGCA",
+   "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
+   "views": 1700,
+   "viewsText": "조회수 1.7천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "-TfnBjghOe8",
+   "title": "AI 활용곡에 저작권을 인정해도 될까? #가요 #shorts #스브스뉴스",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "lTzJNu5qVzo",
+   "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
+   "views": 1900,
+   "viewsText": "조회수 1.9천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 59000,
-   "viewsText": "조회수 5.9만회",
+   "views": 88000,
+   "viewsText": "조회수 8.8만회",
    "published": "",
    "kind": "short",
-   "gain": 20000
+   "gain": 29000
   },
   {
    "id": "vGobpdPJ7rc",
    "title": "너 그때 전 남친한테 연락 온 거 어떻게 됐어?",
-   "views": 1800,
-   "viewsText": "조회수 1.8천회",
+   "views": 2000,
+   "viewsText": "조회수 2천회",
    "published": "",
    "kind": "short",
    "gain": 200
@@ -25,17 +49,17 @@
   {
    "id": "EZu61uKmqc0",
    "title": "한 입만 마셔봐 제발~ 안 마신다고 했잖아!",
-   "views": 2600,
-   "viewsText": "조회수 2.6천회",
+   "views": 3100,
+   "viewsText": "조회수 3.1천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 500
   },
   {
    "id": "j3LgR6hsgPk",
    "title": "병권 씨 7만 원 보내셨죠",
-   "views": 2600,
-   "viewsText": "조회수 2.6천회",
+   "views": 2700,
+   "viewsText": "조회수 2.7천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -43,17 +67,17 @@
   {
    "id": "H0oMRvG24ME",
    "title": "꼰대 vs 조언",
-   "views": 1600,
-   "viewsText": "조회수 1.6천회",
+   "views": 1700,
+   "viewsText": "조회수 1.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "PCy26LeGIOw",
    "title": "전 세계에서 불러주는 아주 최고의 사람이 됐다가 간경화 걸려서 가라",
-   "views": 4500,
-   "viewsText": "조회수 4.5천회",
+   "views": 4700,
+   "viewsText": "조회수 4.7천회",
    "published": "",
    "kind": "short",
    "gain": 200
@@ -61,8 +85,8 @@
   {
    "id": "4_31Lr1PZEQ",
    "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 9400,
-   "viewsText": "조회수 9.4천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
    "gain": 600
@@ -70,11 +94,11 @@
   {
    "id": "kRlR1YYaf58",
    "title": "나도 말 좀 하자",
-   "views": 2500,
-   "viewsText": "조회수 2.5천회",
+   "views": 2600,
+   "viewsText": "조회수 2.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "wEyblYB8_5k",
@@ -83,13 +107,13 @@
    "viewsText": "조회수 1.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "ClbUf7jM_iM",
    "title": "훠궈에 지 국물 내 국물이 어딨어",
-   "views": 2800,
-   "viewsText": "조회수 2.8천회",
+   "views": 2900,
+   "viewsText": "조회수 2.9천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -97,20 +121,20 @@
   {
    "id": "CyLfcNbzsgM",
    "title": "\"의사 양성에 드는 돈이 얼만데;;\" 칼 빼든 일본 #의사 #shorts #스브스뉴스",
-   "views": 3300,
-   "viewsText": "조회수 3.3천회",
+   "views": 3400,
+   "viewsText": "조회수 3.4천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "uwZKTkvHgWo",
    "title": "일본 의료계도 한국화 되고 있다고? #일본 #shorts #스브스뉴스",
-   "views": 5500,
-   "viewsText": "조회수 5.5천회",
+   "views": 5600,
+   "viewsText": "조회수 5.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "Idxf2CIVpa4",
@@ -151,11 +175,11 @@
   {
    "id": "BM6xiPxwNxo",
    "title": "남자친구 있는 애들 특",
-   "views": 2000,
-   "viewsText": "조회수 2천회",
+   "views": 2100,
+   "viewsText": "조회수 2.1천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "yb3X_ux-TRM",
@@ -169,8 +193,8 @@
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 15000,
-   "viewsText": "조회수 1.5만회",
+   "views": 18000,
+   "viewsText": "조회수 1.8만회",
    "published": "",
    "kind": "short",
    "gain": 3000
@@ -182,7 +206,7 @@
    "viewsText": "조회수 8.6천회",
    "published": "",
    "kind": "short",
-   "gain": -200
+   "gain": 0
   },
   {
    "id": "8t6NG9_Tjt4",
@@ -214,29 +238,29 @@
   {
    "id": "27P_Z6WStxE",
    "title": "사고뭉치 유병권과 예상치 못한 공범",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "views": 11000,
+   "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "mxTL8Sss32U",
    "title": "비음주자를 영원히 이해하지 못하는 유병권",
-   "views": 9100,
-   "viewsText": "조회수 9.1천회",
+   "views": 9200,
+   "viewsText": "조회수 9.2천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "PcOWHA81IJY",
    "title": "글로벌 인재와 기업이 만났다? 외국인취업채용박람회 후기 #취업 #shorts #스브스뉴스",
-   "views": 16000,
-   "viewsText": "조회수 1.6만회",
+   "views": 20000,
+   "viewsText": "조회수 2만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 4000
   },
   {
    "id": "z4Iick_S-fY",
@@ -263,7 +287,7 @@
    "viewsText": "조회수 2.5만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "JOYjvxU9AMs",
@@ -333,33 +357,6 @@
    "title": "결혼식 평론계의 이동진",
    "views": 11000,
    "viewsText": "조회수 1.1만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "KiHKqusUC3g",
-   "title": "미대생까지 섭외한다는 요즘 드레스 투어 근황",
-   "views": 14000,
-   "viewsText": "조회수 1.4만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "X2up1p7K8R4",
-   "title": "ZR",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "K0tv4NW95bA",
-   "title": "부케 준 신부의 뻔뻔한 부탁?",
-   "views": 5800,
-   "viewsText": "조회수 5.8천회",
    "published": "",
    "kind": "short",
    "gain": 0
