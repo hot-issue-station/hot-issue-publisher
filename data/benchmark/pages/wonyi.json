@@ -1,7 +1,7 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-01T01:41+09:00",
+ "checkedAt": "2026-12-01T07:52+09:00",
  "subscribers": "246만",
  "videos": [
   {
@@ -11,7 +11,7 @@
    "viewsText": "조회수 149만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "kfK-LENbEUo",
@@ -20,7 +20,7 @@
    "viewsText": "조회수 196만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "DKDmFgXzxs8",
@@ -56,7 +56,7 @@
    "viewsText": "조회수 636만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "GsYq_ouLAMQ",
@@ -70,11 +70,11 @@
   {
    "id": "BUeZskDCMpU",
    "title": "[B컷] 와인 처음 따는 원이",
-   "views": 2970000,
-   "viewsText": "조회수 297만회",
+   "views": 2980000,
+   "viewsText": "조회수 298만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7Q_myxhlcwE",
@@ -110,7 +110,7 @@
    "viewsText": "조회수 1389만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "gNJrbCSN2TM",

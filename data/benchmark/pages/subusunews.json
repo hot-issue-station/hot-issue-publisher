@@ -1,65 +1,68 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-01T01:41+09:00",
+ "checkedAt": "2026-12-01T07:52+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "wszShS-sGCA",
    "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
-   "views": 1700,
-   "viewsText": "조회수 1.7천회",
+   "views": 2900,
+   "viewsText": "조회수 2.9천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1200
   },
   {
    "id": "-TfnBjghOe8",
    "title": "AI 활용곡에 저작권을 인정해도 될까? #가요 #shorts #스브스뉴스",
-   "views": 3300,
-   "viewsText": "조회수 3.3천회",
+   "views": 4900,
+   "viewsText": "조회수 4.9천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1600
   },
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 1900,
-   "viewsText": "조회수 1.9천회",
+   "views": 2500,
+   "viewsText": "조회수 2.5천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 600
   },
   {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 88000,
-   "viewsText": "조회수 8.8만회",
+   "views": 94000,
+   "viewsText": "조회수 9.4만회",
    "published": "",
    "kind": "short",
-   "gain": 29000
+   "gain": 6000
   },
   {
    "id": "vGobpdPJ7rc",
    "title": "너 그때 전 남친한테 연락 온 거 어떻게 됐어?",
-   "views": 2000,
-   "viewsText": "조회수 2천회",
+   "views": 2100,
+   "viewsText": "조회수 2.1천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "EZu61uKmqc0",
    "title": "한 입만 마셔봐 제발~ 안 마신다고 했잖아!",
-   "views": 3100,
-   "viewsText": "조회수 3.1천회",
+   "views": 3200,
+   "viewsText": "조회수 3.2천회",
    "published": "",
    "kind": "short",
-   "gain": 500
+   "gain": 100
   },
   {
    "id": "j3LgR6hsgPk",
    "title": "병권 씨 7만 원 보내셨죠",
-   "views": 2700,
-   "viewsText": "조회수 2.7천회",
+   "views": 2800,
+   "viewsText": "조회수 2.8천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -67,8 +70,8 @@
   {
    "id": "H0oMRvG24ME",
    "title": "꼰대 vs 조언",
-   "views": 1700,
-   "viewsText": "조회수 1.7천회",
+   "views": 1800,
+   "viewsText": "조회수 1.8천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -76,20 +79,20 @@
   {
    "id": "PCy26LeGIOw",
    "title": "전 세계에서 불러주는 아주 최고의 사람이 됐다가 간경화 걸려서 가라",
-   "views": 4700,
-   "viewsText": "조회수 4.7천회",
+   "views": 4800,
+   "viewsText": "조회수 4.8천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "4_31Lr1PZEQ",
    "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "views": 9800,
+   "viewsText": "조회수 9.8천회",
    "published": "",
    "kind": "short",
-   "gain": 600
+   "gain": -200
   },
   {
    "id": "kRlR1YYaf58",
@@ -98,16 +101,16 @@
    "viewsText": "조회수 2.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "wEyblYB8_5k",
    "title": "술자리 시비 걸리는 상황 특",
-   "views": 1700,
-   "viewsText": "조회수 1.7천회",
+   "views": 1800,
+   "viewsText": "조회수 1.8천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "ClbUf7jM_iM",
@@ -116,7 +119,7 @@
    "viewsText": "조회수 2.9천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "CyLfcNbzsgM",
@@ -125,13 +128,13 @@
    "viewsText": "조회수 3.4천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "uwZKTkvHgWo",
    "title": "일본 의료계도 한국화 되고 있다고? #일본 #shorts #스브스뉴스",
-   "views": 5600,
-   "viewsText": "조회수 5.6천회",
+   "views": 5700,
+   "viewsText": "조회수 5.7천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -157,11 +160,11 @@
   {
    "id": "HimIuWwzJnE",
    "title": "저는 핸드폰 중독자를 경멸해요",
-   "views": 1800,
-   "viewsText": "조회수 1.8천회",
+   "views": 1900,
+   "viewsText": "조회수 1.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "RhPkw9_bvEo",
@@ -179,7 +182,7 @@
    "viewsText": "조회수 2.1천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "yb3X_ux-TRM",
@@ -193,11 +196,11 @@
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 18000,
-   "viewsText": "조회수 1.8만회",
+   "views": 23000,
+   "viewsText": "조회수 2.3만회",
    "published": "",
    "kind": "short",
-   "gain": 3000
+   "gain": 5000
   },
   {
    "id": "NjXfRwPyMdw",
@@ -242,7 +245,7 @@
    "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "mxTL8Sss32U",
@@ -251,16 +254,16 @@
    "viewsText": "조회수 9.2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "PcOWHA81IJY",
    "title": "글로벌 인재와 기업이 만났다? 외국인취업채용박람회 후기 #취업 #shorts #스브스뉴스",
-   "views": 20000,
-   "viewsText": "조회수 2만회",
+   "views": 22000,
+   "viewsText": "조회수 2.2만회",
    "published": "",
    "kind": "short",
-   "gain": 4000
+   "gain": 2000
   },
   {
    "id": "z4Iick_S-fY",
@@ -283,11 +286,11 @@
   {
    "id": "ZhLZHImIb1E",
    "title": "추억의 드라마 속 ‘그곳’으로 직접 떠날 수 있는 핫플 여행지  #shorts / 스브스뉴스",
-   "views": 25000,
-   "viewsText": "조회수 2.5만회",
+   "views": 27000,
+   "viewsText": "조회수 2.7만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 2000
   },
   {
    "id": "JOYjvxU9AMs",
