@@ -1,26 +1,66 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-11-30T05:51+09:00",
+ "checkedAt": "2026-11-30T12:55+09:00",
  "subscribers": "544만",
  "videos": [
   {
-   "id": "AY4Ch6LM194",
-   "title": "지금의 주지훈을 만든 어린 시절의 기억 / YTN",
+   "id": "wPXDkPpHMsQ",
+   "title": "갑질의 끝을 보여준 회장 #shorts / YTN",
    "views": 5000,
    "viewsText": "조회수 5천회",
    "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "n4Lp0eZgU4o",
+   "title": "대규모 지진 오나? #shorts / YTN",
+   "views": 2800,
+   "viewsText": "조회수 2.8천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "bilsTzMwUTg",
+   "title": "\"소집 대비하라\" #shorts / YTN",
+   "views": 6300,
+   "viewsText": "조회수 6.3천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "iQ7OoU4lz6A",
+   "title": "꿈꾸던 어른이 되었나요? #shorts / YTN",
+   "views": 16000,
+   "viewsText": "조회수 1.6만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "4RZJipmSbyM",
+   "title": "나라 망신 제대로 하는 중 #shorts / YTN",
+   "views": 35000,
+   "viewsText": "조회수 3.5만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "AY4Ch6LM194",
+   "title": "지금의 주지훈을 만든 어린 시절의 기억 / YTN",
+   "views": 5300,
+   "viewsText": "조회수 5.3천회",
+   "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 300
   },
   {
    "id": "yebrsY-yRoc",
    "title": "출근길 포르쉐 SUV 돌진 #shorts / YTN",
-   "views": 81000,
-   "viewsText": "조회수 8.1만회",
+   "views": 82000,
+   "viewsText": "조회수 8.2만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "v2acgo_yPpk",
@@ -38,7 +78,7 @@
    "viewsText": "조회수 1.6만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "qEBsj_50WjM",
@@ -106,20 +146,20 @@
   {
    "id": "dxOxEkJ7tNQ",
    "title": "너 기름 샌다 #shorts / YTN",
-   "views": 36000,
-   "viewsText": "조회수 3.6만회",
+   "views": 37000,
+   "viewsText": "조회수 3.7만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "VrUFpAzXs5A",
    "title": "가해자 보호, 피해자 방치 #shorts / YTN",
-   "views": 40000,
-   "viewsText": "조회수 4만회",
+   "views": 41000,
+   "viewsText": "조회수 4.1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "BTT_uO9SF5U",
@@ -187,20 +227,20 @@
   {
    "id": "B8vxwiCbSqg",
    "title": "주지훈의 터닝 포인트를 만든 사람은? / YTN",
-   "views": 4600,
-   "viewsText": "조회수 4.6천회",
+   "views": 4700,
+   "viewsText": "조회수 4.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "aJRSINw_j0c",
    "title": "여보 주식해서 미안해 #shorts / YTN",
-   "views": 9800,
-   "viewsText": "조회수 9.8천회",
+   "views": 9900,
+   "viewsText": "조회수 9.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "pLBmWHbWyu8",
@@ -272,7 +312,7 @@
    "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "nb4fTxTkltc",
@@ -315,51 +355,6 @@
    "title": "FBI가 보고한 '충격 내용' #shorts / YTN",
    "views": 9000,
    "viewsText": "조회수 9천회",
-   "published": "",
-   "kind": "short",
-   "gain": 100
-  },
-  {
-   "id": "frmKxmI21Xg",
-   "title": "'의심받을까 봐...' #shorts / YTN",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "duRjDL2tNks",
-   "title": "선의가 '악평'으로 #shorts / YTN",
-   "views": 79000,
-   "viewsText": "조회수 7.9만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "17ByTQo5RFE",
-   "title": "사상 최대 규모 합병 #shorts / YTN",
-   "views": 27000,
-   "viewsText": "조회수 2.7만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "nrCigbUBwOg",
-   "title": "마라톤 피하려다 '꽈당' #shorts / YTN",
-   "views": 7200,
-   "viewsText": "조회수 7.2천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "pr0eA0omWs4",
-   "title": "수출국이 수입국 될 판 #shorts / YTN",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
    "gain": 0
