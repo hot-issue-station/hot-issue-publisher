@@ -1,52 +1,69 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-01T20:28+09:00",
+ "checkedAt": "2026-12-02T08:35+09:00",
  "subscribers": "145만",
  "videos": [
   {
-   "id": "5woaZj7DyAU",
-   "title": "바람 맞으면 유독 더 간지러운 사람? #두드러기 #shorts #스브스뉴스",
-   "views": 309,
-   "viewsText": "조회수 309회",
+   "id": "KGXWxwsySVs",
+   "title": "서울 한복판에 위치한 불법 성매매 집결지 #성매매 #shorts #스브스뉴스",
+   "views": 5300,
+   "viewsText": "조회수 5.3천회",
    "published": "",
    "kind": "short"
   },
   {
-   "id": "wszShS-sGCA",
-   "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
-   "views": 6100,
-   "viewsText": "조회수 6.1천회",
+   "id": "XQ4gsAggw_I",
+   "title": "의.심.돼. #가챠 #shorts #스브스뉴스",
+   "views": 2500,
+   "viewsText": "조회수 2.5천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "5woaZj7DyAU",
+   "title": "바람 맞으면 유독 더 간지러운 사람? #두드러기 #shorts #스브스뉴스",
+   "views": 4000,
+   "viewsText": "조회수 4천회",
    "published": "",
    "kind": "short",
-   "gain": 1800
+   "gain": 3691
+  },
+  {
+   "id": "wszShS-sGCA",
+   "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
+   "views": 7400,
+   "viewsText": "조회수 7.4천회",
+   "published": "",
+   "kind": "short",
+   "gain": 1300
   },
   {
    "id": "-TfnBjghOe8",
    "title": "AI 활용곡에 저작권을 인정해도 될까? #가요 #shorts #스브스뉴스",
-   "views": 7700,
-   "viewsText": "조회수 7.7천회",
+   "views": 8900,
+   "viewsText": "조회수 8.9천회",
    "published": "",
    "kind": "short",
-   "gain": 1800
+   "gain": 1200
   },
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 5200,
-   "viewsText": "조회수 5.2천회",
+   "views": 5400,
+   "viewsText": "조회수 5.4천회",
    "published": "",
    "kind": "short",
-   "gain": 1100
+   "gain": 200
   },
   {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 150000,
-   "viewsText": "조회수 15만회",
+   "views": 180000,
+   "viewsText": "조회수 18만회",
    "published": "",
    "kind": "short",
-   "gain": 50000
+   "gain": 30000
   },
   {
    "id": "vGobpdPJ7rc",
@@ -55,13 +72,13 @@
    "viewsText": "조회수 2.2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "EZu61uKmqc0",
    "title": "한 입만 마셔봐 제발~ 안 마신다고 했잖아!",
-   "views": 3300,
-   "viewsText": "조회수 3.3천회",
+   "views": 3400,
+   "viewsText": "조회수 3.4천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -69,11 +86,11 @@
   {
    "id": "j3LgR6hsgPk",
    "title": "병권 씨 7만 원 보내셨죠",
-   "views": 2800,
-   "viewsText": "조회수 2.8천회",
+   "views": 2900,
+   "viewsText": "조회수 2.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "H0oMRvG24ME",
@@ -87,8 +104,8 @@
   {
    "id": "PCy26LeGIOw",
    "title": "전 세계에서 불러주는 아주 최고의 사람이 됐다가 간경화 걸려서 가라",
-   "views": 4900,
-   "viewsText": "조회수 4.9천회",
+   "views": 5000,
+   "viewsText": "조회수 5천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -96,11 +113,11 @@
   {
    "id": "4_31Lr1PZEQ",
    "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "views": 18000,
+   "viewsText": "조회수 1.8만회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 8000
   },
   {
    "id": "kRlR1YYaf58",
@@ -109,7 +126,7 @@
    "viewsText": "조회수 2.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "wEyblYB8_5k",
@@ -127,7 +144,7 @@
    "viewsText": "조회수 3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "CyLfcNbzsgM",
@@ -159,11 +176,11 @@
   {
    "id": "QrEi5mDqnkY",
    "title": "이번 겨울에 스키장 가실 건가요? #스키장 #shorts #스브스뉴스",
-   "views": 4600,
-   "viewsText": "조회수 4.6천회",
+   "views": 4700,
+   "viewsText": "조회수 4.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "HimIuWwzJnE",
@@ -177,11 +194,11 @@
   {
    "id": "RhPkw9_bvEo",
    "title": "유병권이 집에서 술 마시면 생기는 일",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "BM6xiPxwNxo",
@@ -204,11 +221,11 @@
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 27000,
-   "viewsText": "조회수 2.7만회",
+   "views": 32000,
+   "viewsText": "조회수 3.2만회",
    "published": "",
    "kind": "short",
-   "gain": 3000
+   "gain": 5000
   },
   {
    "id": "NjXfRwPyMdw",
@@ -258,20 +275,20 @@
   {
    "id": "mxTL8Sss32U",
    "title": "비음주자를 영원히 이해하지 못하는 유병권",
-   "views": 9200,
-   "viewsText": "조회수 9.2천회",
+   "views": 9300,
+   "viewsText": "조회수 9.3천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "PcOWHA81IJY",
    "title": "글로벌 인재와 기업이 만났다? 외국인취업채용박람회 후기 #취업 #shorts #스브스뉴스",
-   "views": 28000,
-   "viewsText": "조회수 2.8만회",
+   "views": 36000,
+   "viewsText": "조회수 3.6만회",
    "published": "",
    "kind": "short",
-   "gain": 4000
+   "gain": 8000
   },
   {
    "id": "z4Iick_S-fY",
@@ -294,11 +311,11 @@
   {
    "id": "ZhLZHImIb1E",
    "title": "추억의 드라마 속 ‘그곳’으로 직접 떠날 수 있는 핫플 여행지  #shorts / 스브스뉴스",
-   "views": 33000,
-   "viewsText": "조회수 3.3만회",
+   "views": 41000,
+   "viewsText": "조회수 4.1만회",
    "published": "",
    "kind": "short",
-   "gain": 5000
+   "gain": 8000
   },
   {
    "id": "JOYjvxU9AMs",
@@ -341,24 +358,6 @@
    "title": "당신이 몰랐던 농심 너구리의 정체 #너구리 #shorts #스브스뉴스",
    "views": 11000,
    "viewsText": "조회수 1.1만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "olaKZkE3I-s",
-   "title": "무서워요 #너구리 #shorts #스브스뉴스",
-   "views": 17000,
-   "viewsText": "조회수 1.7만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "gmcxeCXntLo",
-   "title": "강한 자만 결혼할 수 있음",
-   "views": 15000,
-   "viewsText": "조회수 1.5만회",
    "published": "",
    "kind": "short",
    "gain": 0
