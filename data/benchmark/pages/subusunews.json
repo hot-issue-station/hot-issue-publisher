@@ -1,62 +1,70 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-01T12:07+09:00",
+ "checkedAt": "2026-12-01T20:28+09:00",
  "subscribers": "145만",
  "videos": [
   {
+   "id": "5woaZj7DyAU",
+   "title": "바람 맞으면 유독 더 간지러운 사람? #두드러기 #shorts #스브스뉴스",
+   "views": 309,
+   "viewsText": "조회수 309회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "wszShS-sGCA",
    "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
-   "views": 4300,
-   "viewsText": "조회수 4.3천회",
+   "views": 6100,
+   "viewsText": "조회수 6.1천회",
    "published": "",
    "kind": "short",
-   "gain": 1400
+   "gain": 1800
   },
   {
    "id": "-TfnBjghOe8",
    "title": "AI 활용곡에 저작권을 인정해도 될까? #가요 #shorts #스브스뉴스",
-   "views": 5900,
-   "viewsText": "조회수 5.9천회",
+   "views": 7700,
+   "viewsText": "조회수 7.7천회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 1800
   },
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 4100,
-   "viewsText": "조회수 4.1천회",
+   "views": 5200,
+   "viewsText": "조회수 5.2천회",
    "published": "",
    "kind": "short",
-   "gain": 1600
+   "gain": 1100
   },
   {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 100000,
-   "viewsText": "조회수 10만회",
+   "views": 150000,
+   "viewsText": "조회수 15만회",
    "published": "",
    "kind": "short",
-   "gain": 6000
+   "gain": 50000
   },
   {
    "id": "vGobpdPJ7rc",
    "title": "너 그때 전 남친한테 연락 온 거 어떻게 됐어?",
-   "views": 2100,
-   "viewsText": "조회수 2.1천회",
+   "views": 2200,
+   "viewsText": "조회수 2.2천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "EZu61uKmqc0",
    "title": "한 입만 마셔봐 제발~ 안 마신다고 했잖아!",
-   "views": 3200,
-   "viewsText": "조회수 3.2천회",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "j3LgR6hsgPk",
@@ -79,29 +87,29 @@
   {
    "id": "PCy26LeGIOw",
    "title": "전 세계에서 불러주는 아주 최고의 사람이 됐다가 간경화 걸려서 가라",
-   "views": 4800,
-   "viewsText": "조회수 4.8천회",
+   "views": 4900,
+   "viewsText": "조회수 4.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "4_31Lr1PZEQ",
    "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 9800,
-   "viewsText": "조회수 9.8천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 200
   },
   {
    "id": "kRlR1YYaf58",
    "title": "나도 말 좀 하자",
-   "views": 2600,
-   "viewsText": "조회수 2.6천회",
+   "views": 2700,
+   "viewsText": "조회수 2.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "wEyblYB8_5k",
@@ -115,11 +123,11 @@
   {
    "id": "ClbUf7jM_iM",
    "title": "훠궈에 지 국물 내 국물이 어딨어",
-   "views": 2900,
-   "viewsText": "조회수 2.9천회",
+   "views": 3000,
+   "viewsText": "조회수 3천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "CyLfcNbzsgM",
@@ -196,11 +204,11 @@
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 24000,
-   "viewsText": "조회수 2.4만회",
+   "views": 27000,
+   "viewsText": "조회수 2.7만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 3000
   },
   {
    "id": "NjXfRwPyMdw",
@@ -259,11 +267,11 @@
   {
    "id": "PcOWHA81IJY",
    "title": "글로벌 인재와 기업이 만났다? 외국인취업채용박람회 후기 #취업 #shorts #스브스뉴스",
-   "views": 24000,
-   "viewsText": "조회수 2.4만회",
+   "views": 28000,
+   "viewsText": "조회수 2.8만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 4000
   },
   {
    "id": "z4Iick_S-fY",
@@ -286,11 +294,11 @@
   {
    "id": "ZhLZHImIb1E",
    "title": "추억의 드라마 속 ‘그곳’으로 직접 떠날 수 있는 핫플 여행지  #shorts / 스브스뉴스",
-   "views": 28000,
-   "viewsText": "조회수 2.8만회",
+   "views": 33000,
+   "viewsText": "조회수 3.3만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 5000
   },
   {
    "id": "JOYjvxU9AMs",
@@ -326,7 +334,7 @@
    "viewsText": "조회수 6.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "vDHKpDygPZY",
@@ -351,15 +359,6 @@
    "title": "강한 자만 결혼할 수 있음",
    "views": 15000,
    "viewsText": "조회수 1.5만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "ThgVuf9l2Ms",
-   "title": "결혼식 평론계의 이동진",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
    "gain": 0

@@ -3,20 +3,59 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-01T12:07+09:00",
+ "checkedAt": "2026-12-01T20:28+09:00",
  "videos": [
+  {
+   "id": "F9hxudqS3C4",
+   "title": "글리코 아저씨, 어디가세요? 91년간 함께 한 오사카 명물의 7번째 변신 / 14F",
+   "published": "2026-12-01T09:33:43+00:00",
+   "url": "https://www.youtube.com/watch?v=F9hxudqS3C4",
+   "shorts": false,
+   "views": 2529,
+   "likes": 75,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 59805,
+   "multiple": 0.0
+  },
+  {
+   "id": "ENGwPtIXTWY",
+   "title": "엘살바도르 ‘자국민 공격에 제대로 긁혔다’... 아이티 갱단 소탕작전 / 14F",
+   "published": "2026-12-01T09:00:08+00:00",
+   "url": "https://www.youtube.com/watch?v=ENGwPtIXTWY",
+   "shorts": false,
+   "views": 10092,
+   "likes": 223,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 59805,
+   "multiple": 0.2
+  },
+  {
+   "id": "33zcZwOKRwk",
+   "title": "인신공양부터 스페인의 침략까지… 아즈텍 제국의 모든 것 (곽민수X박정원) ㅣ10분 토론 / 14F",
+   "published": "2026-12-01T08:30:36+00:00",
+   "url": "https://www.youtube.com/watch?v=33zcZwOKRwk",
+   "shorts": false,
+   "views": 20256,
+   "likes": 268,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 59805,
+   "multiple": 0.3
+  },
   {
    "id": "Q-kqd_6e4-g",
    "title": "한 입에 대체 얼마야... 초고가 케이크에 담긴 호텔들의 숨겨진 전략? / 14F",
    "published": "2026-11-30T09:45:40+00:00",
    "url": "https://www.youtube.com/watch?v=Q-kqd_6e4-g",
    "shorts": false,
-   "views": 45922,
-   "likes": 227,
-   "viewsGain": 7595,
+   "views": 59805,
+   "likes": 262,
+   "viewsGain": 13883,
    "isNew": false,
-   "median": 75717,
-   "multiple": 0.6
+   "median": 59805,
+   "multiple": 1.0
   },
   {
    "id": "oqDrt-6gf2A",
@@ -24,12 +63,12 @@
    "published": "2026-11-30T09:00:24+00:00",
    "url": "https://www.youtube.com/watch?v=oqDrt-6gf2A",
    "shorts": false,
-   "views": 404343,
-   "likes": 1943,
-   "viewsGain": 65126,
+   "views": 475925,
+   "likes": 2306,
+   "viewsGain": 71582,
    "isNew": false,
-   "median": 75717,
-   "multiple": 5.3
+   "median": 59805,
+   "multiple": 8.0
   },
   {
    "id": "hXzmW7QJ6O8",
@@ -37,11 +76,11 @@
    "published": "2026-11-28T04:00:09+00:00",
    "url": "https://www.youtube.com/shorts/hXzmW7QJ6O8",
    "shorts": true,
-   "views": 5183,
+   "views": 5287,
    "likes": 20,
-   "viewsGain": 34,
+   "viewsGain": 104,
    "isNew": false,
-   "median": 7891.5,
+   "median": 8100.5,
    "multiple": 0.7
   },
   {
@@ -50,11 +89,11 @@
    "published": "2026-11-28T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/hpYeFzB7Weg",
    "shorts": true,
-   "views": 8030,
-   "likes": 62,
-   "viewsGain": 332,
+   "views": 8385,
+   "likes": 66,
+   "viewsGain": 355,
    "isNew": false,
-   "median": 7891.5,
+   "median": 8100.5,
    "multiple": 1.0
   },
   {
@@ -63,11 +102,11 @@
    "published": "2026-11-27T23:00:04+00:00",
    "url": "https://www.youtube.com/shorts/qCt7ThVG1N0",
    "shorts": true,
-   "views": 31067,
-   "likes": 232,
-   "viewsGain": 177,
+   "views": 31469,
+   "likes": 234,
+   "viewsGain": 402,
    "isNew": false,
-   "median": 7891.5,
+   "median": 8100.5,
    "multiple": 3.9
   },
   {
@@ -76,12 +115,12 @@
    "published": "2026-11-27T09:58:23+00:00",
    "url": "https://www.youtube.com/watch?v=LHqM_I-eIRw",
    "shorts": false,
-   "views": 54526,
-   "likes": 227,
-   "viewsGain": 378,
+   "views": 55035,
+   "likes": 228,
+   "viewsGain": 509,
    "isNew": false,
-   "median": 75717,
-   "multiple": 0.7
+   "median": 59805,
+   "multiple": 0.9
   },
   {
    "id": "cULsTY9GBuo",
@@ -89,12 +128,12 @@
    "published": "2026-11-27T08:30:16+00:00",
    "url": "https://www.youtube.com/watch?v=cULsTY9GBuo",
    "shorts": false,
-   "views": 65097,
+   "views": 66901,
    "likes": 234,
-   "viewsGain": 1325,
+   "viewsGain": 1804,
    "isNew": false,
-   "median": 75717,
-   "multiple": 0.9
+   "median": 59805,
+   "multiple": 1.1
   },
   {
    "id": "UzczY-i4a8g",
@@ -102,11 +141,11 @@
    "published": "2026-11-27T04:00:25+00:00",
    "url": "https://www.youtube.com/shorts/UzczY-i4a8g",
    "shorts": true,
-   "views": 5536,
+   "views": 5628,
    "likes": 25,
-   "viewsGain": 23,
+   "viewsGain": 92,
    "isNew": false,
-   "median": 7891.5,
+   "median": 8100.5,
    "multiple": 0.7
   },
   {
@@ -115,11 +154,11 @@
    "published": "2026-11-26T23:00:05+00:00",
    "url": "https://www.youtube.com/shorts/pC8PrVAycNI",
    "shorts": true,
-   "views": 7753,
+   "views": 7816,
    "likes": 90,
-   "viewsGain": 54,
+   "viewsGain": 63,
    "isNew": false,
-   "median": 7891.5,
+   "median": 8100.5,
    "multiple": 1.0
   },
   {
@@ -128,12 +167,12 @@
    "published": "2026-11-26T09:02:24+00:00",
    "url": "https://www.youtube.com/watch?v=bR1nz9XoLx0",
    "shorts": false,
-   "views": 75717,
-   "likes": 393,
-   "viewsGain": 584,
+   "views": 76781,
+   "likes": 394,
+   "viewsGain": 1064,
    "isNew": false,
-   "median": 75717,
-   "multiple": 1.0
+   "median": 59805,
+   "multiple": 1.3
   },
   {
    "id": "J1S0EHHCCHY",
@@ -141,12 +180,12 @@
    "published": "2026-11-26T08:30:29+00:00",
    "url": "https://www.youtube.com/watch?v=J1S0EHHCCHY",
    "shorts": false,
-   "views": 110567,
-   "likes": 412,
-   "viewsGain": 635,
+   "views": 111974,
+   "likes": 417,
+   "viewsGain": 1407,
    "isNew": false,
-   "median": 75717,
-   "multiple": 1.5
+   "median": 59805,
+   "multiple": 1.9
   },
   {
    "id": "7lymCCg10U4",
@@ -154,81 +193,28 @@
    "published": "2026-11-25T23:00:31+00:00",
    "url": "https://www.youtube.com/shorts/7lymCCg10U4",
    "shorts": true,
-   "views": 9596,
+   "views": 9611,
    "likes": 157,
-   "viewsGain": 5,
+   "viewsGain": 15,
    "isNew": false,
-   "median": 7891.5,
+   "median": 8100.5,
    "multiple": 1.2
-  },
-  {
-   "id": "X9sD3AwspQ4",
-   "title": "이게 AI가 아니라고?… KFC와 버거킹이 선보인 ‘역대급 비주얼’ 버거 / 14F",
-   "published": "2026-11-25T09:53:44+00:00",
-   "url": "https://www.youtube.com/watch?v=X9sD3AwspQ4",
-   "shorts": false,
-   "views": 65691,
-   "likes": 317,
-   "viewsGain": 54,
-   "isNew": false,
-   "median": 75717,
-   "multiple": 0.9
-  },
-  {
-   "id": "YMBbQzpjexg",
-   "title": "멕시코 킹핀 제거 작전…‘기관총, 유탄 발사기, 장갑차’로 무장한 조직의 극렬 저항 / 14F",
-   "published": "2026-11-25T09:00:14+00:00",
-   "url": "https://www.youtube.com/watch?v=YMBbQzpjexg",
-   "shorts": false,
-   "views": 266945,
-   "likes": 870,
-   "viewsGain": 610,
-   "isNew": false,
-   "median": 75717,
-   "multiple": 3.5
-  },
-  {
-   "id": "Nn_kaMW9nkY",
-   "title": "우크라이나 전쟁 끝낼 수 있을까…미·중·러 정상회담 뒤 러시아의 계산 / 14F",
-   "published": "2026-11-25T08:30:14+00:00",
-   "url": "https://www.youtube.com/watch?v=Nn_kaMW9nkY",
-   "shorts": false,
-   "views": 203197,
-   "likes": 974,
-   "viewsGain": 618,
-   "isNew": false,
-   "median": 75717,
-   "multiple": 2.7
   }
  ],
  "viral": [
   {
    "title": "환타 차별론? 이건 환타 입장도 들어봐야한다🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=oqDrt-6gf2A",
-   "views": 404343,
-   "multiple": 5.3,
+   "views": 475925,
+   "multiple": 8.0,
    "shorts": false
   },
   {
    "title": "우주 종말을 피할 수 없는 이유 #shorts",
    "url": "https://www.youtube.com/shorts/qCt7ThVG1N0",
-   "views": 31067,
+   "views": 31469,
    "multiple": 3.9,
    "shorts": true
-  },
-  {
-   "title": "멕시코 킹핀 제거 작전…‘기관총, 유탄 발사기, 장갑차’로 무장한 조직의 극렬 저항 / 14F",
-   "url": "https://www.youtube.com/watch?v=YMBbQzpjexg",
-   "views": 266945,
-   "multiple": 3.5,
-   "shorts": false
-  },
-  {
-   "title": "우크라이나 전쟁 끝낼 수 있을까…미·중·러 정상회담 뒤 러시아의 계산 / 14F",
-   "url": "https://www.youtube.com/watch?v=Nn_kaMW9nkY",
-   "views": 203197,
-   "multiple": 2.7,
-   "shorts": false
   }
  ]
 }

@@ -3,19 +3,58 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-01T12:07+09:00",
+ "checkedAt": "2026-12-01T20:28+09:00",
  "videos": [
+  {
+   "id": "NyEEEanORYI",
+   "title": "유튜버가 장사하면 돈을 얼마나 벌까?",
+   "published": "2026-12-01T09:00:08+00:00",
+   "url": "https://www.youtube.com/watch?v=NyEEEanORYI",
+   "shorts": false,
+   "views": 29273,
+   "likes": 577,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 162480.0,
+   "multiple": 0.2
+  },
+  {
+   "id": "GNM1a8mU8WQ",
+   "title": "AI 경제 1분 요약",
+   "published": "2026-12-01T08:04:03+00:00",
+   "url": "https://www.youtube.com/shorts/GNM1a8mU8WQ",
+   "shorts": true,
+   "views": 32426,
+   "likes": 408,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 73146,
+   "multiple": 0.4
+  },
+  {
+   "id": "SJAx96uzfck",
+   "title": "미국인이 한국주식 못사는 이유",
+   "published": "2026-12-01T03:32:09+00:00",
+   "url": "https://www.youtube.com/shorts/SJAx96uzfck",
+   "shorts": true,
+   "views": 26619,
+   "likes": 264,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 73146,
+   "multiple": 0.4
+  },
   {
    "id": "LkfIYZkDknA",
    "title": "황동현 '증안펀드의 힘인가? 11월 막판 상승한 국장'ㅣ니니 '넥스트 한정선은 뭐가 될까?'ㅣ이영곤, 한상원 'AI 반도체 사이클은 끝인건가?'",
    "published": "2026-11-30T13:15:51+00:00",
    "url": "https://www.youtube.com/watch?v=LkfIYZkDknA",
    "shorts": false,
-   "views": 139080,
-   "likes": 774,
-   "viewsGain": 6907,
+   "views": 149181,
+   "likes": 797,
+   "viewsGain": 10101,
    "isNew": false,
-   "median": 154250,
+   "median": 162480.0,
    "multiple": 0.9
   },
   {
@@ -24,11 +63,11 @@
    "published": "2026-11-29T10:23:01+00:00",
    "url": "https://www.youtube.com/watch?v=XsE_CO2EuPQ",
    "shorts": false,
-   "views": 224865,
-   "likes": 942,
-   "viewsGain": 5216,
+   "views": 242288,
+   "likes": 1011,
+   "viewsGain": 17423,
    "isNew": false,
-   "median": 154250,
+   "median": 162480.0,
    "multiple": 1.5
   },
   {
@@ -37,12 +76,12 @@
    "published": "2026-11-29T02:38:26+00:00",
    "url": "https://www.youtube.com/shorts/Dw2OJPvt3co",
    "shorts": true,
-   "views": 59362,
-   "likes": 593,
-   "viewsGain": 896,
+   "views": 61114,
+   "likes": 614,
+   "viewsGain": 1752,
    "isNew": false,
-   "median": 122290.0,
-   "multiple": 0.5
+   "median": 73146,
+   "multiple": 0.8
   },
   {
    "id": "utFDHSWfDLg",
@@ -50,12 +89,12 @@
    "published": "2026-11-29T02:37:32+00:00",
    "url": "https://www.youtube.com/shorts/utFDHSWfDLg",
    "shorts": true,
-   "views": 101135,
-   "likes": 818,
-   "viewsGain": 1785,
+   "views": 105352,
+   "likes": 865,
+   "viewsGain": 4217,
    "isNew": false,
-   "median": 122290.0,
-   "multiple": 0.8
+   "median": 73146,
+   "multiple": 1.4
   },
   {
    "id": "AAB_D0LQoVs",
@@ -63,12 +102,12 @@
    "published": "2026-11-28T09:00:38+00:00",
    "url": "https://www.youtube.com/watch?v=AAB_D0LQoVs",
    "shorts": false,
-   "views": 255508,
-   "likes": 1769,
-   "viewsGain": 3228,
+   "views": 263724,
+   "likes": 1801,
+   "viewsGain": 8216,
    "isNew": false,
-   "median": 154250,
-   "multiple": 1.7
+   "median": 162480.0,
+   "multiple": 1.6
   },
   {
    "id": "yqPEhob6ryE",
@@ -76,12 +115,12 @@
    "published": "2026-11-28T08:01:11+00:00",
    "url": "https://www.youtube.com/shorts/yqPEhob6ryE",
    "shorts": true,
-   "views": 148952,
-   "likes": 851,
-   "viewsGain": 2933,
+   "views": 153593,
+   "likes": 869,
+   "viewsGain": 4641,
    "isNew": false,
-   "median": 122290.0,
-   "multiple": 1.2
+   "median": 73146,
+   "multiple": 2.1
   },
   {
    "id": "ovUPoUQcA8U",
@@ -89,11 +128,11 @@
    "published": "2026-11-28T04:00:32+00:00",
    "url": "https://www.youtube.com/watch?v=ovUPoUQcA8U",
    "shorts": false,
-   "views": 169695,
-   "likes": 779,
-   "viewsGain": 3611,
+   "views": 175779,
+   "likes": 792,
+   "viewsGain": 6084,
    "isNew": false,
-   "median": 154250,
+   "median": 162480.0,
    "multiple": 1.1
   },
   {
@@ -102,12 +141,12 @@
    "published": "2026-11-28T01:39:00+00:00",
    "url": "https://www.youtube.com/shorts/2GM7yzsyQyE",
    "shorts": true,
-   "views": 31795,
-   "likes": 316,
-   "viewsGain": 164,
+   "views": 32114,
+   "likes": 318,
+   "viewsGain": 319,
    "isNew": false,
-   "median": 122290.0,
-   "multiple": 0.3
+   "median": 73146,
+   "multiple": 0.4
   },
   {
    "id": "13Xil66kz_c",
@@ -115,12 +154,12 @@
    "published": "2026-11-27T08:00:07+00:00",
    "url": "https://www.youtube.com/shorts/13Xil66kz_c",
    "shorts": true,
-   "views": 176138,
-   "likes": 2757,
-   "viewsGain": 1403,
+   "views": 178341,
+   "likes": 2791,
+   "viewsGain": 2203,
    "isNew": false,
-   "median": 122290.0,
-   "multiple": 1.4
+   "median": 73146,
+   "multiple": 2.4
   },
   {
    "id": "UL0jvyJ8oQw",
@@ -128,11 +167,11 @@
    "published": "2026-11-27T06:47:50+00:00",
    "url": "https://www.youtube.com/watch?v=UL0jvyJ8oQw",
    "shorts": false,
-   "views": 122813,
+   "views": 123135,
    "likes": 626,
-   "viewsGain": 137,
+   "viewsGain": 322,
    "isNew": false,
-   "median": 154250,
+   "median": 162480.0,
    "multiple": 0.8
   },
   {
@@ -141,12 +180,12 @@
    "published": "2026-11-27T02:52:59+00:00",
    "url": "https://www.youtube.com/shorts/bAAg3rlE7mI",
    "shorts": true,
-   "views": 72622,
-   "likes": 625,
-   "viewsGain": 211,
+   "views": 73146,
+   "likes": 627,
+   "viewsGain": 524,
    "isNew": false,
-   "median": 122290.0,
-   "multiple": 0.6
+   "median": 73146,
+   "multiple": 1.0
   },
   {
    "id": "7LtVUPQK5cQ",
@@ -154,59 +193,34 @@
    "published": "2026-11-27T02:43:41+00:00",
    "url": "https://www.youtube.com/shorts/7LtVUPQK5cQ",
    "shorts": true,
-   "views": 143445,
-   "likes": 875,
-   "viewsGain": 407,
+   "views": 144496,
+   "likes": 876,
+   "viewsGain": 1051,
    "isNew": false,
-   "median": 122290.0,
-   "multiple": 1.2
-  },
-  {
-   "id": "LPDBEZVXd8k",
-   "title": "🔴 LIVE [슈카의 시황방송] 11월26일ㅣ트럼프는 관심이 고프다",
-   "published": "2026-11-26T06:35:34+00:00",
-   "url": "https://www.youtube.com/watch?v=LPDBEZVXd8k",
-   "shorts": false,
-   "views": 149238,
-   "likes": 946,
-   "viewsGain": 44,
-   "isNew": false,
-   "median": 154250,
-   "multiple": 1.0
-  },
-  {
-   "id": "m448Hr6RbpE",
-   "title": "시장이 맞고 내가 틀렸다",
-   "published": "2026-11-26T03:04:44+00:00",
-   "url": "https://www.youtube.com/shorts/m448Hr6RbpE",
-   "shorts": true,
-   "views": 286867,
-   "likes": 1431,
-   "viewsGain": 1010,
-   "isNew": false,
-   "median": 122290.0,
-   "multiple": 2.3
-  },
-  {
-   "id": "da6VbUcLKjY",
-   "title": "🔴 LIVE [미장은지금] 월가가 버블을 말하지 않는 이유",
-   "published": "2026-11-25T11:47:27+00:00",
-   "url": "https://www.youtube.com/watch?v=da6VbUcLKjY",
-   "shorts": false,
-   "views": 154250,
-   "likes": 1025,
-   "viewsGain": 117,
-   "isNew": false,
-   "median": 154250,
-   "multiple": 1.0
+   "median": 73146,
+   "multiple": 2.0
   }
  ],
  "viral": [
   {
-   "title": "시장이 맞고 내가 틀렸다",
-   "url": "https://www.youtube.com/shorts/m448Hr6RbpE",
-   "views": 286867,
-   "multiple": 2.3,
+   "title": "옷을 왜 그렇게 입니?",
+   "url": "https://www.youtube.com/shorts/13Xil66kz_c",
+   "views": 178341,
+   "multiple": 2.4,
+   "shorts": true
+  },
+  {
+   "title": "얼마 찍히면 퇴사해요?",
+   "url": "https://www.youtube.com/shorts/yqPEhob6ryE",
+   "views": 153593,
+   "multiple": 2.1,
+   "shorts": true
+  },
+  {
+   "title": "주식 하지 마세요 그냥",
+   "url": "https://www.youtube.com/shorts/7LtVUPQK5cQ",
+   "views": 144496,
+   "multiple": 2.0,
    "shorts": true
   }
  ]
