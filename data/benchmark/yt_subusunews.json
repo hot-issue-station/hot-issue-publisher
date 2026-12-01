@@ -3,7 +3,7 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-01T07:52+09:00",
+ "checkedAt": "2026-12-01T12:07+09:00",
  "videos": [
   {
    "id": "xvzda-LGhQQ",
@@ -11,11 +11,11 @@
    "published": "2026-11-27T09:00:18+00:00",
    "url": "https://www.youtube.com/shorts/xvzda-LGhQQ",
    "shorts": true,
-   "views": 1895,
+   "views": 1912,
    "likes": 10,
-   "viewsGain": 69,
+   "viewsGain": 17,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 0.3
   },
   {
@@ -24,12 +24,12 @@
    "published": "2026-11-27T09:00:06+00:00",
    "url": "https://www.youtube.com/shorts/2dCYqt4FoJ8",
    "shorts": true,
-   "views": 4121,
-   "likes": 74,
-   "viewsGain": 299,
+   "views": 4485,
+   "likes": 81,
+   "viewsGain": 364,
    "isNew": false,
-   "median": 5940.5,
-   "multiple": 0.7
+   "median": 5945.0,
+   "multiple": 0.8
   },
   {
    "id": "ERL9tqzCHhs",
@@ -37,11 +37,11 @@
    "published": "2026-11-27T09:00:03+00:00",
    "url": "https://www.youtube.com/shorts/ERL9tqzCHhs",
    "shorts": true,
-   "views": 1836,
-   "likes": 6,
-   "viewsGain": 20,
+   "views": 1837,
+   "likes": 7,
+   "viewsGain": 1,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 0.3
   },
   {
@@ -52,9 +52,9 @@
    "shorts": true,
    "views": 1631,
    "likes": 6,
-   "viewsGain": 6,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 0.3
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-11-26T09:00:08+00:00",
    "url": "https://www.youtube.com/shorts/nFs1uGiMD2c",
    "shorts": true,
-   "views": 2977,
+   "views": 2978,
    "likes": 81,
-   "viewsGain": 11,
+   "viewsGain": 1,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 0.5
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-11-26T09:00:05+00:00",
    "url": "https://www.youtube.com/shorts/7DFYb61iXC8",
    "shorts": true,
-   "views": 4198,
+   "views": 4197,
    "likes": 149,
-   "viewsGain": 17,
+   "viewsGain": -1,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 0.7
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-11-25T09:00:34+00:00",
    "url": "https://www.youtube.com/shorts/VYC_AREIZ-Y",
    "shorts": true,
-   "views": 5876,
+   "views": 5882,
    "likes": 88,
-   "viewsGain": 18,
+   "viewsGain": 6,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 1.0
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-11-25T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/jCq8RP8S-Kk",
    "shorts": true,
-   "views": 7455,
+   "views": 7464,
    "likes": 59,
-   "viewsGain": 33,
+   "viewsGain": 9,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 1.3
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-11-25T09:00:14+00:00",
    "url": "https://www.youtube.com/shorts/eYmS_0_NvCM",
    "shorts": true,
-   "views": 6098,
+   "views": 6099,
    "likes": 113,
-   "viewsGain": 8,
+   "viewsGain": 1,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 1.0
   },
   {
@@ -130,9 +130,9 @@
    "shorts": true,
    "views": 9082,
    "likes": 97,
-   "viewsGain": 8,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 1.5
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-11-24T09:32:32+00:00",
    "url": "https://www.youtube.com/shorts/9tcTOay3lzA",
    "shorts": true,
-   "views": 8881,
+   "views": 8895,
    "likes": 256,
-   "viewsGain": 28,
+   "viewsGain": 14,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 1.5
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-11-24T09:31:18+00:00",
    "url": "https://www.youtube.com/shorts/uy1NI4tsPiU",
    "shorts": true,
-   "views": 6005,
+   "views": 6008,
    "likes": 134,
-   "viewsGain": 13,
+   "viewsGain": 3,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 1.0
   },
   {
@@ -167,9 +167,9 @@
    "published": "2026-11-24T09:00:01+00:00",
    "url": "https://www.youtube.com/watch?v=unZzsissHE4",
    "shorts": false,
-   "views": 140400,
-   "likes": 893,
-   "viewsGain": 4890,
+   "views": 143188,
+   "likes": 895,
+   "viewsGain": 2788,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -180,11 +180,11 @@
    "published": "2026-11-20T09:00:22+00:00",
    "url": "https://www.youtube.com/shorts/yjBIZCfeUHo",
    "shorts": true,
-   "views": 31139,
+   "views": 31151,
    "likes": 394,
-   "viewsGain": 36,
+   "viewsGain": 12,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 5.2
   },
   {
@@ -195,9 +195,9 @@
    "shorts": true,
    "views": 12854,
    "likes": 82,
-   "viewsGain": 7,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 5940.5,
+   "median": 5945.0,
    "multiple": 2.2
   }
  ],
@@ -205,7 +205,7 @@
   {
    "title": "그래서 도대체 언제 가?",
    "url": "https://www.youtube.com/shorts/yjBIZCfeUHo",
-   "views": 31139,
+   "views": 31151,
    "multiple": 5.2,
    "shorts": true
   },

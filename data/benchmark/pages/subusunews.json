@@ -1,41 +1,41 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-01T07:52+09:00",
+ "checkedAt": "2026-12-01T12:07+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "wszShS-sGCA",
    "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
-   "views": 2900,
-   "viewsText": "조회수 2.9천회",
+   "views": 4300,
+   "viewsText": "조회수 4.3천회",
    "published": "",
    "kind": "short",
-   "gain": 1200
+   "gain": 1400
   },
   {
    "id": "-TfnBjghOe8",
    "title": "AI 활용곡에 저작권을 인정해도 될까? #가요 #shorts #스브스뉴스",
-   "views": 4900,
-   "viewsText": "조회수 4.9천회",
+   "views": 5900,
+   "viewsText": "조회수 5.9천회",
+   "published": "",
+   "kind": "short",
+   "gain": 1000
+  },
+  {
+   "id": "lTzJNu5qVzo",
+   "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
+   "views": 4100,
+   "viewsText": "조회수 4.1천회",
    "published": "",
    "kind": "short",
    "gain": 1600
   },
   {
-   "id": "lTzJNu5qVzo",
-   "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 2500,
-   "viewsText": "조회수 2.5천회",
-   "published": "",
-   "kind": "short",
-   "gain": 600
-  },
-  {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 94000,
-   "viewsText": "조회수 9.4만회",
+   "views": 100000,
+   "viewsText": "조회수 10만회",
    "published": "",
    "kind": "short",
    "gain": 6000
@@ -47,7 +47,7 @@
    "viewsText": "조회수 2.1천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "EZu61uKmqc0",
@@ -56,7 +56,7 @@
    "viewsText": "조회수 3.2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "j3LgR6hsgPk",
@@ -65,7 +65,7 @@
    "viewsText": "조회수 2.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "H0oMRvG24ME",
@@ -74,7 +74,7 @@
    "viewsText": "조회수 1.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "PCy26LeGIOw",
@@ -83,7 +83,7 @@
    "viewsText": "조회수 4.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "4_31Lr1PZEQ",
@@ -92,7 +92,7 @@
    "viewsText": "조회수 9.8천회",
    "published": "",
    "kind": "short",
-   "gain": -200
+   "gain": 0
   },
   {
    "id": "kRlR1YYaf58",
@@ -110,7 +110,7 @@
    "viewsText": "조회수 1.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "ClbUf7jM_iM",
@@ -137,7 +137,7 @@
    "viewsText": "조회수 5.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "Idxf2CIVpa4",
@@ -164,7 +164,7 @@
    "viewsText": "조회수 1.9천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "RhPkw9_bvEo",
@@ -196,11 +196,11 @@
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 23000,
-   "viewsText": "조회수 2.3만회",
+   "views": 24000,
+   "viewsText": "조회수 2.4만회",
    "published": "",
    "kind": "short",
-   "gain": 5000
+   "gain": 1000
   },
   {
    "id": "NjXfRwPyMdw",
@@ -259,8 +259,8 @@
   {
    "id": "PcOWHA81IJY",
    "title": "글로벌 인재와 기업이 만났다? 외국인취업채용박람회 후기 #취업 #shorts #스브스뉴스",
-   "views": 22000,
-   "viewsText": "조회수 2.2만회",
+   "views": 24000,
+   "viewsText": "조회수 2.4만회",
    "published": "",
    "kind": "short",
    "gain": 2000
@@ -286,11 +286,11 @@
   {
    "id": "ZhLZHImIb1E",
    "title": "추억의 드라마 속 ‘그곳’으로 직접 떠날 수 있는 핫플 여행지  #shorts / 스브스뉴스",
-   "views": 27000,
-   "viewsText": "조회수 2.7만회",
+   "views": 28000,
+   "viewsText": "조회수 2.8만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 1000
   },
   {
    "id": "JOYjvxU9AMs",
@@ -322,11 +322,11 @@
   {
    "id": "y6vCxLpdqds",
    "title": "한전에서 또다시 개인정보 유출 사고 #한전 #shorts #스브스뉴스",
-   "views": 6500,
-   "viewsText": "조회수 6.5천회",
+   "views": 6600,
+   "viewsText": "조회수 6.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "vDHKpDygPZY",
