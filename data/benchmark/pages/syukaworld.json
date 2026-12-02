@@ -1,7 +1,7 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-02T08:35+09:00",
+ "checkedAt": "2026-12-02T16:14+09:00",
  "subscribers": "374만",
  "videos": [
   {
@@ -11,7 +11,7 @@
    "viewsText": "조회수 59만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "7RK0-KngzOo",
@@ -146,7 +146,7 @@
    "viewsText": "조회수 54만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "UfwnDQNYiLI",

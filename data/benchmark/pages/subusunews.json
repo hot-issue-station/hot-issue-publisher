@@ -1,78 +1,88 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-02T08:35+09:00",
+ "checkedAt": "2026-12-02T16:14+09:00",
  "subscribers": "145만",
  "videos": [
   {
-   "id": "KGXWxwsySVs",
-   "title": "서울 한복판에 위치한 불법 성매매 집결지 #성매매 #shorts #스브스뉴스",
-   "views": 5300,
-   "viewsText": "조회수 5.3천회",
+   "id": "SArik_2u_Tk",
+   "title": "가챠 확률 공개 이거 진짜 필요함 #가챠 #shorts #스브스뉴스",
+   "views": 973,
+   "viewsText": "조회수 973회",
    "published": "",
    "kind": "short"
+  },
+  {
+   "id": "KGXWxwsySVs",
+   "title": "서울 한복판에 위치한 불법 성매매 집결지 #성매매 #shorts #스브스뉴스",
+   "views": 8300,
+   "viewsText": "조회수 8.3천회",
+   "published": "",
+   "kind": "short",
+   "gain": 3000
   },
   {
    "id": "XQ4gsAggw_I",
    "title": "의.심.돼. #가챠 #shorts #스브스뉴스",
-   "views": 2500,
-   "viewsText": "조회수 2.5천회",
+   "views": 3500,
+   "viewsText": "조회수 3.5천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1000
   },
   {
    "id": "5woaZj7DyAU",
    "title": "바람 맞으면 유독 더 간지러운 사람? #두드러기 #shorts #스브스뉴스",
-   "views": 4000,
-   "viewsText": "조회수 4천회",
+   "views": 4900,
+   "viewsText": "조회수 4.9천회",
    "published": "",
    "kind": "short",
-   "gain": 3691
+   "gain": 900
   },
   {
    "id": "wszShS-sGCA",
    "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
-   "views": 7400,
-   "viewsText": "조회수 7.4천회",
+   "views": 7700,
+   "viewsText": "조회수 7.7천회",
    "published": "",
    "kind": "short",
-   "gain": 1300
+   "gain": 300
   },
   {
    "id": "-TfnBjghOe8",
    "title": "AI 활용곡에 저작권을 인정해도 될까? #가요 #shorts #스브스뉴스",
-   "views": 8900,
-   "viewsText": "조회수 8.9천회",
+   "views": 9300,
+   "viewsText": "조회수 9.3천회",
    "published": "",
    "kind": "short",
-   "gain": 1200
+   "gain": 400
   },
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 5400,
-   "viewsText": "조회수 5.4천회",
+   "views": 5700,
+   "viewsText": "조회수 5.7천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 300
   },
   {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 180000,
-   "viewsText": "조회수 18만회",
+   "views": 200000,
+   "viewsText": "조회수 20만회",
    "published": "",
    "kind": "short",
-   "gain": 30000
+   "gain": 20000
   },
   {
    "id": "vGobpdPJ7rc",
    "title": "너 그때 전 남친한테 연락 온 거 어떻게 됐어?",
-   "views": 2200,
-   "viewsText": "조회수 2.2천회",
+   "views": 2300,
+   "viewsText": "조회수 2.3천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "EZu61uKmqc0",
@@ -81,7 +91,7 @@
    "viewsText": "조회수 3.4천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "j3LgR6hsgPk",
@@ -90,16 +100,16 @@
    "viewsText": "조회수 2.9천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "H0oMRvG24ME",
    "title": "꼰대 vs 조언",
-   "views": 1800,
-   "viewsText": "조회수 1.8천회",
+   "views": 1900,
+   "viewsText": "조회수 1.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "PCy26LeGIOw",
@@ -108,7 +118,7 @@
    "viewsText": "조회수 5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "4_31Lr1PZEQ",
@@ -117,7 +127,7 @@
    "viewsText": "조회수 1.8만회",
    "published": "",
    "kind": "short",
-   "gain": 8000
+   "gain": 0
   },
   {
    "id": "kRlR1YYaf58",
@@ -167,11 +177,11 @@
   {
    "id": "Idxf2CIVpa4",
    "title": "13살 김주애, 사실 후계자 아닐 것? #북한 #shorts #스브스뉴스",
-   "views": 3400,
-   "viewsText": "조회수 3.4천회",
+   "views": 3500,
+   "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "QrEi5mDqnkY",
@@ -180,7 +190,7 @@
    "viewsText": "조회수 4.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "HimIuWwzJnE",
@@ -198,7 +208,7 @@
    "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "BM6xiPxwNxo",
@@ -221,11 +231,11 @@
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 32000,
-   "viewsText": "조회수 3.2만회",
+   "views": 36000,
+   "viewsText": "조회수 3.6만회",
    "published": "",
    "kind": "short",
-   "gain": 5000
+   "gain": 4000
   },
   {
    "id": "NjXfRwPyMdw",
@@ -279,16 +289,16 @@
    "viewsText": "조회수 9.3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "PcOWHA81IJY",
    "title": "글로벌 인재와 기업이 만났다? 외국인취업채용박람회 후기 #취업 #shorts #스브스뉴스",
-   "views": 36000,
-   "viewsText": "조회수 3.6만회",
+   "views": 39000,
+   "viewsText": "조회수 3.9만회",
    "published": "",
    "kind": "short",
-   "gain": 8000
+   "gain": 3000
   },
   {
    "id": "z4Iick_S-fY",
@@ -311,11 +321,11 @@
   {
    "id": "ZhLZHImIb1E",
    "title": "추억의 드라마 속 ‘그곳’으로 직접 떠날 수 있는 핫플 여행지  #shorts / 스브스뉴스",
-   "views": 41000,
-   "viewsText": "조회수 4.1만회",
+   "views": 44000,
+   "viewsText": "조회수 4.4만회",
    "published": "",
    "kind": "short",
-   "gain": 8000
+   "gain": 3000
   },
   {
    "id": "JOYjvxU9AMs",
@@ -349,15 +359,6 @@
    "title": "한전에서 또다시 개인정보 유출 사고 #한전 #shorts #스브스뉴스",
    "views": 6600,
    "viewsText": "조회수 6.6천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "vDHKpDygPZY",
-   "title": "당신이 몰랐던 농심 너구리의 정체 #너구리 #shorts #스브스뉴스",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
    "gain": 0
