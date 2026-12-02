@@ -1,52 +1,53 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-12-02T16:14+09:00",
+ "checkedAt": "2026-12-02T20:16+09:00",
  "subscribers": "239만",
  "videos": [
   {
    "id": "6RzYtZwzqfI",
    "title": "한국 vs 이탈리아 환타 비교 시음ㄷㄷ #shorts",
-   "views": 1900,
-   "viewsText": "조회수 1.9천회",
+   "views": 3200,
+   "viewsText": "조회수 3.2천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1300
   },
   {
    "id": "hXzmW7QJ6O8",
    "title": "광화문에서 전국 빵집 털어왔습니다🥖 #shorts",
-   "views": 5400,
-   "viewsText": "조회수 5.4천회",
+   "views": 5500,
+   "viewsText": "조회수 5.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "hpYeFzB7Weg",
    "title": "최근에 캐비어 먹어본 사람? #shorts",
-   "views": 9100,
-   "viewsText": "조회수 9.1천회",
+   "views": 9200,
+   "viewsText": "조회수 9.2천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "qCt7ThVG1N0",
    "title": "우주 종말을 피할 수 없는 이유 #shorts",
-   "views": 32000,
-   "viewsText": "조회수 3.2만회",
+   "views": 33000,
+   "viewsText": "조회수 3.3만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "UzczY-i4a8g",
    "title": "Korea is living 2050 #shorts",
-   "views": 5700,
-   "viewsText": "조회수 5.7천회",
+   "views": 5800,
+   "viewsText": "조회수 5.8천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "pC8PrVAycNI",
@@ -64,7 +65,7 @@
    "viewsText": "조회수 9.5천회",
    "published": "",
    "kind": "short",
-   "gain": -100
+   "gain": 0
   },
   {
    "id": "CnZGi2F1T3M",

@@ -1,79 +1,120 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-02T16:14+09:00",
+ "checkedAt": "2026-12-02T20:16+09:00",
  "subscribers": "145만",
  "videos": [
   {
-   "id": "SArik_2u_Tk",
-   "title": "가챠 확률 공개 이거 진짜 필요함 #가챠 #shorts #스브스뉴스",
-   "views": 973,
-   "viewsText": "조회수 973회",
+   "id": "fhUUXHFUiWQ",
+   "title": "내부 직원들 폭로 줄줄이 터지고 있다는 DL그룹 갑질 의혹 근황 #폭로 #shorts #스브스뉴스",
+   "views": 251,
+   "viewsText": "조회수 251회",
    "published": "",
    "kind": "short"
   },
   {
-   "id": "KGXWxwsySVs",
-   "title": "서울 한복판에 위치한 불법 성매매 집결지 #성매매 #shorts #스브스뉴스",
-   "views": 8300,
-   "viewsText": "조회수 8.3천회",
+   "id": "e9X3JRT0US8",
+   "title": "화장실에서도 지켜야 할 매너가 있다고?",
+   "views": 446,
+   "viewsText": "조회수 446회",
    "published": "",
-   "kind": "short",
-   "gain": 3000
+   "kind": "short"
   },
   {
-   "id": "XQ4gsAggw_I",
-   "title": "의.심.돼. #가챠 #shorts #스브스뉴스",
-   "views": 3500,
-   "viewsText": "조회수 3.5천회",
+   "id": "63KBgs8jHfI",
+   "title": "요즘 MZ 직원들이 퇴근할 때 하는 말",
+   "views": 1200,
+   "viewsText": "조회수 1.2천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "CfqpVESNfkg",
+   "title": "직장에서 제일 꼴 보기 싫은 ‘이 행동'",
+   "views": 1000,
+   "viewsText": "조회수 1천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "MCjV8t2Ec88",
+   "title": "법카로 밥 사주는 썸남 이해 가능?",
+   "views": 1700,
+   "viewsText": "조회수 1.7천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "SArik_2u_Tk",
+   "title": "가챠 확률 공개 이거 진짜 필요함 #가챠 #shorts #스브스뉴스",
+   "views": 1300,
+   "viewsText": "조회수 1.3천회",
+   "published": "",
+   "kind": "short",
+   "gain": 327
+  },
+  {
+   "id": "KGXWxwsySVs",
+   "title": "서울 한복판에 위치한 불법 성매매 집결지 #성매매 #shorts #스브스뉴스",
+   "views": 9300,
+   "viewsText": "조회수 9.3천회",
    "published": "",
    "kind": "short",
    "gain": 1000
   },
   {
-   "id": "5woaZj7DyAU",
-   "title": "바람 맞으면 유독 더 간지러운 사람? #두드러기 #shorts #스브스뉴스",
-   "views": 4900,
-   "viewsText": "조회수 4.9천회",
-   "published": "",
-   "kind": "short",
-   "gain": 900
-  },
-  {
-   "id": "wszShS-sGCA",
-   "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
-   "views": 7700,
-   "viewsText": "조회수 7.7천회",
+   "id": "XQ4gsAggw_I",
+   "title": "의.심.돼. #가챠 #shorts #스브스뉴스",
+   "views": 3800,
+   "viewsText": "조회수 3.8천회",
    "published": "",
    "kind": "short",
    "gain": 300
   },
   {
-   "id": "-TfnBjghOe8",
-   "title": "AI 활용곡에 저작권을 인정해도 될까? #가요 #shorts #스브스뉴스",
-   "views": 9300,
-   "viewsText": "조회수 9.3천회",
+   "id": "5woaZj7DyAU",
+   "title": "바람 맞으면 유독 더 간지러운 사람? #두드러기 #shorts #스브스뉴스",
+   "views": 5300,
+   "viewsText": "조회수 5.3천회",
    "published": "",
    "kind": "short",
    "gain": 400
   },
   {
-   "id": "lTzJNu5qVzo",
-   "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 5700,
-   "viewsText": "조회수 5.7천회",
+   "id": "wszShS-sGCA",
+   "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
+   "views": 7800,
+   "viewsText": "조회수 7.8천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 100
+  },
+  {
+   "id": "-TfnBjghOe8",
+   "title": "AI 활용곡에 저작권을 인정해도 될까? #가요 #shorts #스브스뉴스",
+   "views": 9400,
+   "viewsText": "조회수 9.4천회",
+   "published": "",
+   "kind": "short",
+   "gain": 100
+  },
+  {
+   "id": "lTzJNu5qVzo",
+   "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
+   "views": 5800,
+   "viewsText": "조회수 5.8천회",
+   "published": "",
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 200000,
-   "viewsText": "조회수 20만회",
+   "views": 210000,
+   "viewsText": "조회수 21만회",
    "published": "",
    "kind": "short",
-   "gain": 20000
+   "gain": 10000
   },
   {
    "id": "vGobpdPJ7rc",
@@ -82,16 +123,16 @@
    "viewsText": "조회수 2.3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "EZu61uKmqc0",
    "title": "한 입만 마셔봐 제발~ 안 마신다고 했잖아!",
-   "views": 3400,
-   "viewsText": "조회수 3.4천회",
+   "views": 3500,
+   "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "j3LgR6hsgPk",
@@ -109,7 +150,7 @@
    "viewsText": "조회수 1.9천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "PCy26LeGIOw",
@@ -181,7 +222,7 @@
    "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "QrEi5mDqnkY",
@@ -231,11 +272,11 @@
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 36000,
-   "viewsText": "조회수 3.6만회",
+   "views": 37000,
+   "viewsText": "조회수 3.7만회",
    "published": "",
    "kind": "short",
-   "gain": 4000
+   "gain": 1000
   },
   {
    "id": "NjXfRwPyMdw",
@@ -294,8 +335,8 @@
   {
    "id": "PcOWHA81IJY",
    "title": "글로벌 인재와 기업이 만났다? 외국인취업채용박람회 후기 #취업 #shorts #스브스뉴스",
-   "views": 39000,
-   "viewsText": "조회수 3.9만회",
+   "views": 42000,
+   "viewsText": "조회수 4.2만회",
    "published": "",
    "kind": "short",
    "gain": 3000
@@ -314,51 +355,6 @@
    "title": "블프라고 방심하지 말자... #블프 #shorts #스브스뉴스",
    "views": 10000,
    "viewsText": "조회수 1만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "ZhLZHImIb1E",
-   "title": "추억의 드라마 속 ‘그곳’으로 직접 떠날 수 있는 핫플 여행지  #shorts / 스브스뉴스",
-   "views": 44000,
-   "viewsText": "조회수 4.4만회",
-   "published": "",
-   "kind": "short",
-   "gain": 3000
-  },
-  {
-   "id": "JOYjvxU9AMs",
-   "title": "돈벌이 수단까지 된 요즘 학교 폭력 근황 #신종학폭 #shorts #스브스뉴스",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "KDehtM0Jz0Y",
-   "title": "이미 작년에 AI 의혹으로 재시험 치렀다는 ‘이 나라’ #아르헨티나 #shorts #스브스뉴스",
-   "views": 7500,
-   "viewsText": "조회수 7.5천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "PQeUrlmMlGE",
-   "title": "합의라는 이름하에 가해지는 무차별 학교 폭력 #야차룰 #shorts #스브스뉴스",
-   "views": 3200,
-   "viewsText": "조회수 3.2천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "y6vCxLpdqds",
-   "title": "한전에서 또다시 개인정보 유출 사고 #한전 #shorts #스브스뉴스",
-   "views": 6600,
-   "viewsText": "조회수 6.6천회",
    "published": "",
    "kind": "short",
    "gain": 0

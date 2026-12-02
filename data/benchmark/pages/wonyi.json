@@ -1,7 +1,7 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-02T16:14+09:00",
+ "checkedAt": "2026-12-02T20:16+09:00",
  "subscribers": "247만",
  "videos": [
   {
@@ -11,16 +11,16 @@
    "viewsText": "조회수 151만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "kfK-LENbEUo",
    "title": "정작가의 컴백을 축하합니다",
-   "views": 1970000,
-   "viewsText": "조회수 197만회",
+   "views": 1980000,
+   "viewsText": "조회수 198만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "DKDmFgXzxs8",
@@ -56,7 +56,7 @@
    "viewsText": "조회수 638만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "GsYq_ouLAMQ",
@@ -110,7 +110,7 @@
    "viewsText": "조회수 1391만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "gNJrbCSN2TM",
@@ -182,7 +182,7 @@
    "viewsText": "조회수 247만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "GUHzPMtxAqY",
