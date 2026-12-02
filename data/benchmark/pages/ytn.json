@@ -1,136 +1,167 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-02T20:16+09:00",
+ "checkedAt": "2026-12-03T02:59+09:00",
  "subscribers": "544만",
  "videos": [
   {
-   "id": "g_gsRyBYNy0",
-   "title": "길거리에서 몸싸움 하는 양홍원 #shorts / YTN",
-   "views": 3900,
-   "viewsText": "조회수 3.9천회",
+   "id": "-h7H5l9WrBA",
+   "title": "[팩트추적] 소방관들 심리 치료 시급한데 지역마다 차이 나는 건강지원 #shrots / YTN",
+   "views": 917,
+   "viewsText": "조회수 917회",
    "published": "",
    "kind": "short"
+  },
+  {
+   "id": "V-WYQ56qu-I",
+   "title": "[팩트추적] 소방관 생명 지키는 장비인데 \"개인장비 40% 사용기한 초과\" #shrots / YTN",
+   "views": 956,
+   "viewsText": "조회수 956회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "ZXe-Rv2o5R4",
+   "title": "[팩트추적] 국가직 전환 됐지만…여전히 부족한 소방 인력 #shrots / YTN",
+   "views": 1400,
+   "viewsText": "조회수 1.4천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "g_gsRyBYNy0",
+   "title": "길거리에서 몸싸움 하는 양홍원 #shorts / YTN",
+   "views": 39000,
+   "viewsText": "조회수 3.9만회",
+   "published": "",
+   "kind": "short",
+   "gain": 35100
   },
   {
    "id": "4YM86ry_RD0",
    "title": "택배차 훔쳤다가 결국 #shorts / YTN",
-   "views": 6000,
-   "viewsText": "조회수 6천회",
+   "views": 11000,
+   "viewsText": "조회수 1.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 5000
   },
   {
    "id": "sFGm1emlt7U",
    "title": "유치원 버스 들이받았다 #shorts / YTN",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
+   "views": 31000,
+   "viewsText": "조회수 3.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 20000
   },
   {
    "id": "CXaHfGsYmEM",
    "title": "베개 뜯자 나온 물건 #shorts / YTN",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "views": 22000,
+   "viewsText": "조회수 2.2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 12000
   },
   {
    "id": "PWi8EaecTBw",
    "title": "양홍원 근황 포착 #shorts / YTN",
-   "views": 30000,
-   "viewsText": "조회수 3만회",
+   "views": 89000,
+   "viewsText": "조회수 8.9만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 59000
   },
   {
    "id": "EFXvcckhFbg",
    "title": "관람객에 불꽃이 그대로… #shorts / YTN",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
+   "views": 18000,
+   "viewsText": "조회수 1.8만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 6000
   },
   {
    "id": "ja7dCErtOBk",
    "title": "추심을 해지한 '이유' #shorts / YTN",
-   "views": 7600,
-   "viewsText": "조회수 7.6천회",
+   "views": 11000,
+   "viewsText": "조회수 1.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 3400
   },
   {
    "id": "iY1RmWM0yu4",
    "title": "'출결냥이' 등장이요 #shorts / YTN",
-   "views": 3100,
-   "viewsText": "조회수 3.1천회",
+   "views": 4100,
+   "viewsText": "조회수 4.1천회",
    "published": "",
    "kind": "short",
-   "gain": 3096
+   "gain": 1000
   },
   {
    "id": "7Gm1JpRGoTQ",
    "title": "600만 뷰 알바생 #shorts / YTN",
-   "views": 29000,
-   "viewsText": "조회수 2.9만회",
+   "views": 88000,
+   "viewsText": "조회수 8.8만회",
    "published": "",
    "kind": "short",
-   "gain": 20300
+   "gain": 59000
   },
   {
    "id": "xPtpXHtK3N4",
    "title": "귀여움이 '복슬복슬' #shorts / YTN",
-   "views": 1700,
-   "viewsText": "조회수 1.7천회",
+   "views": 2100,
+   "viewsText": "조회수 2.1천회",
    "published": "",
    "kind": "short",
-   "gain": 1075
+   "gain": 400
   },
   {
    "id": "8Xt3wJrgeG0",
    "title": "요즘 중학생들 #shorts / YTN",
-   "views": 4600,
-   "viewsText": "조회수 4.6천회",
+   "views": 4900,
+   "viewsText": "조회수 4.9천회",
    "published": "",
    "kind": "short",
-   "gain": 2100
+   "gain": 300
   },
   {
    "id": "MhCZIVC_uSU",
    "title": "러시아 '한낮의 공습' #shorts / YTN",
-   "views": 6600,
-   "viewsText": "조회수 6.6천회",
+   "views": 7400,
+   "viewsText": "조회수 7.4천회",
+   "published": "",
+   "kind": "short",
+   "gain": 800
+  },
+  {
+   "id": "xPaiWxB69Pk",
+   "title": "배고픈데 어쩌라고 #shorts / YTN",
+   "views": 24000,
+   "viewsText": "조회수 2.4만회",
    "published": "",
    "kind": "short",
    "gain": 3000
   },
   {
-   "id": "xPaiWxB69Pk",
-   "title": "배고픈데 어쩌라고 #shorts / YTN",
-   "views": 21000,
-   "viewsText": "조회수 2.1만회",
-   "published": "",
-   "kind": "short",
-   "gain": 9000
-  },
-  {
    "id": "YpmCALQSgpQ",
    "title": "상속 대신 선택한 '00' #shorts / YTN",
-   "views": 39000,
-   "viewsText": "조회수 3.9만회",
+   "views": 65000,
+   "viewsText": "조회수 6.5만회",
    "published": "",
    "kind": "short",
-   "gain": 17000
+   "gain": 26000
   },
   {
    "id": "gsBc7mWwZu8",
    "title": "목숨 끊기 무서워 살인? #shorts / YTN",
-   "views": 94000,
-   "viewsText": "조회수 9.4만회",
+   "views": 140000,
+   "viewsText": "조회수 14만회",
    "published": "",
    "kind": "short",
-   "gain": 43000
+   "gain": 46000
   },
   {
    "id": "Q4TH5kE5aqI",
@@ -139,22 +170,22 @@
    "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 0
   },
   {
    "id": "W7iPyGoXte0",
    "title": "지금 겨울 맞죠? #shorts / YTN",
-   "views": 57000,
-   "viewsText": "조회수 5.7만회",
+   "views": 170000,
+   "viewsText": "조회수 17만회",
    "published": "",
    "kind": "short",
-   "gain": 28000
+   "gain": 113000
   },
   {
    "id": "cIjn8YMxd3g",
    "title": "포르쉐 두고 '튀어' #shorts / YTN",
-   "views": 22000,
-   "viewsText": "조회수 2.2만회",
+   "views": 26000,
+   "viewsText": "조회수 2.6만회",
    "published": "",
    "kind": "short",
    "gain": 4000
@@ -162,17 +193,17 @@
   {
    "id": "o5LVXSn2OEc",
    "title": "워런 버핏 96세로 사망 #shorts / YTN",
-   "views": 79000,
-   "viewsText": "조회수 7.9만회",
+   "views": 100000,
+   "viewsText": "조회수 10만회",
    "published": "",
    "kind": "short",
-   "gain": 24000
+   "gain": 21000
   },
   {
    "id": "X6ntqoyz8_o",
    "title": "북한 전투기에 이게? #shorts / YTN",
-   "views": 20000,
-   "viewsText": "조회수 2만회",
+   "views": 22000,
+   "viewsText": "조회수 2.2만회",
    "published": "",
    "kind": "short",
    "gain": 2000
@@ -180,20 +211,20 @@
   {
    "id": "WGpwF884zlg",
    "title": "AI 사랑할수있나요? #shorts/ YTN",
-   "views": 2200,
-   "viewsText": "조회수 2.2천회",
+   "views": 2300,
+   "viewsText": "조회수 2.3천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "xKWoDdez-yE",
    "title": "학원비 지금이라도 아끼는 방법 #shorts/ YTN",
-   "views": 3700,
-   "viewsText": "조회수 3.7천회",
+   "views": 3800,
+   "viewsText": "조회수 3.8천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "_rmOAxrCLZ8",
@@ -202,13 +233,13 @@
    "viewsText": "조회수 6.4천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "D_Y65BbiRPs",
    "title": "파국 치닫는 중일 관계 #shorts / YTN",
-   "views": 49000,
-   "viewsText": "조회수 4.9만회",
+   "views": 51000,
+   "viewsText": "조회수 5.1만회",
    "published": "",
    "kind": "short",
    "gain": 2000
@@ -216,35 +247,35 @@
   {
    "id": "rij1nlvWV_I",
    "title": "이거 방탄 열차야! #shorts / YTN",
-   "views": 7600,
-   "viewsText": "조회수 7.6천회",
+   "views": 7700,
+   "viewsText": "조회수 7.7천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "7inND3N5baU",
    "title": "천장이 '우르르' #shorts / YTN",
-   "views": 7500,
-   "viewsText": "조회수 7.5천회",
+   "views": 7600,
+   "viewsText": "조회수 7.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "-EVV7GSFu-E",
    "title": "동유럽 피바람 부나 #shorts / YTN",
-   "views": 19000,
-   "viewsText": "조회수 1.9만회",
+   "views": 20000,
+   "viewsText": "조회수 2만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "xefi48oJ1sI",
    "title": "잘 먹겠습니다 #shorts / YTN",
-   "views": 4500,
-   "viewsText": "조회수 4.5천회",
+   "views": 4600,
+   "viewsText": "조회수 4.6천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -252,47 +283,47 @@
   {
    "id": "-5ZeaYjPSkQ",
    "title": "\"이번 폭풍 얕보지 마라\" #shorts / YTN",
-   "views": 5300,
-   "viewsText": "조회수 5.3천회",
+   "views": 5500,
+   "viewsText": "조회수 5.5천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 200
   },
   {
    "id": "vUo_4jhvcyE",
    "title": "스타벅스 고소한 고객 #shorts / YTN",
-   "views": 45000,
-   "viewsText": "조회수 4.5만회",
+   "views": 56000,
+   "viewsText": "조회수 5.6만회",
+   "published": "",
+   "kind": "short",
+   "gain": 11000
+  },
+  {
+   "id": "rPhg_xW2LhI",
+   "title": "아빠 패딩 좀 가져갈게ㅎ #shorts / YTN",
+   "views": 85000,
+   "viewsText": "조회수 8.5만회",
    "published": "",
    "kind": "short",
    "gain": 6000
   },
   {
-   "id": "rPhg_xW2LhI",
-   "title": "아빠 패딩 좀 가져갈게ㅎ #shorts / YTN",
-   "views": 79000,
-   "viewsText": "조회수 7.9만회",
-   "published": "",
-   "kind": "short",
-   "gain": 8000
-  },
-  {
    "id": "3zsyHcleQmI",
    "title": "AI도 한 수 접을 장관 #shorts / YTN",
-   "views": 93000,
-   "viewsText": "조회수 9.3만회",
+   "views": 99000,
+   "viewsText": "조회수 9.9만회",
    "published": "",
    "kind": "short",
-   "gain": 8000
+   "gain": 6000
   },
   {
    "id": "DhF49LBCvfA",
    "title": "영수증 받은 사장님 '경악' #shorts / YTN",
-   "views": 27000,
-   "viewsText": "조회수 2.7만회",
+   "views": 31000,
+   "viewsText": "조회수 3.1만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 4000
   },
   {
    "id": "YA9cSPgDUoI",
@@ -301,16 +332,16 @@
    "viewsText": "조회수 9.1천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "vqbI5qjGnN4",
    "title": "어제자 도쿄 지하철 충격의 사망 사건 #shorts / YTN",
-   "views": 83000,
-   "viewsText": "조회수 8.3만회",
+   "views": 85000,
+   "viewsText": "조회수 8.5만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 2000
   },
   {
    "id": "p7h6xsnGUIQ",
@@ -319,43 +350,16 @@
    "viewsText": "조회수 8.9천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "8Sz3CO5Sf-U",
    "title": "집 보러 왔끼리 #shorts / YTN",
-   "views": 3900,
-   "viewsText": "조회수 3.9천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "AwwaCbJvkZM",
-   "title": "표창 받은 김민 #shorts / YTN",
-   "views": 6900,
-   "viewsText": "조회수 6.9천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "qLgAt0sH4o4",
-   "title": "도장깨기 나선 AI ㄷㄷㄷ #shorts / YTN",
-   "views": 1900,
-   "viewsText": "조회수 1.9천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "WTqefU9lNnc",
-   "title": "풀기만 하면 '13억 원' #shorts / YTN",
    "views": 4000,
    "viewsText": "조회수 4천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   }
  ]
 }

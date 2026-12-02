@@ -1,9 +1,17 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-02T20:16+09:00",
+ "checkedAt": "2026-12-03T02:59+09:00",
  "subscribers": "374만",
  "videos": [
+  {
+   "id": "Q1CYq6iOcKI",
+   "title": "워렌 버핏 옹이 남긴 말",
+   "views": 200000,
+   "viewsText": "조회수 20만회",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "F67XTSCwwQE",
    "title": "감히 황제 자리를 탐한 자",
@@ -74,7 +82,7 @@
    "viewsText": "조회수 31만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "xVKY3CWUoSE",
@@ -169,11 +177,11 @@
   {
    "id": "_Th8Z0aTNmk",
    "title": "주식백화점 大바겐세일",
-   "views": 380000,
-   "viewsText": "조회수 38만회",
+   "views": 390000,
+   "viewsText": "조회수 39만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "hmPXcxP9Wyk",
@@ -351,15 +359,6 @@
    "title": "캐나다 잠수함 한국 수주 불발 원인",
    "views": 370000,
    "viewsText": "조회수 37만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "5lMmjer-KNA",
-   "title": "주식 할때 EPS 알아야 하는 이유",
-   "views": 270000,
-   "viewsText": "조회수 27만회",
    "published": "",
    "kind": "short",
    "gain": 0
