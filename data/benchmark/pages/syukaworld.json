@@ -1,16 +1,17 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-03T02:59+09:00",
+ "checkedAt": "2026-12-03T13:43+09:00",
  "subscribers": "374만",
  "videos": [
   {
    "id": "Q1CYq6iOcKI",
    "title": "워렌 버핏 옹이 남긴 말",
-   "views": 200000,
-   "viewsText": "조회수 20만회",
+   "views": 490000,
+   "viewsText": "조회수 49만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 290000
   },
   {
    "id": "F67XTSCwwQE",
@@ -24,11 +25,11 @@
   {
    "id": "7RK0-KngzOo",
    "title": "주식이 장난이야?",
-   "views": 230000,
-   "viewsText": "조회수 23만회",
+   "views": 240000,
+   "viewsText": "조회수 24만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "xhzS_pawX9Y",
@@ -69,11 +70,11 @@
   {
    "id": "5LEMniVcweU",
    "title": "걱정 노노",
-   "views": 75000,
-   "viewsText": "조회수 7.5만회",
+   "views": 76000,
+   "viewsText": "조회수 7.6만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "xmLFwy-UdNU",
@@ -181,7 +182,7 @@
    "viewsText": "조회수 39만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "hmPXcxP9Wyk",
@@ -303,11 +304,11 @@
   {
    "id": "RciVevkUhXc",
    "title": "저는 물리지 않았습니다.",
-   "views": 640000,
-   "viewsText": "조회수 64만회",
+   "views": 650000,
+   "viewsText": "조회수 65만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "KW_b_oO43E8",
@@ -321,11 +322,11 @@
   {
    "id": "ZhA3YmvkSI0",
    "title": "수많은 개미들을 울린 코스피 레전드 무빙",
-   "views": 850000,
-   "viewsText": "조회수 85만회",
+   "views": 860000,
+   "viewsText": "조회수 86만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7EuhhqsuuRg",

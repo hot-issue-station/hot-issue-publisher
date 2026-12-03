@@ -1,7 +1,7 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-03T02:59+09:00",
+ "checkedAt": "2026-12-03T13:43+09:00",
  "subscribers": "247만",
  "videos": [
   {
@@ -11,7 +11,7 @@
    "viewsText": "조회수 152만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "kfK-LENbEUo",
@@ -29,7 +29,7 @@
    "viewsText": "조회수 283만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "zxNoW_LtVLE",
@@ -52,11 +52,11 @@
   {
    "id": "xCvbDeMKm3E",
    "title": "두 번째 급습",
-   "views": 6380000,
-   "viewsText": "조회수 638만회",
+   "views": 6390000,
+   "viewsText": "조회수 639만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "GsYq_ouLAMQ",
@@ -110,7 +110,7 @@
    "viewsText": "조회수 1392만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "gNJrbCSN2TM",
@@ -227,7 +227,7 @@
    "viewsText": "조회수 492만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "LVr2R5_TFME",

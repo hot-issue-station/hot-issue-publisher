@@ -3,19 +3,32 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-03T02:59+09:00",
+ "checkedAt": "2026-12-03T13:43+09:00",
  "videos": [
+  {
+   "id": "joq2PuUJyww",
+   "title": "인간을 사냥한 아즈텍 제국? #shorts",
+   "published": "2026-12-02T23:00:39+00:00",
+   "url": "https://www.youtube.com/shorts/joq2PuUJyww",
+   "shorts": true,
+   "views": 2390,
+   "likes": 38,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 6743.5,
+   "multiple": 0.4
+  },
   {
    "id": "U8RatOVJ0T8",
    "title": "여기 명동 맞아?... 화려함의 극치라는 백화점의 연말 ‘초대형 스크린’ / 14F",
    "published": "2026-12-02T09:53:49+00:00",
    "url": "https://www.youtube.com/watch?v=U8RatOVJ0T8",
    "shorts": false,
-   "views": 38903,
-   "likes": 234,
-   "viewsGain": 36431,
+   "views": 47395,
+   "likes": 285,
+   "viewsGain": 8492,
    "isNew": false,
-   "median": 84459,
+   "median": 95377,
    "multiple": 0.5
   },
   {
@@ -24,12 +37,12 @@
    "published": "2026-12-02T08:30:25+00:00",
    "url": "https://www.youtube.com/watch?v=4KuPOmR7m8o",
    "shorts": false,
-   "views": 84459,
-   "likes": 449,
-   "viewsGain": 65968,
+   "views": 115358,
+   "likes": 603,
+   "viewsGain": 30899,
    "isNew": false,
-   "median": 84459,
-   "multiple": 1.0
+   "median": 95377,
+   "multiple": 1.2
   },
   {
    "id": "6RzYtZwzqfI",
@@ -37,12 +50,12 @@
    "published": "2026-12-02T03:00:00+00:00",
    "url": "https://www.youtube.com/shorts/6RzYtZwzqfI",
    "shorts": true,
-   "views": 5252,
-   "likes": 45,
-   "viewsGain": 1962,
+   "views": 7597,
+   "likes": 77,
+   "viewsGain": 2345,
    "isNew": false,
-   "median": 6887.5,
-   "multiple": 0.8
+   "median": 6743.5,
+   "multiple": 1.1
   },
   {
    "id": "F9hxudqS3C4",
@@ -50,12 +63,12 @@
    "published": "2026-12-01T09:33:43+00:00",
    "url": "https://www.youtube.com/watch?v=F9hxudqS3C4",
    "shorts": false,
-   "views": 38770,
-   "likes": 191,
-   "viewsGain": 5122,
+   "views": 40278,
+   "likes": 196,
+   "viewsGain": 1508,
    "isNew": false,
-   "median": 84459,
-   "multiple": 0.5
+   "median": 95377,
+   "multiple": 0.4
   },
   {
    "id": "ENGwPtIXTWY",
@@ -63,12 +76,12 @@
    "published": "2026-12-01T09:00:08+00:00",
    "url": "https://www.youtube.com/watch?v=ENGwPtIXTWY",
    "shorts": false,
-   "views": 158297,
-   "likes": 706,
-   "viewsGain": 21425,
+   "views": 167364,
+   "likes": 736,
+   "viewsGain": 9067,
    "isNew": false,
-   "median": 84459,
-   "multiple": 1.9
+   "median": 95377,
+   "multiple": 1.8
   },
   {
    "id": "33zcZwOKRwk",
@@ -76,12 +89,12 @@
    "published": "2026-12-01T08:30:36+00:00",
    "url": "https://www.youtube.com/watch?v=33zcZwOKRwk",
    "shorts": false,
-   "views": 176597,
-   "likes": 739,
-   "viewsGain": 22354,
+   "views": 187499,
+   "likes": 781,
+   "viewsGain": 10902,
    "isNew": false,
-   "median": 84459,
-   "multiple": 2.1
+   "median": 95377,
+   "multiple": 2.0
   },
   {
    "id": "Q-kqd_6e4-g",
@@ -89,12 +102,12 @@
    "published": "2026-11-30T09:45:40+00:00",
    "url": "https://www.youtube.com/watch?v=Q-kqd_6e4-g",
    "shorts": false,
-   "views": 91930,
-   "likes": 310,
-   "viewsGain": 5131,
+   "views": 95377,
+   "likes": 318,
+   "viewsGain": 3447,
    "isNew": false,
-   "median": 84459,
-   "multiple": 1.1
+   "median": 95377,
+   "multiple": 1.0
   },
   {
    "id": "oqDrt-6gf2A",
@@ -102,12 +115,12 @@
    "published": "2026-11-30T09:00:24+00:00",
    "url": "https://www.youtube.com/watch?v=oqDrt-6gf2A",
    "shorts": false,
-   "views": 612999,
-   "likes": 2737,
-   "viewsGain": 24108,
+   "views": 631792,
+   "likes": 2804,
+   "viewsGain": 18793,
    "isNew": false,
-   "median": 84459,
-   "multiple": 7.3
+   "median": 95377,
+   "multiple": 6.6
   },
   {
    "id": "hXzmW7QJ6O8",
@@ -115,11 +128,11 @@
    "published": "2026-11-28T04:00:09+00:00",
    "url": "https://www.youtube.com/shorts/hXzmW7QJ6O8",
    "shorts": true,
-   "views": 5543,
+   "views": 5566,
    "likes": 21,
-   "viewsGain": 42,
+   "viewsGain": 23,
    "isNew": false,
-   "median": 6887.5,
+   "median": 6743.5,
    "multiple": 0.8
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-11-28T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/hpYeFzB7Weg",
    "shorts": true,
-   "views": 9318,
+   "views": 9336,
    "likes": 65,
-   "viewsGain": 97,
+   "viewsGain": 18,
    "isNew": false,
-   "median": 6887.5,
+   "median": 6743.5,
    "multiple": 1.4
   },
   {
@@ -141,12 +154,12 @@
    "published": "2026-11-27T23:00:04+00:00",
    "url": "https://www.youtube.com/shorts/qCt7ThVG1N0",
    "shorts": true,
-   "views": 33257,
+   "views": 33596,
    "likes": 239,
-   "viewsGain": 166,
+   "viewsGain": 339,
    "isNew": false,
-   "median": 6887.5,
-   "multiple": 4.8
+   "median": 6743.5,
+   "multiple": 5.0
   },
   {
    "id": "LHqM_I-eIRw",
@@ -154,12 +167,12 @@
    "published": "2026-11-27T09:58:23+00:00",
    "url": "https://www.youtube.com/watch?v=LHqM_I-eIRw",
    "shorts": false,
-   "views": 56647,
+   "views": 56791,
    "likes": 231,
-   "viewsGain": 177,
+   "viewsGain": 144,
    "isNew": false,
-   "median": 84459,
-   "multiple": 0.7
+   "median": 95377,
+   "multiple": 0.6
   },
   {
    "id": "cULsTY9GBuo",
@@ -167,12 +180,12 @@
    "published": "2026-11-27T08:30:16+00:00",
    "url": "https://www.youtube.com/watch?v=cULsTY9GBuo",
    "shorts": false,
-   "views": 68827,
-   "likes": 238,
-   "viewsGain": 241,
+   "views": 69118,
+   "likes": 239,
+   "viewsGain": 291,
    "isNew": false,
-   "median": 84459,
-   "multiple": 0.8
+   "median": 95377,
+   "multiple": 0.7
   },
   {
    "id": "UzczY-i4a8g",
@@ -180,47 +193,34 @@
    "published": "2026-11-27T04:00:25+00:00",
    "url": "https://www.youtube.com/shorts/UzczY-i4a8g",
    "shorts": true,
-   "views": 5853,
+   "views": 5890,
    "likes": 26,
-   "viewsGain": 38,
+   "viewsGain": 37,
    "isNew": false,
-   "median": 6887.5,
-   "multiple": 0.8
-  },
-  {
-   "id": "pC8PrVAycNI",
-   "title": "크리스토퍼 놀란 감독이 틀렸다? #shorts",
-   "published": "2026-11-26T23:00:05+00:00",
-   "url": "https://www.youtube.com/shorts/pC8PrVAycNI",
-   "shorts": true,
-   "views": 7922,
-   "likes": 91,
-   "viewsGain": 26,
-   "isNew": false,
-   "median": 6887.5,
-   "multiple": 1.2
+   "median": 6743.5,
+   "multiple": 0.9
   }
  ],
  "viral": [
   {
    "title": "환타 차별론? 이건 환타 입장도 들어봐야한다🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=oqDrt-6gf2A",
-   "views": 612999,
-   "multiple": 7.3,
+   "views": 631792,
+   "multiple": 6.6,
    "shorts": false
   },
   {
    "title": "우주 종말을 피할 수 없는 이유 #shorts",
    "url": "https://www.youtube.com/shorts/qCt7ThVG1N0",
-   "views": 33257,
-   "multiple": 4.8,
+   "views": 33596,
+   "multiple": 5.0,
    "shorts": true
   },
   {
    "title": "인신공양부터 스페인의 침략까지… 아즈텍 제국의 모든 것 (곽민수X박정원) ㅣ10분 토론 / 14F",
    "url": "https://www.youtube.com/watch?v=33zcZwOKRwk",
-   "views": 176597,
-   "multiple": 2.1,
+   "views": 187499,
+   "multiple": 2.0,
    "shorts": false
   }
  ]
