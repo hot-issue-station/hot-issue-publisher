@@ -1,50 +1,50 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-04T00:17+09:00",
+ "checkedAt": "2026-12-04T06:58+09:00",
  "subscribers": "247만",
  "videos": [
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 340000,
-   "viewsText": "조회수 34만회",
+   "views": 950000,
+   "viewsText": "조회수 95만회",
    "published": "",
    "kind": "short",
-   "gain": 140000
+   "gain": 610000
   },
   {
    "id": "N3MX2W5_Zfs",
    "title": "디즈니 영화 OST가 된 이유",
-   "views": 1530000,
-   "viewsText": "조회수 153만회",
+   "views": 1570000,
+   "viewsText": "조회수 157만회",
+   "published": "",
+   "kind": "short",
+   "gain": 40000
+  },
+  {
+   "id": "kfK-LENbEUo",
+   "title": "정작가의 컴백을 축하합니다",
+   "views": 2020000,
+   "viewsText": "조회수 202만회",
+   "published": "",
+   "kind": "short",
+   "gain": 30000
+  },
+  {
+   "id": "DKDmFgXzxs8",
+   "title": "안원잘부 명장면 이모티콘2 출시!",
+   "views": 2840000,
+   "viewsText": "조회수 284만회",
    "published": "",
    "kind": "short",
    "gain": 10000
   },
   {
-   "id": "kfK-LENbEUo",
-   "title": "정작가의 컴백을 축하합니다",
-   "views": 1990000,
-   "viewsText": "조회수 199만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "DKDmFgXzxs8",
-   "title": "안원잘부 명장면 이모티콘2 출시!",
-   "views": 2830000,
-   "viewsText": "조회수 283만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
    "id": "zxNoW_LtVLE",
    "title": "치명적인 실수",
-   "views": 2890000,
-   "viewsText": "조회수 289만회",
+   "views": 2900000,
+   "viewsText": "조회수 290만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -56,34 +56,34 @@
    "viewsText": "조회수 329만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "xCvbDeMKm3E",
    "title": "두 번째 급습",
-   "views": 6390000,
-   "viewsText": "조회수 639만회",
+   "views": 6400000,
+   "viewsText": "조회수 640만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "GsYq_ouLAMQ",
    "title": "[B컷] 시그니엘 망고 빙수",
-   "views": 5580000,
-   "viewsText": "조회수 558만회",
+   "views": 5590000,
+   "viewsText": "조회수 559만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "BUeZskDCMpU",
    "title": "[B컷] 와인 처음 따는 원이",
-   "views": 2980000,
-   "viewsText": "조회수 298만회",
+   "views": 2990000,
+   "viewsText": "조회수 299만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7Q_myxhlcwE",
@@ -110,13 +110,13 @@
    "viewsText": "조회수 338만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "o-B0F16GwL0",
    "title": "[B컷] 의자 안 돌아가요",
-   "views": 13930000,
-   "viewsText": "조회수 1393만회",
+   "views": 13940000,
+   "viewsText": "조회수 1394만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -124,11 +124,11 @@
   {
    "id": "gNJrbCSN2TM",
    "title": "백제자객과 프리티걸",
-   "views": 4720000,
-   "viewsText": "조회수 472만회",
+   "views": 4730000,
+   "viewsText": "조회수 473만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "F5CbMShscuk",
@@ -142,11 +142,11 @@
   {
    "id": "VUufd3Hd_2Q",
    "title": "오빻",
-   "views": 1660000,
-   "viewsText": "조회수 166만회",
+   "views": 1670000,
+   "viewsText": "조회수 167만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "qzhjmlxNl8s",
@@ -196,11 +196,11 @@
   {
    "id": "GUHzPMtxAqY",
    "title": "고멘네!",
-   "views": 2580000,
-   "viewsText": "조회수 258만회",
+   "views": 2590000,
+   "viewsText": "조회수 259만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "y2TOOxHF35E",
@@ -214,11 +214,11 @@
   {
    "id": "beKjAiS8n44",
    "title": "쪽팔려게임",
-   "views": 2590000,
-   "viewsText": "조회수 259만회",
+   "views": 2600000,
+   "viewsText": "조회수 260만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "Gnf3QzdopbM",
@@ -322,11 +322,11 @@
   {
    "id": "nHY4EK0kVH0",
    "title": "저한테 왜 그러시는 거예요",
-   "views": 6990000,
-   "viewsText": "조회수 699만회",
+   "views": 7000000,
+   "viewsText": "조회수 700만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "hrFWuCyHXpY",

@@ -1,35 +1,35 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-12-04T00:17+09:00",
+ "checkedAt": "2026-12-04T06:58+09:00",
  "subscribers": "239만",
  "videos": [
   {
    "id": "joq2PuUJyww",
    "title": "인간을 사냥한 아즈텍 제국? #shorts",
-   "views": 4700,
-   "viewsText": "조회수 4.7천회",
+   "views": 6300,
+   "viewsText": "조회수 6.3천회",
+   "published": "",
+   "kind": "short",
+   "gain": 1600
+  },
+  {
+   "id": "6RzYtZwzqfI",
+   "title": "한국 vs 이탈리아 환타 비교 시음ㄷㄷ #shorts",
+   "views": 11000,
+   "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
    "gain": 1000
   },
   {
-   "id": "6RzYtZwzqfI",
-   "title": "한국 vs 이탈리아 환타 비교 시음ㄷㄷ #shorts",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
-   "published": "",
-   "kind": "short",
-   "gain": 800
-  },
-  {
    "id": "hXzmW7QJ6O8",
    "title": "광화문에서 전국 빵집 털어왔습니다🥖 #shorts",
-   "views": 5500,
-   "viewsText": "조회수 5.5천회",
+   "views": 5600,
+   "viewsText": "조회수 5.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "hpYeFzB7Weg",
@@ -70,11 +70,11 @@
   {
    "id": "7lymCCg10U4",
    "title": "솔로는 엔트로피가 높다? #shorts",
-   "views": 9500,
-   "viewsText": "조회수 9.5천회",
+   "views": 9600,
+   "viewsText": "조회수 9.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "CnZGi2F1T3M",
@@ -92,7 +92,7 @@
    "viewsText": "조회수 7.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "VKzh4gQvEIU",

@@ -1,22 +1,23 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-04T00:17+09:00",
+ "checkedAt": "2026-12-04T06:58+09:00",
  "subscribers": "374만",
  "videos": [
   {
    "id": "ggKCEx-cOrA",
    "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
+   "views": 40000,
+   "viewsText": "조회수 4만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 27000
   },
   {
    "id": "Q1CYq6iOcKI",
    "title": "워렌 버핏 옹이 남긴 말",
-   "views": 640000,
-   "viewsText": "조회수 64만회",
+   "views": 690000,
+   "viewsText": "조회수 69만회",
    "published": "",
    "kind": "short",
    "gain": 50000
@@ -28,7 +29,7 @@
    "viewsText": "조회수 60만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "7RK0-KngzOo",
@@ -42,11 +43,11 @@
   {
    "id": "xhzS_pawX9Y",
    "title": "슈카 서울대 입학 해명",
-   "views": 860000,
-   "viewsText": "조회수 86만회",
+   "views": 870000,
+   "viewsText": "조회수 87만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "NINJ94H2s04",
@@ -60,11 +61,11 @@
   {
    "id": "PPIMOKvuSDY",
    "title": "교황님 말씀 \"젊은이들이여, 돈과 SNS에 사로잡히지 말라\"",
-   "views": 120000,
-   "viewsText": "조회수 12만회",
+   "views": 130000,
+   "viewsText": "조회수 13만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "5mSF8npmm9A",
