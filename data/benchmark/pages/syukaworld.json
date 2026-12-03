@@ -1,26 +1,34 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-03T21:00+09:00",
+ "checkedAt": "2026-12-04T00:17+09:00",
  "subscribers": "374만",
  "videos": [
   {
+   "id": "ggKCEx-cOrA",
+   "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
+   "views": 13000,
+   "viewsText": "조회수 1.3만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "Q1CYq6iOcKI",
    "title": "워렌 버핏 옹이 남긴 말",
-   "views": 590000,
-   "viewsText": "조회수 59만회",
+   "views": 640000,
+   "viewsText": "조회수 64만회",
    "published": "",
    "kind": "short",
-   "gain": 100000
+   "gain": 50000
   },
   {
    "id": "F67XTSCwwQE",
    "title": "감히 황제 자리를 탐한 자",
-   "views": 590000,
-   "viewsText": "조회수 59만회",
+   "views": 600000,
+   "viewsText": "조회수 60만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7RK0-KngzOo",
@@ -137,7 +145,7 @@
    "viewsText": "조회수 35만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "qpu_kIMdo0k",
@@ -351,15 +359,6 @@
    "title": "주식회사가 돈 벌면 그 돈 누구꺼임?",
    "views": 190000,
    "viewsText": "조회수 19만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "8su3kszPVV0",
-   "title": "캐나다 잠수함 한국 수주 불발 원인",
-   "views": 370000,
-   "viewsText": "조회수 37만회",
    "published": "",
    "kind": "short",
    "gain": 0

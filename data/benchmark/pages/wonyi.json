@@ -1,25 +1,26 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-03T21:00+09:00",
+ "checkedAt": "2026-12-04T00:17+09:00",
  "subscribers": "247만",
  "videos": [
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 200000,
-   "viewsText": "조회수 20만회",
+   "views": 340000,
+   "viewsText": "조회수 34만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 140000
   },
   {
    "id": "N3MX2W5_Zfs",
    "title": "디즈니 영화 OST가 된 이유",
-   "views": 1520000,
-   "viewsText": "조회수 152만회",
+   "views": 1530000,
+   "viewsText": "조회수 153만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "kfK-LENbEUo",
@@ -28,7 +29,7 @@
    "viewsText": "조회수 199만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "DKDmFgXzxs8",
@@ -42,20 +43,20 @@
   {
    "id": "zxNoW_LtVLE",
    "title": "치명적인 실수",
-   "views": 2880000,
-   "viewsText": "조회수 288만회",
+   "views": 2890000,
+   "viewsText": "조회수 289만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "mFM2hP5LEhM",
    "title": "스팸 원이 에디션(?)",
-   "views": 3280000,
-   "viewsText": "조회수 328만회",
+   "views": 3290000,
+   "viewsText": "조회수 329만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "xCvbDeMKm3E",
@@ -105,20 +106,20 @@
   {
    "id": "8aZYgM9GeL0",
    "title": "드라켄의 진실",
-   "views": 3370000,
-   "viewsText": "조회수 337만회",
+   "views": 3380000,
+   "viewsText": "조회수 338만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "o-B0F16GwL0",
    "title": "[B컷] 의자 안 돌아가요",
-   "views": 13920000,
-   "viewsText": "조회수 1392만회",
+   "views": 13930000,
+   "viewsText": "조회수 1393만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "gNJrbCSN2TM",
@@ -334,7 +335,7 @@
    "viewsText": "조회수 166만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "gRESmZMqlFA",

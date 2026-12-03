@@ -1,60 +1,62 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-03T21:00+09:00",
+ "checkedAt": "2026-12-04T00:17+09:00",
  "subscribers": "544만",
  "videos": [
   {
    "id": "5fyxxtA8puU",
    "title": "이런게 사랑이면 난 못해 #shorts / YTN",
-   "views": 5800,
-   "viewsText": "조회수 5.8천회",
+   "views": 11000,
+   "viewsText": "조회수 1.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 5200
   },
   {
    "id": "cHySAqOeyqo",
    "title": "오랜만에 움직여볼까? #shorts / YTN",
-   "views": 25000,
-   "viewsText": "조회수 2.5만회",
+   "views": 34000,
+   "viewsText": "조회수 3.4만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 9000
   },
   {
    "id": "i9i3vlcHzRg",
    "title": "나는 AI 만들어준 사람? #shorts/ YTN",
-   "views": 3300,
-   "viewsText": "조회수 3.3천회",
+   "views": 3500,
+   "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 900
+   "gain": 200
   },
   {
    "id": "-h7H5l9WrBA",
    "title": "[팩트추적] 소방관들 심리 치료 시급한데 지역마다 차이 나는 건강지원 #shrots / YTN",
-   "views": 3300,
-   "viewsText": "조회수 3.3천회",
+   "views": 3700,
+   "viewsText": "조회수 3.7천회",
    "published": "",
    "kind": "short",
-   "gain": 700
+   "gain": 400
   },
   {
    "id": "V-WYQ56qu-I",
    "title": "[팩트추적] 소방관 생명 지키는 장비인데 \"개인장비 40% 사용기한 초과\" #shrots / YTN",
-   "views": 2800,
-   "viewsText": "조회수 2.8천회",
+   "views": 2900,
+   "viewsText": "조회수 2.9천회",
    "published": "",
    "kind": "short",
-   "gain": 600
+   "gain": 100
   },
   {
    "id": "ZXe-Rv2o5R4",
    "title": "[팩트추적] 국가직 전환 됐지만…여전히 부족한 소방 인력 #shrots / YTN",
-   "views": 3400,
-   "viewsText": "조회수 3.4천회",
+   "views": 3600,
+   "viewsText": "조회수 3.6천회",
    "published": "",
    "kind": "short",
-   "gain": 600
+   "gain": 200
   },
   {
    "id": "g_gsRyBYNy0",
@@ -63,7 +65,7 @@
    "viewsText": "조회수 4.8만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 0
   },
   {
    "id": "4YM86ry_RD0",
@@ -72,7 +74,7 @@
    "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "sFGm1emlt7U",
@@ -81,7 +83,7 @@
    "viewsText": "조회수 3.7만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "CXaHfGsYmEM",
@@ -90,16 +92,16 @@
    "viewsText": "조회수 2.4만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "PWi8EaecTBw",
    "title": "양홍원 근황 포착 #shorts / YTN",
-   "views": 99000,
-   "viewsText": "조회수 9.9만회",
+   "views": 100000,
+   "viewsText": "조회수 10만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 1000
   },
   {
    "id": "EFXvcckhFbg",
@@ -122,8 +124,8 @@
   {
    "id": "7Gm1JpRGoTQ",
    "title": "600만 뷰 알바생 #shorts / YTN",
-   "views": 120000,
-   "viewsText": "조회수 12만회",
+   "views": 130000,
+   "viewsText": "조회수 13만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -135,7 +137,7 @@
    "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
-   "gain": 5600
+   "gain": 0
   },
   {
    "id": "8Xt3wJrgeG0",
@@ -144,16 +146,16 @@
    "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
-   "gain": 5300
+   "gain": 0
   },
   {
    "id": "MhCZIVC_uSU",
    "title": "러시아 '한낮의 공습' #shorts / YTN",
-   "views": 8400,
-   "viewsText": "조회수 8.4천회",
+   "views": 8500,
+   "viewsText": "조회수 8.5천회",
    "published": "",
    "kind": "short",
-   "gain": 500
+   "gain": 100
   },
   {
    "id": "xPaiWxB69Pk",
@@ -167,11 +169,11 @@
   {
    "id": "YpmCALQSgpQ",
    "title": "상속 대신 선택한 '00' #shorts / YTN",
-   "views": 79000,
-   "viewsText": "조회수 7.9만회",
+   "views": 80000,
+   "viewsText": "조회수 8만회",
    "published": "",
    "kind": "short",
-   "gain": 3000
+   "gain": 1000
   },
   {
    "id": "gsBc7mWwZu8",
@@ -180,7 +182,7 @@
    "viewsText": "조회수 18만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "Q4TH5kE5aqI",
@@ -194,8 +196,8 @@
   {
    "id": "W7iPyGoXte0",
    "title": "지금 겨울 맞죠? #shorts / YTN",
-   "views": 210000,
-   "viewsText": "조회수 21만회",
+   "views": 220000,
+   "viewsText": "조회수 22만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -207,16 +209,16 @@
    "viewsText": "조회수 2.8만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "o5LVXSn2OEc",
    "title": "워런 버핏 96세로 사망 #shorts / YTN",
-   "views": 100000,
-   "viewsText": "조회수 10만회",
+   "views": 110000,
+   "viewsText": "조회수 11만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "X6ntqoyz8_o",
@@ -225,7 +227,7 @@
    "viewsText": "조회수 2.3만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "WGpwF884zlg",
@@ -234,7 +236,7 @@
    "viewsText": "조회수 2.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "xKWoDdez-yE",
@@ -252,7 +254,7 @@
    "viewsText": "조회수 6.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "D_Y65BbiRPs",
@@ -261,7 +263,7 @@
    "viewsText": "조회수 5.3만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "rij1nlvWV_I",
@@ -270,7 +272,7 @@
    "viewsText": "조회수 7.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "7inND3N5baU",
@@ -297,25 +299,25 @@
    "viewsText": "조회수 4.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "-5ZeaYjPSkQ",
    "title": "\"이번 폭풍 얕보지 마라\" #shorts / YTN",
-   "views": 8100,
-   "viewsText": "조회수 8.1천회",
+   "views": 8900,
+   "viewsText": "조회수 8.9천회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 800
   },
   {
    "id": "vUo_4jhvcyE",
    "title": "스타벅스 고소한 고객 #shorts / YTN",
-   "views": 70000,
-   "viewsText": "조회수 7만회",
+   "views": 71000,
+   "viewsText": "조회수 7.1만회",
    "published": "",
    "kind": "short",
-   "gain": 4000
+   "gain": 1000
   },
   {
    "id": "rPhg_xW2LhI",
@@ -324,7 +326,7 @@
    "viewsText": "조회수 8.7만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "3zsyHcleQmI",
@@ -351,7 +353,7 @@
    "viewsText": "조회수 9.3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "vqbI5qjGnN4",
@@ -360,7 +362,7 @@
    "viewsText": "조회수 8.6만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   }
  ]
 }
