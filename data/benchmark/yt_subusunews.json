@@ -3,20 +3,59 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-03T13:43+09:00",
+ "checkedAt": "2026-12-03T21:00+09:00",
  "videos": [
+  {
+   "id": "O5nvMa97JHQ",
+   "title": "미감 좋은 남자의 센스 있는 선물",
+   "published": "2026-12-03T09:00:37+00:00",
+   "url": "https://www.youtube.com/shorts/O5nvMa97JHQ",
+   "shorts": true,
+   "views": 2993,
+   "likes": 152,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2133.0,
+   "multiple": 1.4
+  },
+  {
+   "id": "I2ZtatKZ3_c",
+   "title": "카더가든이 추천하는 정신 나간 미국 드라마",
+   "published": "2026-12-03T09:00:25+00:00",
+   "url": "https://www.youtube.com/shorts/I2ZtatKZ3_c",
+   "shorts": true,
+   "views": 791,
+   "likes": 14,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2133.0,
+   "multiple": 0.4
+  },
+  {
+   "id": "D348PKLc6Tc",
+   "title": "어쩌면 우리 모두가 듣고 싶은 말",
+   "published": "2026-12-03T09:00:16+00:00",
+   "url": "https://www.youtube.com/shorts/D348PKLc6Tc",
+   "shorts": true,
+   "views": 759,
+   "likes": 11,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2133.0,
+   "multiple": 0.4
+  },
   {
    "id": "mIyu3iXRyi8",
    "title": "구직 성공하는 꿀팁",
    "published": "2026-12-02T09:00:34+00:00",
    "url": "https://www.youtube.com/shorts/mIyu3iXRyi8",
    "shorts": true,
-   "views": 1201,
-   "likes": 8,
-   "viewsGain": 214,
+   "views": 1410,
+   "likes": 9,
+   "viewsGain": 209,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 0.3
+   "median": 2133.0,
+   "multiple": 0.7
   },
   {
    "id": "7fseAer6fIk",
@@ -24,12 +63,12 @@
    "published": "2026-12-02T09:00:21+00:00",
    "url": "https://www.youtube.com/shorts/7fseAer6fIk",
    "shorts": true,
-   "views": 1046,
-   "likes": 3,
-   "viewsGain": 187,
+   "views": 1123,
+   "likes": 5,
+   "viewsGain": 77,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 0.3
+   "median": 2133.0,
+   "multiple": 0.5
   },
   {
    "id": "5l6XwmlV2Lc",
@@ -37,12 +76,12 @@
    "published": "2026-12-02T09:00:19+00:00",
    "url": "https://www.youtube.com/shorts/5l6XwmlV2Lc",
    "shorts": true,
-   "views": 2054,
-   "likes": 25,
-   "viewsGain": 147,
+   "views": 2210,
+   "likes": 27,
+   "viewsGain": 156,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 0.6
+   "median": 2133.0,
+   "multiple": 1.0
   },
   {
    "id": "Dn7ix-QcruM",
@@ -50,12 +89,12 @@
    "published": "2026-12-01T10:14:59+00:00",
    "url": "https://www.youtube.com/shorts/Dn7ix-QcruM",
    "shorts": true,
-   "views": 5283,
-   "likes": 23,
-   "viewsGain": 78,
+   "views": 5785,
+   "likes": 24,
+   "viewsGain": 502,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 1.5
+   "median": 2133.0,
+   "multiple": 2.7
   },
   {
    "id": "zt9ctuK2azI",
@@ -63,12 +102,12 @@
    "published": "2026-12-01T09:35:12+00:00",
    "url": "https://www.youtube.com/shorts/zt9ctuK2azI",
    "shorts": true,
-   "views": 5714,
-   "likes": 46,
-   "viewsGain": 422,
+   "views": 5959,
+   "likes": 51,
+   "viewsGain": 245,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 1.6
+   "median": 2133.0,
+   "multiple": 2.8
   },
   {
    "id": "p0un_tc3JOg",
@@ -76,12 +115,12 @@
    "published": "2026-12-01T09:33:17+00:00",
    "url": "https://www.youtube.com/shorts/p0un_tc3JOg",
    "shorts": true,
-   "views": 8462,
-   "likes": 179,
-   "viewsGain": 824,
+   "views": 8931,
+   "likes": 189,
+   "viewsGain": 469,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 2.3
+   "median": 2133.0,
+   "multiple": 4.2
   },
   {
    "id": "TdgjKnl_uiQ",
@@ -89,9 +128,9 @@
    "published": "2026-12-01T09:00:23+00:00",
    "url": "https://www.youtube.com/watch?v=TdgjKnl_uiQ",
    "shorts": false,
-   "views": 58690,
-   "likes": 638,
-   "viewsGain": 4037,
+   "views": 62270,
+   "likes": 680,
+   "viewsGain": 3580,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -102,12 +141,12 @@
    "published": "2026-11-27T09:00:18+00:00",
    "url": "https://www.youtube.com/shorts/xvzda-LGhQQ",
    "shorts": true,
-   "views": 2052,
+   "views": 2056,
    "likes": 10,
-   "viewsGain": 6,
+   "viewsGain": 4,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 0.6
+   "median": 2133.0,
+   "multiple": 1.0
   },
   {
    "id": "2dCYqt4FoJ8",
@@ -115,12 +154,12 @@
    "published": "2026-11-27T09:00:06+00:00",
    "url": "https://www.youtube.com/shorts/2dCYqt4FoJ8",
    "shorts": true,
-   "views": 5215,
+   "views": 5220,
    "likes": 88,
-   "viewsGain": 16,
+   "viewsGain": 5,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 1.4
+   "median": 2133.0,
+   "multiple": 2.4
   },
   {
    "id": "ERL9tqzCHhs",
@@ -128,12 +167,12 @@
    "published": "2026-11-27T09:00:03+00:00",
    "url": "https://www.youtube.com/shorts/ERL9tqzCHhs",
    "shorts": true,
-   "views": 1937,
+   "views": 1944,
    "likes": 7,
-   "viewsGain": 4,
+   "viewsGain": 7,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 0.5
+   "median": 2133.0,
+   "multiple": 0.9
   },
   {
    "id": "6doFeNVVOtw",
@@ -141,12 +180,12 @@
    "published": "2026-11-26T09:00:16+00:00",
    "url": "https://www.youtube.com/shorts/6doFeNVVOtw",
    "shorts": true,
-   "views": 1688,
+   "views": 1690,
    "likes": 7,
-   "viewsGain": 5,
+   "viewsGain": 2,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 0.5
+   "median": 2133.0,
+   "multiple": 0.8
   },
   {
    "id": "nFs1uGiMD2c",
@@ -154,66 +193,41 @@
    "published": "2026-11-26T09:00:08+00:00",
    "url": "https://www.youtube.com/shorts/nFs1uGiMD2c",
    "shorts": true,
-   "views": 3023,
+   "views": 3026,
    "likes": 82,
-   "viewsGain": 2,
+   "viewsGain": 3,
    "isNew": false,
-   "median": 3635.5,
-   "multiple": 0.8
-  },
-  {
-   "id": "7DFYb61iXC8",
-   "title": "훔쳐보는 사람도 좋은 편지에 대하여",
-   "published": "2026-11-26T09:00:05+00:00",
-   "url": "https://www.youtube.com/shorts/7DFYb61iXC8",
-   "shorts": true,
-   "views": 4248,
-   "likes": 150,
-   "viewsGain": 5,
-   "isNew": false,
-   "median": 3635.5,
-   "multiple": 1.2
-  },
-  {
-   "id": "VYC_AREIZ-Y",
-   "title": "천지 생각하며 현장에서 울어버린 향기",
-   "published": "2026-11-25T09:00:34+00:00",
-   "url": "https://www.youtube.com/shorts/VYC_AREIZ-Y",
-   "shorts": true,
-   "views": 5962,
-   "likes": 88,
-   "viewsGain": 5,
-   "isNew": false,
-   "median": 3635.5,
-   "multiple": 1.6
-  },
-  {
-   "id": "jCq8RP8S-Kk",
-   "title": "그렇게 김향기는 산책 중독이 되었다",
-   "published": "2026-11-25T09:00:33+00:00",
-   "url": "https://www.youtube.com/shorts/jCq8RP8S-Kk",
-   "shorts": true,
-   "views": 7582,
-   "likes": 60,
-   "viewsGain": 24,
-   "isNew": false,
-   "median": 3635.5,
-   "multiple": 2.1
+   "median": 2133.0,
+   "multiple": 1.4
   }
  ],
  "viral": [
   {
    "title": "프로포즈는 꼭 근사하지 않아도 된다",
    "url": "https://www.youtube.com/shorts/p0un_tc3JOg",
-   "views": 8462,
-   "multiple": 2.3,
+   "views": 8931,
+   "multiple": 4.2,
    "shorts": true
   },
   {
-   "title": "그렇게 김향기는 산책 중독이 되었다",
-   "url": "https://www.youtube.com/shorts/jCq8RP8S-Kk",
-   "views": 7582,
-   "multiple": 2.1,
+   "title": "편지 쓸 거였으면 말로 했을 것 같아요",
+   "url": "https://www.youtube.com/shorts/zt9ctuK2azI",
+   "views": 5959,
+   "multiple": 2.8,
+   "shorts": true
+  },
+  {
+   "title": "사랑과 존경을 담아 카, 더가든",
+   "url": "https://www.youtube.com/shorts/Dn7ix-QcruM",
+   "views": 5785,
+   "multiple": 2.7,
+   "shorts": true
+  },
+  {
+   "title": "오빠 미워 오빠 똥방구야",
+   "url": "https://www.youtube.com/shorts/2dCYqt4FoJ8",
+   "views": 5220,
+   "multiple": 2.4,
    "shorts": true
   }
  ]

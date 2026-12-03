@@ -1,9 +1,17 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-03T13:43+09:00",
+ "checkedAt": "2026-12-03T21:00+09:00",
  "subscribers": "247만",
  "videos": [
+  {
+   "id": "26K4DYPHBYY",
+   "title": "[B컷] 아니 안 궁금하다고요!!!",
+   "views": 200000,
+   "viewsText": "조회수 20만회",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "N3MX2W5_Zfs",
    "title": "디즈니 영화 OST가 된 이유",
@@ -16,11 +24,11 @@
   {
    "id": "kfK-LENbEUo",
    "title": "정작가의 컴백을 축하합니다",
-   "views": 1980000,
-   "viewsText": "조회수 198만회",
+   "views": 1990000,
+   "viewsText": "조회수 199만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "DKDmFgXzxs8",
@@ -56,7 +64,7 @@
    "viewsText": "조회수 639만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "GsYq_ouLAMQ",
@@ -322,11 +330,11 @@
   {
    "id": "hrFWuCyHXpY",
    "title": "내리온나!!!",
-   "views": 1650000,
-   "viewsText": "조회수 165만회",
+   "views": 1660000,
+   "viewsText": "조회수 166만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "gRESmZMqlFA",
@@ -351,15 +359,6 @@
    "title": "SNS를 해야 알지",
    "views": 1380000,
    "viewsText": "조회수 138만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "IQ4MGDgdr5I",
-   "title": "뒤올",
-   "views": 2510000,
-   "viewsText": "조회수 251만회",
    "published": "",
    "kind": "short",
    "gain": 0

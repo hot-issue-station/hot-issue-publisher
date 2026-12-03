@@ -1,17 +1,17 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-03T13:43+09:00",
+ "checkedAt": "2026-12-03T21:00+09:00",
  "subscribers": "374만",
  "videos": [
   {
    "id": "Q1CYq6iOcKI",
    "title": "워렌 버핏 옹이 남긴 말",
-   "views": 490000,
-   "viewsText": "조회수 49만회",
+   "views": 590000,
+   "viewsText": "조회수 59만회",
    "published": "",
    "kind": "short",
-   "gain": 290000
+   "gain": 100000
   },
   {
    "id": "F67XTSCwwQE",
@@ -29,7 +29,7 @@
    "viewsText": "조회수 24만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "xhzS_pawX9Y",
@@ -74,7 +74,7 @@
    "viewsText": "조회수 7.6만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "xmLFwy-UdNU",
@@ -133,11 +133,11 @@
   {
    "id": "JYKRXrbA5x4",
    "title": "세상이 억까하는 주식시장",
-   "views": 340000,
-   "viewsText": "조회수 34만회",
+   "views": 350000,
+   "viewsText": "조회수 35만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "qpu_kIMdo0k",
@@ -308,7 +308,7 @@
    "viewsText": "조회수 65만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "KW_b_oO43E8",
@@ -326,7 +326,7 @@
    "viewsText": "조회수 86만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "7EuhhqsuuRg",
