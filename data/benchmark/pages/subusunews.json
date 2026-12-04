@@ -1,62 +1,86 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-04T14:48+09:00",
+ "checkedAt": "2026-12-04T20:25+09:00",
  "subscribers": "145만",
  "videos": [
   {
+   "id": "j0gAJUvTvoI",
+   "title": "아저씨들이 제일 사랑하는 이모티콘의 정체",
+   "views": 1000,
+   "viewsText": "조회수 1천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "1K3S30wT_MM",
+   "title": "※한숨 빌런 시청 주의※",
+   "views": 2000,
+   "viewsText": "조회수 2천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "urnVBx0gH8Y",
+   "title": "AI가 적은 거 수정도 없이 보내는 직원이 내 후배라면?",
+   "views": 1100,
+   "viewsText": "조회수 1.1천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "N1QVQE88Btw",
    "title": "K-직장인: ㅇㅋ 스키 탈게 #직장인 #shorts #스브스뉴스",
-   "views": 5500,
-   "viewsText": "조회수 5.5천회",
+   "views": 7300,
+   "viewsText": "조회수 7.3천회",
    "published": "",
    "kind": "short",
-   "gain": 2200
+   "gain": 1800
   },
   {
    "id": "aEXLHy_Mpn4",
    "title": "돌아보는 그날 그 거리 #비상계엄 #shorts #스브스뉴스",
-   "views": 8300,
-   "viewsText": "조회수 8.3천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 2200
+   "gain": 1700
   },
   {
    "id": "3EOuY6NSxXQ",
    "title": "생일 선물 챙겨주는 요즘 회사 특",
-   "views": 14000,
-   "viewsText": "조회수 1.4만회",
+   "views": 21000,
+   "viewsText": "조회수 2.1만회",
    "published": "",
    "kind": "short",
-   "gain": 4600
+   "gain": 7000
   },
   {
    "id": "5LjLWS1JN1I",
    "title": "새해마다 감사 인사 쏟아진다는 이 기업의 정체 #shorts / 스브스뉴스",
-   "views": 2900,
-   "viewsText": "조회수 2.9천회",
+   "views": 3200,
+   "viewsText": "조회수 3.2천회",
+   "published": "",
+   "kind": "short",
+   "gain": 300
+  },
+  {
+   "id": "G1DK5odbU_A",
+   "title": "사주로 팀 짜는 회사 어떰?",
+   "views": 2800,
+   "viewsText": "조회수 2.8천회",
    "published": "",
    "kind": "short",
    "gain": 200
   },
   {
-   "id": "G1DK5odbU_A",
-   "title": "사주로 팀 짜는 회사 어떰?",
-   "views": 2600,
-   "viewsText": "조회수 2.6천회",
-   "published": "",
-   "kind": "short",
-   "gain": 400
-  },
-  {
    "id": "s0AXLKbhyGs",
    "title": "전직이 딜러 이런 거 아니야?",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
+   "views": 14000,
+   "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short",
-   "gain": 1700
+   "gain": 3000
   },
   {
    "id": "lOyTtE-QILY",
@@ -65,22 +89,22 @@
    "viewsText": "조회수 1.7만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 0
   },
   {
    "id": "fhUUXHFUiWQ",
    "title": "내부 직원들 폭로 줄줄이 터지고 있다는 DL그룹 갑질 의혹 근황 #폭로 #shorts #스브스뉴스",
-   "views": 7600,
-   "viewsText": "조회수 7.6천회",
+   "views": 7800,
+   "viewsText": "조회수 7.8천회",
    "published": "",
    "kind": "short",
-   "gain": 400
+   "gain": 200
   },
   {
    "id": "e9X3JRT0US8",
    "title": "화장실에서도 지켜야 할 매너가 있다고?",
-   "views": 3100,
-   "viewsText": "조회수 3.1천회",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
    "published": "",
    "kind": "short",
    "gain": 200
@@ -97,8 +121,8 @@
   {
    "id": "CfqpVESNfkg",
    "title": "직장에서 제일 꼴 보기 싫은 ‘이 행동'",
-   "views": 7400,
-   "viewsText": "조회수 7.4천회",
+   "views": 7700,
+   "viewsText": "조회수 7.7천회",
    "published": "",
    "kind": "short",
    "gain": 300
@@ -106,8 +130,8 @@
   {
    "id": "MCjV8t2Ec88",
    "title": "법카로 밥 사주는 썸남 이해 가능?",
-   "views": 9200,
-   "viewsText": "조회수 9.2천회",
+   "views": 9400,
+   "viewsText": "조회수 9.4천회",
    "published": "",
    "kind": "short",
    "gain": 200
@@ -160,17 +184,17 @@
   {
    "id": "-TfnBjghOe8",
    "title": "AI 활용곡에 저작권을 인정해도 될까? #가요 #shorts #스브스뉴스",
-   "views": 9900,
-   "viewsText": "조회수 9.9천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 6200,
-   "viewsText": "조회수 6.2천회",
+   "views": 6300,
+   "viewsText": "조회수 6.3천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -182,7 +206,7 @@
    "viewsText": "조회수 26만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "vGobpdPJ7rc",
@@ -228,15 +252,6 @@
    "published": "",
    "kind": "short",
    "gain": 0
-  },
-  {
-   "id": "4_31Lr1PZEQ",
-   "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 34000,
-   "viewsText": "조회수 3.4만회",
-   "published": "",
-   "kind": "short",
-   "gain": 3000
   },
   {
    "id": "kRlR1YYaf58",
@@ -342,24 +357,6 @@
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
    "views": 53000,
    "viewsText": "조회수 5.3만회",
-   "published": "",
-   "kind": "short",
-   "gain": 1000
-  },
-  {
-   "id": "NjXfRwPyMdw",
-   "title": "꽉 묶인 봉지에 버려진 눈도 못 뜬 새끼 고양이들 #고양이 #shorts #스브스뉴스",
-   "views": 8700,
-   "viewsText": "조회수 8.7천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "8t6NG9_Tjt4",
-   "title": "수능 날 화장실 휴지통에서 발견된 ‘휴지 뭉치’의 정체 #수능 #shorts #스브스뉴스",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
    "gain": 0

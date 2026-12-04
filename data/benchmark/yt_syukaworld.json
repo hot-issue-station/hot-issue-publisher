@@ -3,20 +3,46 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-04T14:48+09:00",
+ "checkedAt": "2026-12-04T20:25+09:00",
  "videos": [
+  {
+   "id": "MxZF8QMDqB4",
+   "title": "주식 고점일 때 난 이런 선택을 해버려",
+   "published": "2026-12-04T09:00:28+00:00",
+   "url": "https://www.youtube.com/watch?v=MxZF8QMDqB4",
+   "shorts": false,
+   "views": 16111,
+   "likes": 495,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 131903,
+   "multiple": 0.1
+  },
+  {
+   "id": "IslNjbjGlsY",
+   "title": "너 지금 뭐라고 했어?",
+   "published": "2026-12-04T08:00:11+00:00",
+   "url": "https://www.youtube.com/shorts/IslNjbjGlsY",
+   "shorts": true,
+   "views": 18692,
+   "likes": 1443,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 92405.0,
+   "multiple": 0.2
+  },
   {
    "id": "wTEH0Xyk_WA",
    "title": "🔴 LIVE [니황의 시황방송] 12월4일ㅣ갑자기 폭락... 장난해?",
-   "published": "2026-12-04T05:11:24+00:00",
+   "published": "2026-12-04T06:46:01+00:00",
    "url": "https://www.youtube.com/watch?v=wTEH0Xyk_WA",
    "shorts": false,
-   "views": 8774,
-   "likes": 191,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 129206,
-   "multiple": 0.1
+   "views": 111943,
+   "likes": 570,
+   "viewsGain": 103169,
+   "isNew": false,
+   "median": 131903,
+   "multiple": 0.8
   },
   {
    "id": "qqWIFhiuDOg",
@@ -24,12 +50,12 @@
    "published": "2026-12-04T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/qqWIFhiuDOg",
    "shorts": true,
-   "views": 18681,
-   "likes": 538,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 87003.5,
-   "multiple": 0.2
+   "views": 69025,
+   "likes": 919,
+   "viewsGain": 50344,
+   "isNew": false,
+   "median": 92405.0,
+   "multiple": 0.7
   },
   {
    "id": "Vg6NdAUxZsc",
@@ -37,12 +63,12 @@
    "published": "2026-12-03T09:00:06+00:00",
    "url": "https://www.youtube.com/watch?v=Vg6NdAUxZsc",
    "shorts": false,
-   "views": 117830,
-   "likes": 961,
-   "viewsGain": 6148,
+   "views": 138360,
+   "likes": 1050,
+   "viewsGain": 20530,
    "isNew": false,
-   "median": 129206,
-   "multiple": 0.9
+   "median": 131903,
+   "multiple": 1.0
   },
   {
    "id": "XAiMk9R4DGg",
@@ -50,11 +76,11 @@
    "published": "2026-12-03T08:00:14+00:00",
    "url": "https://www.youtube.com/shorts/XAiMk9R4DGg",
    "shorts": true,
-   "views": 103550,
-   "likes": 695,
-   "viewsGain": 9723,
+   "views": 113329,
+   "likes": 744,
+   "viewsGain": 9779,
    "isNew": false,
-   "median": 87003.5,
+   "median": 92405.0,
    "multiple": 1.2
   },
   {
@@ -63,11 +89,11 @@
    "published": "2026-12-03T05:34:57+00:00",
    "url": "https://www.youtube.com/watch?v=eVfRVX3r21o",
    "shorts": false,
-   "views": 129206,
-   "likes": 877,
-   "viewsGain": 44,
+   "views": 131903,
+   "likes": 878,
+   "viewsGain": 2697,
    "isNew": false,
-   "median": 129206,
+   "median": 131903,
    "multiple": 1.0
   },
   {
@@ -76,12 +102,12 @@
    "published": "2026-12-03T03:00:04+00:00",
    "url": "https://www.youtube.com/shorts/QhXK7ZB0XQE",
    "shorts": true,
-   "views": 39184,
-   "likes": 372,
-   "viewsGain": 1761,
+   "views": 41183,
+   "likes": 382,
+   "viewsGain": 1999,
    "isNew": false,
-   "median": 87003.5,
-   "multiple": 0.5
+   "median": 92405.0,
+   "multiple": 0.4
   },
   {
    "id": "9pl55FACvzA",
@@ -89,11 +115,11 @@
    "published": "2026-12-02T09:00:35+00:00",
    "url": "https://www.youtube.com/watch?v=9pl55FACvzA",
    "shorts": false,
-   "views": 139399,
-   "likes": 1032,
-   "viewsGain": 3054,
+   "views": 143864,
+   "likes": 1049,
+   "viewsGain": 4465,
    "isNew": false,
-   "median": 129206,
+   "median": 131903,
    "multiple": 1.1
   },
   {
@@ -102,11 +128,11 @@
    "published": "2026-12-02T08:00:30+00:00",
    "url": "https://www.youtube.com/shorts/le1zJrOpJSo",
    "shorts": true,
-   "views": 139524,
-   "likes": 701,
-   "viewsGain": 3914,
+   "views": 145341,
+   "likes": 728,
+   "viewsGain": 5817,
    "isNew": false,
-   "median": 87003.5,
+   "median": 92405.0,
    "multiple": 1.6
   },
   {
@@ -115,11 +141,11 @@
    "published": "2026-12-02T06:35:32+00:00",
    "url": "https://www.youtube.com/watch?v=-T7xR51QDmg",
    "shorts": false,
-   "views": 124753,
-   "likes": 852,
-   "viewsGain": 283,
+   "views": 125357,
+   "likes": 853,
+   "viewsGain": 604,
    "isNew": false,
-   "median": 129206,
+   "median": 131903,
    "multiple": 1.0
   },
   {
@@ -128,12 +154,12 @@
    "published": "2026-12-02T03:16:00+00:00",
    "url": "https://www.youtube.com/shorts/0JhPxPvruxI",
    "shorts": true,
-   "views": 165988,
-   "likes": 1207,
-   "viewsGain": 3312,
+   "views": 169064,
+   "likes": 1226,
+   "viewsGain": 3076,
    "isNew": false,
-   "median": 87003.5,
-   "multiple": 1.9
+   "median": 92405.0,
+   "multiple": 1.8
   },
   {
    "id": "O4ua-opu4Ro",
@@ -141,11 +167,11 @@
    "published": "2026-12-02T03:00:00+00:00",
    "url": "https://www.youtube.com/shorts/O4ua-opu4Ro",
    "shorts": true,
-   "views": 70457,
-   "likes": 440,
-   "viewsGain": 689,
+   "views": 71481,
+   "likes": 447,
+   "viewsGain": 1024,
    "isNew": false,
-   "median": 87003.5,
+   "median": 92405.0,
    "multiple": 0.8
   },
   {
@@ -154,11 +180,11 @@
    "published": "2026-12-01T09:00:08+00:00",
    "url": "https://www.youtube.com/watch?v=NyEEEanORYI",
    "shorts": false,
-   "views": 386649,
-   "likes": 1562,
-   "viewsGain": 3777,
+   "views": 395387,
+   "likes": 1577,
+   "viewsGain": 8738,
    "isNew": false,
-   "median": 129206,
+   "median": 131903,
    "multiple": 3.0
   },
   {
@@ -167,45 +193,19 @@
    "published": "2026-12-01T08:04:03+00:00",
    "url": "https://www.youtube.com/shorts/GNM1a8mU8WQ",
    "shorts": true,
-   "views": 159209,
-   "likes": 1159,
-   "viewsGain": 2480,
+   "views": 163350,
+   "likes": 1184,
+   "viewsGain": 4141,
    "isNew": false,
-   "median": 87003.5,
+   "median": 92405.0,
    "multiple": 1.8
-  },
-  {
-   "id": "SJAx96uzfck",
-   "title": "미국인이 한국주식 못사는 이유",
-   "published": "2026-12-01T03:32:09+00:00",
-   "url": "https://www.youtube.com/shorts/SJAx96uzfck",
-   "shorts": true,
-   "views": 48258,
-   "likes": 369,
-   "viewsGain": 238,
-   "isNew": false,
-   "median": 87003.5,
-   "multiple": 0.6
-  },
-  {
-   "id": "LkfIYZkDknA",
-   "title": "황동현 '증안펀드의 힘인가? 11월 막판 상승한 국장'ㅣ니니 '넥스트 한정선은 뭐가 될까?'ㅣ이영곤, 한상원 'AI 반도체 사이클은 끝인건가?'",
-   "published": "2026-11-30T13:15:51+00:00",
-   "url": "https://www.youtube.com/watch?v=LkfIYZkDknA",
-   "shorts": false,
-   "views": 159317,
-   "likes": 812,
-   "viewsGain": 342,
-   "isNew": false,
-   "median": 129206,
-   "multiple": 1.2
   }
  ],
  "viral": [
   {
    "title": "유튜버가 장사하면 돈을 얼마나 벌까?",
    "url": "https://www.youtube.com/watch?v=NyEEEanORYI",
-   "views": 386649,
+   "views": 395387,
    "multiple": 3.0,
    "shorts": false
   }

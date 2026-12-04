@@ -3,20 +3,33 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-04T14:48+09:00",
+ "checkedAt": "2026-12-04T20:25+09:00",
  "videos": [
+  {
+   "id": "gCmVqh7CKiQ",
+   "title": "김예건 유럽 데뷔골 반응이 더 무서운 이유 - 성인 팀 상대로 득점이 당연해 보였던 18살 신성",
+   "published": "2026-12-04T10:09:01+00:00",
+   "url": "https://www.youtube.com/watch?v=gCmVqh7CKiQ",
+   "shorts": false,
+   "views": 1048,
+   "likes": 127,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 43843,
+   "multiple": 0.0
+  },
   {
    "id": "2_BcBBZ4r7w",
    "title": "김민수 5만 명 앞 득점 감동인 이유 - 레인저스 17경기 무패 이끈 구세주의 눈물",
    "published": "2026-12-03T09:28:02+00:00",
    "url": "https://www.youtube.com/watch?v=2_BcBBZ4r7w",
    "shorts": false,
-   "views": 53927,
-   "likes": 1197,
-   "viewsGain": 2326,
+   "views": 58366,
+   "likes": 1239,
+   "viewsGain": 4439,
    "isNew": false,
-   "median": 43559,
-   "multiple": 1.2
+   "median": 43843,
+   "multiple": 1.3
   },
   {
    "id": "QZnpPqDpqA8",
@@ -24,11 +37,11 @@
    "published": "2026-12-02T10:06:41+00:00",
    "url": "https://www.youtube.com/watch?v=QZnpPqDpqA8",
    "shorts": false,
-   "views": 41218,
-   "likes": 965,
-   "viewsGain": 40,
+   "views": 41445,
+   "likes": 967,
+   "viewsGain": 227,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 0.9
   },
   {
@@ -37,11 +50,11 @@
    "published": "2026-12-01T09:29:33+00:00",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
    "shorts": false,
-   "views": 222881,
-   "likes": 2205,
-   "viewsGain": 0,
+   "views": 223608,
+   "likes": 2211,
+   "viewsGain": 727,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 5.1
   },
   {
@@ -50,11 +63,11 @@
    "published": "2026-11-30T09:14:43+00:00",
    "url": "https://www.youtube.com/watch?v=oVpwMiBdbbk",
    "shorts": false,
-   "views": 74039,
+   "views": 74075,
    "likes": 1471,
-   "viewsGain": 23,
+   "viewsGain": 36,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 1.7
   },
   {
@@ -63,11 +76,11 @@
    "published": "2026-11-29T09:58:50+00:00",
    "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
    "shorts": false,
-   "views": 222108,
+   "views": 222171,
    "likes": 2745,
-   "viewsGain": 9,
+   "viewsGain": 63,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 5.1
   },
   {
@@ -76,11 +89,11 @@
    "published": "2026-11-28T09:37:17+00:00",
    "url": "https://www.youtube.com/watch?v=vBgScOMtZXM",
    "shorts": false,
-   "views": 43559,
-   "likes": 731,
-   "viewsGain": 172,
+   "views": 43843,
+   "likes": 732,
+   "viewsGain": 284,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 1.0
   },
   {
@@ -89,11 +102,11 @@
    "published": "2026-11-27T09:43:20+00:00",
    "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY",
    "shorts": false,
-   "views": 120398,
-   "likes": 1559,
-   "viewsGain": 169,
+   "views": 121200,
+   "likes": 1560,
+   "viewsGain": 802,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 2.8
   },
   {
@@ -104,9 +117,9 @@
    "shorts": false,
    "views": 24643,
    "likes": 583,
-   "viewsGain": 2,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 0.6
   },
   {
@@ -115,11 +128,11 @@
    "published": "2026-11-25T08:17:32+00:00",
    "url": "https://www.youtube.com/watch?v=-Z4rN_Otbwg",
    "shorts": false,
-   "views": 69265,
+   "views": 69277,
    "likes": 649,
    "viewsGain": 12,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 1.6
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-11-23T10:10:40+00:00",
    "url": "https://www.youtube.com/watch?v=B0S10mfCUhI",
    "shorts": false,
-   "views": 16591,
+   "views": 16609,
    "likes": 498,
-   "viewsGain": 3,
+   "viewsGain": 18,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 0.4
   },
   {
@@ -141,11 +154,11 @@
    "published": "2026-11-22T10:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=t71dh5FPkIo",
    "shorts": false,
-   "views": 102142,
-   "likes": 1150,
-   "viewsGain": 35,
+   "views": 102184,
+   "likes": 1152,
+   "viewsGain": 42,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 2.3
   },
   {
@@ -154,11 +167,11 @@
    "published": "2026-11-21T09:50:02+00:00",
    "url": "https://www.youtube.com/watch?v=bR1lQgP02Dw",
    "shorts": false,
-   "views": 28523,
+   "views": 28542,
    "likes": 425,
-   "viewsGain": 16,
+   "viewsGain": 19,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 0.7
   },
   {
@@ -167,11 +180,11 @@
    "published": "2026-11-20T09:49:56+00:00",
    "url": "https://www.youtube.com/watch?v=mIAp9ZHOSuc",
    "shorts": false,
-   "views": 14250,
+   "views": 14253,
    "likes": 403,
-   "viewsGain": 7,
+   "viewsGain": 3,
    "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 0.3
   },
   {
@@ -180,24 +193,11 @@
    "published": "2026-11-19T10:03:32+00:00",
    "url": "https://www.youtube.com/watch?v=ZfN5LxatO10",
    "shorts": false,
-   "views": 26783,
-   "likes": 784,
-   "viewsGain": 5,
+   "views": 26883,
+   "likes": 787,
+   "viewsGain": 100,
    "isNew": false,
-   "median": 43559,
-   "multiple": 0.6
-  },
-  {
-   "id": "-UhT8up9Kg4",
-   "title": "손흥민 6경기 통계 감독에게 절대적인 이유 - 대체자가 없는 세대 교체론은 허황된 소설",
-   "published": "2026-11-18T08:50:04+00:00",
-   "url": "https://www.youtube.com/watch?v=-UhT8up9Kg4",
-   "shorts": false,
-   "views": 24336,
-   "likes": 876,
-   "viewsGain": 6,
-   "isNew": false,
-   "median": 43559,
+   "median": 43843,
    "multiple": 0.6
   }
  ],
@@ -205,28 +205,28 @@
   {
    "title": "손흥민 절친 모우라 은퇴의 기로에서 - 득점왕 만들어준 고마운 친구의 안타까운 근황",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
-   "views": 222881,
+   "views": 223608,
    "multiple": 5.1,
    "shorts": false
   },
   {
    "title": "손흥민 멀티골 기술보다 투혼이 감동인 이유 - LAFC 벼랑 끝에서 살린 플레이오프 대승",
    "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
-   "views": 222108,
+   "views": 222171,
    "multiple": 5.1,
    "shorts": false
   },
   {
    "title": "손흥민 반더벤 브로맨스 감동인 이유 - 어린 시절 관중석에서 지켜봤던 토트넘의 슈퍼 스타",
    "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY",
-   "views": 120398,
+   "views": 121200,
    "multiple": 2.8,
    "shorts": false
   },
   {
    "title": "김민수 어시스트에 영국이 더 흥분한 이유 - BBC가 변호하는 레인저스의 경이로운 10번",
    "url": "https://www.youtube.com/watch?v=t71dh5FPkIo",
-   "views": 102142,
+   "views": 102184,
    "multiple": 2.3,
    "shorts": false
   }

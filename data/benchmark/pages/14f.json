@@ -1,39 +1,41 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-12-04T14:48+09:00",
+ "checkedAt": "2026-12-04T20:25+09:00",
  "subscribers": "239만",
  "videos": [
   {
    "id": "yyC7C4MBdPM",
    "title": "나라마다 환타 맛이 다른 이유 #shorts",
-   "views": 896,
-   "viewsText": "조회수 896회",
+   "views": 2500,
+   "viewsText": "조회수 2.5천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1604
   },
   {
    "id": "u5gjwRI2hTs",
    "title": "아즈텍인들은 왜 사람을 먹었을까? #shorts",
-   "views": 2300,
-   "viewsText": "조회수 2.3천회",
+   "views": 4200,
+   "viewsText": "조회수 4.2천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1900
   },
   {
    "id": "joq2PuUJyww",
    "title": "인간을 사냥한 아즈텍 제국? #shorts",
-   "views": 7100,
-   "viewsText": "조회수 7.1천회",
+   "views": 7800,
+   "viewsText": "조회수 7.8천회",
    "published": "",
    "kind": "short",
-   "gain": 800
+   "gain": 700
   },
   {
    "id": "6RzYtZwzqfI",
    "title": "한국 vs 이탈리아 환타 비교 시음ㄷㄷ #shorts",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
+   "views": 13000,
+   "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -54,7 +56,7 @@
    "viewsText": "조회수 9.4천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "qCt7ThVG1N0",

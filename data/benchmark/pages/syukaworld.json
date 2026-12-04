@@ -1,23 +1,23 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-04T14:48+09:00",
+ "checkedAt": "2026-12-04T20:25+09:00",
  "subscribers": "374만",
  "videos": [
   {
    "id": "ggKCEx-cOrA",
    "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-   "views": 53000,
-   "viewsText": "조회수 5.3만회",
+   "views": 62000,
+   "viewsText": "조회수 6.2만회",
    "published": "",
    "kind": "short",
-   "gain": 13000
+   "gain": 9000
   },
   {
    "id": "Q1CYq6iOcKI",
    "title": "워렌 버핏 옹이 남긴 말",
-   "views": 700000,
-   "viewsText": "조회수 70만회",
+   "views": 710000,
+   "viewsText": "조회수 71만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -164,7 +164,7 @@
    "viewsText": "조회수 55만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "UfwnDQNYiLI",
@@ -223,11 +223,11 @@
   {
    "id": "Gy9zZfrYwUo",
    "title": "그들이 사는 세상 (주식 버전)",
-   "views": 1940000,
-   "viewsText": "조회수 194만회",
+   "views": 1950000,
+   "viewsText": "조회수 195만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "TqwwF2cJJgA",

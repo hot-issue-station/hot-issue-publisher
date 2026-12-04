@@ -3,20 +3,59 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-04T14:48+09:00",
+ "checkedAt": "2026-12-04T20:25+09:00",
  "videos": [
+  {
+   "id": "HjpDfmzMr9I",
+   "title": "이렇게 사람이 망가지는 것 같아요",
+   "published": "2026-12-04T09:00:35+00:00",
+   "url": "https://www.youtube.com/shorts/HjpDfmzMr9I",
+   "shorts": true,
+   "views": 720,
+   "likes": 11,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 3720.5,
+   "multiple": 0.2
+  },
+  {
+   "id": "4JaKSs9YrgA",
+   "title": "그렇게 명작이 시작되었다",
+   "published": "2026-12-04T09:00:23+00:00",
+   "url": "https://www.youtube.com/shorts/4JaKSs9YrgA",
+   "shorts": true,
+   "views": 450,
+   "likes": 5,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 3720.5,
+   "multiple": 0.1
+  },
+  {
+   "id": "xya54J6RFM4",
+   "title": "전국의 오피스 팬들 주목해 주세요",
+   "published": "2026-12-04T09:00:01+00:00",
+   "url": "https://www.youtube.com/shorts/xya54J6RFM4",
+   "shorts": true,
+   "views": 733,
+   "likes": 3,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 3720.5,
+   "multiple": 0.2
+  },
   {
    "id": "O5nvMa97JHQ",
    "title": "미감 좋은 남자의 센스 있는 선물",
    "published": "2026-12-03T09:00:37+00:00",
    "url": "https://www.youtube.com/shorts/O5nvMa97JHQ",
    "shorts": true,
-   "views": 143513,
-   "likes": 4644,
-   "viewsGain": 105197,
+   "views": 280372,
+   "likes": 5904,
+   "viewsGain": 136859,
    "isNew": false,
-   "median": 2986.0,
-   "multiple": 48.1
+   "median": 3720.5,
+   "multiple": 75.4
   },
   {
    "id": "I2ZtatKZ3_c",
@@ -24,12 +63,12 @@
    "published": "2026-12-03T09:00:25+00:00",
    "url": "https://www.youtube.com/shorts/I2ZtatKZ3_c",
    "shorts": true,
-   "views": 3750,
-   "likes": 29,
-   "viewsGain": 898,
+   "views": 5568,
+   "likes": 39,
+   "viewsGain": 1818,
    "isNew": false,
-   "median": 2986.0,
-   "multiple": 1.3
+   "median": 3720.5,
+   "multiple": 1.5
   },
   {
    "id": "D348PKLc6Tc",
@@ -37,11 +76,11 @@
    "published": "2026-12-03T09:00:16+00:00",
    "url": "https://www.youtube.com/shorts/D348PKLc6Tc",
    "shorts": true,
-   "views": 2886,
-   "likes": 25,
-   "viewsGain": 712,
+   "views": 3763,
+   "likes": 32,
+   "viewsGain": 877,
    "isNew": false,
-   "median": 2986.0,
+   "median": 3720.5,
    "multiple": 1.0
   },
   {
@@ -50,11 +89,11 @@
    "published": "2026-12-02T09:00:34+00:00",
    "url": "https://www.youtube.com/shorts/mIyu3iXRyi8",
    "shorts": true,
-   "views": 2154,
-   "likes": 19,
-   "viewsGain": 397,
+   "views": 2510,
+   "likes": 22,
+   "viewsGain": 356,
    "isNew": false,
-   "median": 2986.0,
+   "median": 3720.5,
    "multiple": 0.7
   },
   {
@@ -63,11 +102,11 @@
    "published": "2026-12-02T09:00:21+00:00",
    "url": "https://www.youtube.com/shorts/7fseAer6fIk",
    "shorts": true,
-   "views": 1659,
-   "likes": 13,
-   "viewsGain": 359,
+   "views": 2089,
+   "likes": 18,
+   "viewsGain": 430,
    "isNew": false,
-   "median": 2986.0,
+   "median": 3720.5,
    "multiple": 0.6
   },
   {
@@ -76,11 +115,11 @@
    "published": "2026-12-02T09:00:19+00:00",
    "url": "https://www.youtube.com/shorts/5l6XwmlV2Lc",
    "shorts": true,
-   "views": 2917,
-   "likes": 44,
-   "viewsGain": 381,
+   "views": 3678,
+   "likes": 53,
+   "viewsGain": 761,
    "isNew": false,
-   "median": 2986.0,
+   "median": 3720.5,
    "multiple": 1.0
   },
   {
@@ -89,12 +128,12 @@
    "published": "2026-12-01T10:14:59+00:00",
    "url": "https://www.youtube.com/shorts/Dn7ix-QcruM",
    "shorts": true,
-   "views": 6475,
-   "likes": 33,
-   "viewsGain": 615,
+   "views": 7076,
+   "likes": 35,
+   "viewsGain": 601,
    "isNew": false,
-   "median": 2986.0,
-   "multiple": 2.2
+   "median": 3720.5,
+   "multiple": 1.9
   },
   {
    "id": "zt9ctuK2azI",
@@ -102,12 +141,12 @@
    "published": "2026-12-01T09:35:12+00:00",
    "url": "https://www.youtube.com/shorts/zt9ctuK2azI",
    "shorts": true,
-   "views": 6885,
-   "likes": 64,
-   "viewsGain": 533,
+   "views": 7722,
+   "likes": 70,
+   "viewsGain": 837,
    "isNew": false,
-   "median": 2986.0,
-   "multiple": 2.3
+   "median": 3720.5,
+   "multiple": 2.1
   },
   {
    "id": "p0un_tc3JOg",
@@ -115,12 +154,12 @@
    "published": "2026-12-01T09:33:17+00:00",
    "url": "https://www.youtube.com/shorts/p0un_tc3JOg",
    "shorts": true,
-   "views": 9830,
-   "likes": 198,
-   "viewsGain": 226,
+   "views": 10167,
+   "likes": 201,
+   "viewsGain": 337,
    "isNew": false,
-   "median": 2986.0,
-   "multiple": 3.3
+   "median": 3720.5,
+   "multiple": 2.7
   },
   {
    "id": "TdgjKnl_uiQ",
@@ -128,9 +167,9 @@
    "published": "2026-12-01T09:00:23+00:00",
    "url": "https://www.youtube.com/watch?v=TdgjKnl_uiQ",
    "shorts": false,
-   "views": 71939,
-   "likes": 856,
-   "viewsGain": 3313,
+   "views": 77126,
+   "likes": 911,
+   "viewsGain": 5187,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -141,12 +180,12 @@
    "published": "2026-11-27T09:00:18+00:00",
    "url": "https://www.youtube.com/shorts/xvzda-LGhQQ",
    "shorts": true,
-   "views": 2184,
+   "views": 2296,
    "likes": 12,
-   "viewsGain": 83,
+   "viewsGain": 112,
    "isNew": false,
-   "median": 2986.0,
-   "multiple": 0.7
+   "median": 3720.5,
+   "multiple": 0.6
   },
   {
    "id": "2dCYqt4FoJ8",
@@ -154,80 +193,34 @@
    "published": "2026-11-27T09:00:06+00:00",
    "url": "https://www.youtube.com/shorts/2dCYqt4FoJ8",
    "shorts": true,
-   "views": 5307,
+   "views": 5389,
    "likes": 88,
-   "viewsGain": 47,
+   "viewsGain": 82,
    "isNew": false,
-   "median": 2986.0,
-   "multiple": 1.8
-  },
-  {
-   "id": "ERL9tqzCHhs",
-   "title": "언니 우리 이런 사이 아니잖아",
-   "published": "2026-11-27T09:00:03+00:00",
-   "url": "https://www.youtube.com/shorts/ERL9tqzCHhs",
-   "shorts": true,
-   "views": 2024,
-   "likes": 8,
-   "viewsGain": 48,
-   "isNew": false,
-   "median": 2986.0,
-   "multiple": 0.7
-  },
-  {
-   "id": "6doFeNVVOtw",
-   "title": "엄마 연기를 위해 과학책까지 펼친 김향기",
-   "published": "2026-11-26T09:00:16+00:00",
-   "url": "https://www.youtube.com/shorts/6doFeNVVOtw",
-   "shorts": true,
-   "views": 1738,
-   "likes": 8,
-   "viewsGain": 30,
-   "isNew": false,
-   "median": 2986.0,
-   "multiple": 0.6
-  },
-  {
-   "id": "nFs1uGiMD2c",
-   "title": "배우가 본인과 캐릭터를 구분하려는 이유",
-   "published": "2026-11-26T09:00:08+00:00",
-   "url": "https://www.youtube.com/shorts/nFs1uGiMD2c",
-   "shorts": true,
-   "views": 3055,
-   "likes": 82,
-   "viewsGain": 12,
-   "isNew": false,
-   "median": 2986.0,
-   "multiple": 1.0
+   "median": 3720.5,
+   "multiple": 1.4
   }
  ],
  "viral": [
   {
    "title": "미감 좋은 남자의 센스 있는 선물",
    "url": "https://www.youtube.com/shorts/O5nvMa97JHQ",
-   "views": 143513,
-   "multiple": 48.1,
+   "views": 280372,
+   "multiple": 75.4,
    "shorts": true
   },
   {
    "title": "프로포즈는 꼭 근사하지 않아도 된다",
    "url": "https://www.youtube.com/shorts/p0un_tc3JOg",
-   "views": 9830,
-   "multiple": 3.3,
+   "views": 10167,
+   "multiple": 2.7,
    "shorts": true
   },
   {
    "title": "편지 쓸 거였으면 말로 했을 것 같아요",
    "url": "https://www.youtube.com/shorts/zt9ctuK2azI",
-   "views": 6885,
-   "multiple": 2.3,
-   "shorts": true
-  },
-  {
-   "title": "사랑과 존경을 담아 카, 더가든",
-   "url": "https://www.youtube.com/shorts/Dn7ix-QcruM",
-   "views": 6475,
-   "multiple": 2.2,
+   "views": 7722,
+   "multiple": 2.1,
    "shorts": true
   }
  ]
