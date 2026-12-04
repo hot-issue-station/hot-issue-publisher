@@ -1,23 +1,39 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-12-04T06:58+09:00",
+ "checkedAt": "2026-12-04T14:48+09:00",
  "subscribers": "239만",
  "videos": [
   {
+   "id": "yyC7C4MBdPM",
+   "title": "나라마다 환타 맛이 다른 이유 #shorts",
+   "views": 896,
+   "viewsText": "조회수 896회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "u5gjwRI2hTs",
+   "title": "아즈텍인들은 왜 사람을 먹었을까? #shorts",
+   "views": 2300,
+   "viewsText": "조회수 2.3천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "joq2PuUJyww",
    "title": "인간을 사냥한 아즈텍 제국? #shorts",
-   "views": 6300,
-   "viewsText": "조회수 6.3천회",
+   "views": 7100,
+   "viewsText": "조회수 7.1천회",
    "published": "",
    "kind": "short",
-   "gain": 1600
+   "gain": 800
   },
   {
    "id": "6RzYtZwzqfI",
    "title": "한국 vs 이탈리아 환타 비교 시음ㄷㄷ #shorts",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -29,16 +45,16 @@
    "viewsText": "조회수 5.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "hpYeFzB7Weg",
    "title": "최근에 캐비어 먹어본 사람? #shorts",
-   "views": 9300,
-   "viewsText": "조회수 9.3천회",
+   "views": 9400,
+   "viewsText": "조회수 9.4천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "qCt7ThVG1N0",
@@ -74,7 +90,7 @@
    "viewsText": "조회수 9.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "CnZGi2F1T3M",
@@ -342,24 +358,6 @@
    "title": "수메르 = 소머리? #shorts",
    "views": 14000,
    "viewsText": "조회수 1.4만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "X_JgmaOlc8o",
-   "title": "74세 해녀가 운영하는 제주 에어비앤비? #shorts",
-   "views": 7100,
-   "viewsText": "조회수 7.1천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "hESTS8rGEQs",
-   "title": "평양이 세계 문명의 발상지? #shorts",
-   "views": 8100,
-   "viewsText": "조회수 8.1천회",
    "published": "",
    "kind": "short",
    "gain": 0

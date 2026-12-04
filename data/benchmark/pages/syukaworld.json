@@ -1,26 +1,26 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-04T06:58+09:00",
+ "checkedAt": "2026-12-04T14:48+09:00",
  "subscribers": "374만",
  "videos": [
   {
    "id": "ggKCEx-cOrA",
    "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-   "views": 40000,
-   "viewsText": "조회수 4만회",
+   "views": 53000,
+   "viewsText": "조회수 5.3만회",
    "published": "",
    "kind": "short",
-   "gain": 27000
+   "gain": 13000
   },
   {
    "id": "Q1CYq6iOcKI",
    "title": "워렌 버핏 옹이 남긴 말",
-   "views": 690000,
-   "viewsText": "조회수 69만회",
+   "views": 700000,
+   "viewsText": "조회수 70만회",
    "published": "",
    "kind": "short",
-   "gain": 50000
+   "gain": 10000
   },
   {
    "id": "F67XTSCwwQE",
@@ -47,7 +47,7 @@
    "viewsText": "조회수 87만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "NINJ94H2s04",
@@ -65,7 +65,7 @@
    "viewsText": "조회수 13만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "5mSF8npmm9A",
@@ -160,11 +160,11 @@
   {
    "id": "zOt7Z_v8AXE",
    "title": "적금 깨고 주식 사도 되나요?",
-   "views": 540000,
-   "viewsText": "조회수 54만회",
+   "views": 550000,
+   "viewsText": "조회수 55만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "UfwnDQNYiLI",
