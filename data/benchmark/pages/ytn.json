@@ -1,40 +1,44 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-04T20:25+09:00",
+ "checkedAt": "2026-12-05T03:20+09:00",
  "subscribers": "544만",
  "videos": [
   {
    "id": "ELNbCyVxscg",
    "title": "사랑하면 장기도 주겠네 #shorts / YTN",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
+   "views": 40000,
+   "viewsText": "조회수 4만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 29000
   },
   {
    "id": "eKMMoY5bB04",
    "title": "27년 연차 꿀팁 드립니다 #shorts / YTN",
-   "views": 7800,
-   "viewsText": "조회수 7.8천회",
+   "views": 28000,
+   "viewsText": "조회수 2.8만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 20200
   },
   {
    "id": "QVYWDIOf1gQ",
    "title": "마티즈만한 멧돼지가 있다니까 #shorts / YTN",
-   "views": 4500,
-   "viewsText": "조회수 4.5천회",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 7500
   },
   {
    "id": "QBFZR_calWc",
    "title": "AI가 교육 격차 줄여줌...ㄷㄷ #shorts/ YTN",
-   "views": 8500,
-   "viewsText": "조회수 8.5천회",
+   "views": 9700,
+   "viewsText": "조회수 9.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1200
   },
   {
    "id": "5fyxxtA8puU",
@@ -42,7 +46,8 @@
    "views": 20000,
    "viewsText": "조회수 2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "cHySAqOeyqo",
@@ -50,23 +55,26 @@
    "views": 40000,
    "viewsText": "조회수 4만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "i9i3vlcHzRg",
    "title": "나는 AI 만들어준 사람? #shorts/ YTN",
-   "views": 4100,
-   "viewsText": "조회수 4.1천회",
+   "views": 4200,
+   "viewsText": "조회수 4.2천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "-h7H5l9WrBA",
    "title": "[팩트추적] 소방관들 심리 치료 시급한데 지역마다 차이 나는 건강지원 #shrots / YTN",
-   "views": 4400,
-   "viewsText": "조회수 4.4천회",
+   "views": 4500,
+   "viewsText": "조회수 4.5천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "V-WYQ56qu-I",
@@ -74,15 +82,17 @@
    "views": 2900,
    "viewsText": "조회수 2.9천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "ZXe-Rv2o5R4",
    "title": "[팩트추적] 국가직 전환 됐지만…여전히 부족한 소방 인력 #shrots / YTN",
-   "views": 4300,
-   "viewsText": "조회수 4.3천회",
+   "views": 4400,
+   "viewsText": "조회수 4.4천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "g_gsRyBYNy0",
@@ -90,7 +100,8 @@
    "views": 50000,
    "viewsText": "조회수 5만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "4YM86ry_RD0",
@@ -98,7 +109,8 @@
    "views": 13000,
    "viewsText": "조회수 1.3만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "sFGm1emlt7U",
@@ -106,7 +118,8 @@
    "views": 38000,
    "viewsText": "조회수 3.8만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "CXaHfGsYmEM",
@@ -114,7 +127,8 @@
    "views": 24000,
    "viewsText": "조회수 2.4만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "PWi8EaecTBw",
@@ -122,7 +136,8 @@
    "views": 100000,
    "viewsText": "조회수 10만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "EFXvcckhFbg",
@@ -130,7 +145,8 @@
    "views": 21000,
    "viewsText": "조회수 2.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "ja7dCErtOBk",
@@ -138,15 +154,17 @@
    "views": 13000,
    "viewsText": "조회수 1.3만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "7Gm1JpRGoTQ",
    "title": "600만 뷰 알바생 #shorts / YTN",
-   "views": 140000,
-   "viewsText": "조회수 14만회",
+   "views": 150000,
+   "viewsText": "조회수 15만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "xPtpXHtK3N4",
@@ -154,7 +172,8 @@
    "views": 13000,
    "viewsText": "조회수 1.3만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "8Xt3wJrgeG0",
@@ -162,15 +181,17 @@
    "views": 11000,
    "viewsText": "조회수 1.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "MhCZIVC_uSU",
    "title": "러시아 '한낮의 공습' #shorts / YTN",
-   "views": 8900,
-   "viewsText": "조회수 8.9천회",
+   "views": 9000,
+   "viewsText": "조회수 9천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "xPaiWxB69Pk",
@@ -178,15 +199,17 @@
    "views": 26000,
    "viewsText": "조회수 2.6만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "YpmCALQSgpQ",
    "title": "상속 대신 선택한 '00' #shorts / YTN",
-   "views": 87000,
-   "viewsText": "조회수 8.7만회",
+   "views": 89000,
+   "viewsText": "조회수 8.9만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 2000
   },
   {
    "id": "gsBc7mWwZu8",
@@ -194,7 +217,8 @@
    "views": 180000,
    "viewsText": "조회수 18만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "Q4TH5kE5aqI",
@@ -202,15 +226,17 @@
    "views": 14000,
    "viewsText": "조회수 1.4만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "W7iPyGoXte0",
    "title": "지금 겨울 맞죠? #shorts / YTN",
-   "views": 240000,
-   "viewsText": "조회수 24만회",
+   "views": 250000,
+   "viewsText": "조회수 25만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "cIjn8YMxd3g",
@@ -218,7 +244,8 @@
    "views": 28000,
    "viewsText": "조회수 2.8만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "o5LVXSn2OEc",
@@ -226,15 +253,17 @@
    "views": 110000,
    "viewsText": "조회수 11만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "X6ntqoyz8_o",
    "title": "북한 전투기에 이게? #shorts / YTN",
-   "views": 24000,
-   "viewsText": "조회수 2.4만회",
+   "views": 25000,
+   "viewsText": "조회수 2.5만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1000
   },
   {
    "id": "WGpwF884zlg",
@@ -242,7 +271,8 @@
    "views": 2600,
    "viewsText": "조회수 2.6천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "xKWoDdez-yE",
@@ -250,7 +280,8 @@
    "views": 4000,
    "viewsText": "조회수 4천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "_rmOAxrCLZ8",
@@ -258,7 +289,8 @@
    "views": 6700,
    "viewsText": "조회수 6.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "D_Y65BbiRPs",
@@ -266,15 +298,17 @@
    "views": 54000,
    "viewsText": "조회수 5.4만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "rij1nlvWV_I",
    "title": "이거 방탄 열차야! #shorts / YTN",
-   "views": 7900,
-   "viewsText": "조회수 7.9천회",
+   "views": 8000,
+   "viewsText": "조회수 8천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "7inND3N5baU",
@@ -282,7 +316,8 @@
    "views": 7800,
    "viewsText": "조회수 7.8천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "-EVV7GSFu-E",
@@ -290,7 +325,8 @@
    "views": 21000,
    "viewsText": "조회수 2.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "xefi48oJ1sI",
@@ -298,31 +334,35 @@
    "views": 4700,
    "viewsText": "조회수 4.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "-5ZeaYjPSkQ",
    "title": "\"이번 폭풍 얕보지 마라\" #shorts / YTN",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1000
   },
   {
    "id": "vUo_4jhvcyE",
    "title": "스타벅스 고소한 고객 #shorts / YTN",
-   "views": 83000,
-   "viewsText": "조회수 8.3만회",
+   "views": 85000,
+   "viewsText": "조회수 8.5만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 2000
   },
   {
    "id": "rPhg_xW2LhI",
    "title": "아빠 패딩 좀 가져갈게ㅎ #shorts / YTN",
-   "views": 87000,
-   "viewsText": "조회수 8.7만회",
+   "views": 88000,
+   "viewsText": "조회수 8.8만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1000
   }
  ]
 }

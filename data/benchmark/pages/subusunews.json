@@ -1,104 +1,107 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-04T20:25+09:00",
+ "checkedAt": "2026-12-05T03:20+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "j0gAJUvTvoI",
    "title": "아저씨들이 제일 사랑하는 이모티콘의 정체",
-   "views": 1000,
-   "viewsText": "조회수 1천회",
+   "views": 2500,
+   "viewsText": "조회수 2.5천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1500
   },
   {
    "id": "1K3S30wT_MM",
    "title": "※한숨 빌런 시청 주의※",
-   "views": 2000,
-   "viewsText": "조회수 2천회",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "urnVBx0gH8Y",
    "title": "AI가 적은 거 수정도 없이 보내는 직원이 내 후배라면?",
-   "views": 1100,
-   "viewsText": "조회수 1.1천회",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 2200
   },
   {
    "id": "N1QVQE88Btw",
    "title": "K-직장인: ㅇㅋ 스키 탈게 #직장인 #shorts #스브스뉴스",
-   "views": 7300,
-   "viewsText": "조회수 7.3천회",
+   "views": 7800,
+   "viewsText": "조회수 7.8천회",
    "published": "",
    "kind": "short",
-   "gain": 1800
+   "gain": 500
   },
   {
    "id": "aEXLHy_Mpn4",
    "title": "돌아보는 그날 그 거리 #비상계엄 #shorts #스브스뉴스",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
-   "gain": 1700
+   "gain": 2000
   },
   {
    "id": "3EOuY6NSxXQ",
    "title": "생일 선물 챙겨주는 요즘 회사 특",
-   "views": 21000,
-   "viewsText": "조회수 2.1만회",
+   "views": 26000,
+   "viewsText": "조회수 2.6만회",
    "published": "",
    "kind": "short",
-   "gain": 7000
+   "gain": 5000
   },
   {
    "id": "5LjLWS1JN1I",
    "title": "새해마다 감사 인사 쏟아진다는 이 기업의 정체 #shorts / 스브스뉴스",
-   "views": 3200,
-   "viewsText": "조회수 3.2천회",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
+   "published": "",
+   "kind": "short",
+   "gain": 100
+  },
+  {
+   "id": "G1DK5odbU_A",
+   "title": "사주로 팀 짜는 회사 어떰?",
+   "views": 3100,
+   "viewsText": "조회수 3.1천회",
    "published": "",
    "kind": "short",
    "gain": 300
   },
   {
-   "id": "G1DK5odbU_A",
-   "title": "사주로 팀 짜는 회사 어떰?",
-   "views": 2800,
-   "viewsText": "조회수 2.8천회",
-   "published": "",
-   "kind": "short",
-   "gain": 200
-  },
-  {
    "id": "s0AXLKbhyGs",
    "title": "전직이 딜러 이런 거 아니야?",
-   "views": 14000,
-   "viewsText": "조회수 1.4만회",
+   "views": 15000,
+   "viewsText": "조회수 1.5만회",
    "published": "",
    "kind": "short",
-   "gain": 3000
+   "gain": 1000
   },
   {
    "id": "lOyTtE-QILY",
    "title": "왜 미국과 중국은 한국의 핵추진잠수함 도입 추진을 두고 충돌했을까? #핵잠수함 #shorts #스브스뉴스",
-   "views": 17000,
-   "viewsText": "조회수 1.7만회",
+   "views": 18000,
+   "viewsText": "조회수 1.8만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "fhUUXHFUiWQ",
    "title": "내부 직원들 폭로 줄줄이 터지고 있다는 DL그룹 갑질 의혹 근황 #폭로 #shorts #스브스뉴스",
-   "views": 7800,
-   "viewsText": "조회수 7.8천회",
+   "views": 8100,
+   "viewsText": "조회수 8.1천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 300
   },
   {
    "id": "e9X3JRT0US8",
@@ -107,31 +110,31 @@
    "viewsText": "조회수 3.3천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "63KBgs8jHfI",
    "title": "요즘 MZ 직원들이 퇴근할 때 하는 말",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
+   "views": 13000,
+   "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "CfqpVESNfkg",
    "title": "직장에서 제일 꼴 보기 싫은 ‘이 행동'",
-   "views": 7700,
-   "viewsText": "조회수 7.7천회",
+   "views": 7900,
+   "viewsText": "조회수 7.9천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 200
   },
   {
    "id": "MCjV8t2Ec88",
    "title": "법카로 밥 사주는 썸남 이해 가능?",
-   "views": 9400,
-   "viewsText": "조회수 9.4천회",
+   "views": 9600,
+   "viewsText": "조회수 9.6천회",
    "published": "",
    "kind": "short",
    "gain": 200
@@ -157,11 +160,11 @@
   {
    "id": "XQ4gsAggw_I",
    "title": "의.심.돼. #가챠 #shorts #스브스뉴스",
-   "views": 4300,
-   "viewsText": "조회수 4.3천회",
+   "views": 4400,
+   "viewsText": "조회수 4.4천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "5woaZj7DyAU",
@@ -175,11 +178,11 @@
   {
    "id": "wszShS-sGCA",
    "title": "갑자기 판다 못 보내주겠다고? #판다 #shorts #스브스뉴스",
-   "views": 8100,
-   "viewsText": "조회수 8.1천회",
+   "views": 8200,
+   "viewsText": "조회수 8.2천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "-TfnBjghOe8",
@@ -188,7 +191,7 @@
    "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "lTzJNu5qVzo",
@@ -197,7 +200,7 @@
    "viewsText": "조회수 6.3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "2GaJDek5jp0",
@@ -265,11 +268,11 @@
   {
    "id": "wEyblYB8_5k",
    "title": "술자리 시비 걸리는 상황 특",
-   "views": 1800,
-   "viewsText": "조회수 1.8천회",
+   "views": 1900,
+   "viewsText": "조회수 1.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "ClbUf7jM_iM",
@@ -355,11 +358,11 @@
   {
    "id": "SlRpe8XKd1Q",
    "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 53000,
-   "viewsText": "조회수 5.3만회",
+   "views": 58000,
+   "viewsText": "조회수 5.8만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 5000
   }
  ]
 }
