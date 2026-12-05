@@ -1,7 +1,7 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-06T03:23+09:00",
+ "checkedAt": "2026-12-06T05:52+09:00",
  "subscribers": "544만",
  "videos": [
   {
@@ -11,31 +11,31 @@
    "viewsText": "조회수 1.9만회",
    "published": "",
    "kind": "short",
-   "gain": 5000
+   "gain": 0
   },
   {
    "id": "Di09TEei-yo",
    "title": "한파와 포근함 '오락가락' #shorts / YTN",
-   "views": 64000,
-   "viewsText": "조회수 6.4만회",
+   "views": 69000,
+   "viewsText": "조회수 6.9만회",
    "published": "",
    "kind": "short",
-   "gain": 28000
+   "gain": 5000
   },
   {
    "id": "vOWnybP1Ol8",
    "title": "겨울비가 무섭더라 #shorts / YTN",
-   "views": 27000,
-   "viewsText": "조회수 2.7만회",
+   "views": 28000,
+   "viewsText": "조회수 2.8만회",
    "published": "",
    "kind": "short",
-   "gain": 4000
+   "gain": 1000
   },
   {
    "id": "yUKPwh8wy1s",
    "title": "같은 질문 다른 답 #shorts/ YTN",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
+   "views": 14000,
+   "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -47,25 +47,25 @@
    "viewsText": "조회수 9.6만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 0
   },
   {
    "id": "eKMMoY5bB04",
    "title": "27년 연차 꿀팁 드립니다 #shorts / YTN",
-   "views": 56000,
-   "viewsText": "조회수 5.6만회",
+   "views": 55000,
+   "viewsText": "조회수 5.5만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": -1000
   },
   {
    "id": "QVYWDIOf1gQ",
    "title": "마티즈만한 멧돼지가 있다니까 #shorts / YTN",
-   "views": 120000,
-   "viewsText": "조회수 12만회",
+   "views": 130000,
+   "viewsText": "조회수 13만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "QBFZR_calWc",
@@ -101,7 +101,7 @@
    "viewsText": "조회수 4.4천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "-h7H5l9WrBA",
@@ -119,7 +119,7 @@
    "viewsText": "조회수 3.1천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "ZXe-Rv2o5R4",
@@ -178,11 +178,11 @@
   {
    "id": "EFXvcckhFbg",
    "title": "관람객에 불꽃이 그대로… #shorts / YTN",
-   "views": 21000,
-   "viewsText": "조회수 2.1만회",
+   "views": 22000,
+   "viewsText": "조회수 2.2만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "ja7dCErtOBk",
@@ -227,7 +227,7 @@
    "viewsText": "조회수 9.2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "xPaiWxB69Pk",

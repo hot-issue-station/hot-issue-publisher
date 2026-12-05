@@ -1,35 +1,35 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-06T03:23+09:00",
+ "checkedAt": "2026-12-06T05:52+09:00",
  "subscribers": "374만",
  "videos": [
   {
    "id": "5Jpsg45Yquw",
    "title": "워렌 버핏 최고의 딜",
-   "views": 100000,
-   "viewsText": "조회수 10만회",
+   "views": 130000,
+   "viewsText": "조회수 13만회",
    "published": "",
    "kind": "short",
-   "gain": 75000
+   "gain": 30000
   },
   {
    "id": "zFt1RrtuShI",
    "title": "청약통장 해지 안하는 법",
-   "views": 26000,
-   "viewsText": "조회수 2.6만회",
+   "views": 29000,
+   "viewsText": "조회수 2.9만회",
    "published": "",
    "kind": "short",
-   "gain": 20500
+   "gain": 3000
   },
   {
    "id": "ggKCEx-cOrA",
    "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-   "views": 82000,
-   "viewsText": "조회수 8.2만회",
+   "views": 83000,
+   "viewsText": "조회수 8.3만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 1000
   },
   {
    "id": "Q1CYq6iOcKI",
@@ -344,7 +344,7 @@
    "viewsText": "조회수 85만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "ZhA3YmvkSI0",

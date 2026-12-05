@@ -3,7 +3,7 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-06T03:23+09:00",
+ "checkedAt": "2026-12-06T05:52+09:00",
  "videos": [
   {
    "id": "ilJ3vj6JZ70",
@@ -11,12 +11,12 @@
    "published": "2026-12-05T09:16:33+00:00",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
    "shorts": false,
-   "views": 98434,
-   "likes": 1583,
-   "viewsGain": 41639,
+   "views": 104666,
+   "likes": 1641,
+   "viewsGain": 6232,
    "isNew": false,
    "median": 66248,
-   "multiple": 1.5
+   "multiple": 1.6
   },
   {
    "id": "gCmVqh7CKiQ",
@@ -24,9 +24,9 @@
    "published": "2026-12-04T10:09:01+00:00",
    "url": "https://www.youtube.com/watch?v=gCmVqh7CKiQ",
    "shorts": false,
-   "views": 27344,
+   "views": 27501,
    "likes": 429,
-   "viewsGain": 802,
+   "viewsGain": 157,
    "isNew": false,
    "median": 66248,
    "multiple": 0.4
@@ -39,7 +39,7 @@
    "shorts": false,
    "views": 66248,
    "likes": 1292,
-   "viewsGain": 395,
+   "viewsGain": 0,
    "isNew": false,
    "median": 66248,
    "multiple": 1.0
@@ -50,9 +50,9 @@
    "published": "2026-12-02T10:06:41+00:00",
    "url": "https://www.youtube.com/watch?v=QZnpPqDpqA8",
    "shorts": false,
-   "views": 42402,
+   "views": 42408,
    "likes": 987,
-   "viewsGain": 299,
+   "viewsGain": 6,
    "isNew": false,
    "median": 66248,
    "multiple": 0.6
@@ -63,9 +63,9 @@
    "published": "2026-12-01T09:29:33+00:00",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
    "shorts": false,
-   "views": 227078,
-   "likes": 2229,
-   "viewsGain": 768,
+   "views": 227168,
+   "likes": 2230,
+   "viewsGain": 90,
    "isNew": false,
    "median": 66248,
    "multiple": 3.4
@@ -76,9 +76,9 @@
    "published": "2026-11-30T09:14:43+00:00",
    "url": "https://www.youtube.com/watch?v=oVpwMiBdbbk",
    "shorts": false,
-   "views": 74247,
+   "views": 74272,
    "likes": 1473,
-   "viewsGain": 18,
+   "viewsGain": 25,
    "isNew": false,
    "median": 66248,
    "multiple": 1.1
@@ -89,9 +89,9 @@
    "published": "2026-11-29T09:58:50+00:00",
    "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
    "shorts": false,
-   "views": 222343,
+   "views": 222367,
    "likes": 2747,
-   "viewsGain": 5,
+   "viewsGain": 24,
    "isNew": false,
    "median": 66248,
    "multiple": 3.4
@@ -102,9 +102,9 @@
    "published": "2026-11-28T09:37:17+00:00",
    "url": "https://www.youtube.com/watch?v=vBgScOMtZXM",
    "shorts": false,
-   "views": 44159,
+   "views": 44169,
    "likes": 735,
-   "viewsGain": 26,
+   "viewsGain": 10,
    "isNew": false,
    "median": 66248,
    "multiple": 0.7
@@ -115,9 +115,9 @@
    "published": "2026-11-27T09:43:20+00:00",
    "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY",
    "shorts": false,
-   "views": 123728,
-   "likes": 1570,
-   "viewsGain": 516,
+   "views": 123835,
+   "likes": 1571,
+   "viewsGain": 107,
    "isNew": false,
    "median": 66248,
    "multiple": 1.9
@@ -130,7 +130,7 @@
    "shorts": false,
    "views": 24676,
    "likes": 584,
-   "viewsGain": 10,
+   "viewsGain": 0,
    "isNew": false,
    "median": 66248,
    "multiple": 0.4
@@ -141,9 +141,9 @@
    "published": "2026-11-25T08:17:32+00:00",
    "url": "https://www.youtube.com/watch?v=-Z4rN_Otbwg",
    "shorts": false,
-   "views": 69340,
+   "views": 69346,
    "likes": 649,
-   "viewsGain": 5,
+   "viewsGain": 6,
    "isNew": false,
    "median": 66248,
    "multiple": 1.0
@@ -154,9 +154,9 @@
    "published": "2026-11-23T10:10:40+00:00",
    "url": "https://www.youtube.com/watch?v=B0S10mfCUhI",
    "shorts": false,
-   "views": 16729,
+   "views": 16862,
    "likes": 499,
-   "viewsGain": 25,
+   "viewsGain": 133,
    "isNew": false,
    "median": 66248,
    "multiple": 0.3
@@ -167,9 +167,9 @@
    "published": "2026-11-22T10:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=t71dh5FPkIo",
    "shorts": false,
-   "views": 102451,
+   "views": 102458,
    "likes": 1157,
-   "viewsGain": 18,
+   "viewsGain": 7,
    "isNew": false,
    "median": 66248,
    "multiple": 1.5
@@ -180,9 +180,9 @@
    "published": "2026-11-21T09:50:02+00:00",
    "url": "https://www.youtube.com/watch?v=bR1lQgP02Dw",
    "shorts": false,
-   "views": 28701,
+   "views": 28710,
    "likes": 426,
-   "viewsGain": 12,
+   "viewsGain": 9,
    "isNew": false,
    "median": 66248,
    "multiple": 0.4
@@ -193,9 +193,9 @@
    "published": "2026-11-20T09:49:56+00:00",
    "url": "https://www.youtube.com/watch?v=mIAp9ZHOSuc",
    "shorts": false,
-   "views": 14289,
+   "views": 14291,
    "likes": 404,
-   "viewsGain": 3,
+   "viewsGain": 2,
    "isNew": false,
    "median": 66248,
    "multiple": 0.2
@@ -205,14 +205,14 @@
   {
    "title": "손흥민 절친 모우라 은퇴의 기로에서 - 득점왕 만들어준 고마운 친구의 안타까운 근황",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
-   "views": 227078,
+   "views": 227168,
    "multiple": 3.4,
    "shorts": false
   },
   {
    "title": "손흥민 멀티골 기술보다 투혼이 감동인 이유 - LAFC 벼랑 끝에서 살린 플레이오프 대승",
    "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
-   "views": 222343,
+   "views": 222367,
    "multiple": 3.4,
    "shorts": false
   }

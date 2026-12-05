@@ -1,44 +1,44 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-06T03:23+09:00",
+ "checkedAt": "2026-12-06T05:52+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "Ej3ASbl808M",
    "title": "에어컨 리모컨 숨겨놓는 대표가 실존한다고?",
-   "views": 2300,
-   "viewsText": "조회수 2.3천회",
+   "views": 2500,
+   "viewsText": "조회수 2.5천회",
    "published": "",
    "kind": "short",
-   "gain": 800
+   "gain": 200
   },
   {
    "id": "gq6XWwHtg7w",
    "title": "탕비실 간식들 야무지게 팔고 있었던 어이없는 사연 #스브스뉴스",
-   "views": 8700,
-   "viewsText": "조회수 8.7천회",
+   "views": 9200,
+   "viewsText": "조회수 9.2천회",
    "published": "",
    "kind": "short",
-   "gain": 3200
+   "gain": 500
   },
   {
    "id": "-YNroJc8apw",
    "title": "직장에서는 그냥 다들 조용히 하세요 #스브스뉴스",
-   "views": 4100,
-   "viewsText": "조회수 4.1천회",
+   "views": 4300,
+   "viewsText": "조회수 4.3천회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 200
   },
   {
    "id": "j0gAJUvTvoI",
    "title": "아저씨들이 제일 사랑하는 이모티콘의 정체",
-   "views": 8400,
-   "viewsText": "조회수 8.4천회",
+   "views": 8500,
+   "viewsText": "조회수 8.5천회",
    "published": "",
    "kind": "short",
-   "gain": 500
+   "gain": 100
   },
   {
    "id": "1K3S30wT_MM",
@@ -56,13 +56,13 @@
    "viewsText": "조회수 6.3천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "N1QVQE88Btw",
    "title": "K-직장인: ㅇㅋ 스키 탈게 #직장인 #shorts #스브스뉴스",
-   "views": 8700,
-   "viewsText": "조회수 8.7천회",
+   "views": 8800,
+   "viewsText": "조회수 8.8천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -70,8 +70,8 @@
   {
    "id": "aEXLHy_Mpn4",
    "title": "돌아보는 그날 그 거리 #비상계엄 #shorts #스브스뉴스",
-   "views": 16000,
-   "viewsText": "조회수 1.6만회",
+   "views": 17000,
+   "viewsText": "조회수 1.7만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -97,11 +97,11 @@
   {
    "id": "G1DK5odbU_A",
    "title": "사주로 팀 짜는 회사 어떰?",
-   "views": 3300,
-   "viewsText": "조회수 3.3천회",
+   "views": 3400,
+   "viewsText": "조회수 3.4천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "s0AXLKbhyGs",
@@ -155,7 +155,7 @@
    "viewsText": "조회수 8.4천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "MCjV8t2Ec88",
@@ -223,11 +223,11 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 6600,
-   "viewsText": "조회수 6.6천회",
+   "views": 6800,
+   "viewsText": "조회수 6.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 200
   },
   {
    "id": "2GaJDek5jp0",
@@ -236,7 +236,7 @@
    "viewsText": "조회수 28만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "vGobpdPJ7rc",
@@ -268,11 +268,11 @@
   {
    "id": "H0oMRvG24ME",
    "title": "꼰대 vs 조언",
-   "views": 1900,
-   "viewsText": "조회수 1.9천회",
+   "views": 2000,
+   "viewsText": "조회수 2천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "PCy26LeGIOw",
