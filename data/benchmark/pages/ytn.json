@@ -1,59 +1,62 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-05T23:05+09:00",
+ "checkedAt": "2026-12-06T03:23+09:00",
  "subscribers": "544만",
  "videos": [
   {
    "id": "VcLclKXVLbw",
    "title": "'입단속' 걸린 가세연 #shorts / YTN",
-   "views": 14000,
-   "viewsText": "조회수 1.4만회",
+   "views": 19000,
+   "viewsText": "조회수 1.9만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 5000
   },
   {
    "id": "Di09TEei-yo",
    "title": "한파와 포근함 '오락가락' #shorts / YTN",
-   "views": 36000,
-   "viewsText": "조회수 3.6만회",
+   "views": 64000,
+   "viewsText": "조회수 6.4만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 28000
   },
   {
    "id": "vOWnybP1Ol8",
    "title": "겨울비가 무섭더라 #shorts / YTN",
-   "views": 23000,
-   "viewsText": "조회수 2.3만회",
+   "views": 27000,
+   "viewsText": "조회수 2.7만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 4000
   },
   {
    "id": "yUKPwh8wy1s",
    "title": "같은 질문 다른 답 #shorts/ YTN",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
+   "views": 13000,
+   "viewsText": "조회수 1.3만회",
+   "published": "",
+   "kind": "short",
+   "gain": 1000
+  },
+  {
+   "id": "ELNbCyVxscg",
+   "title": "사랑하면 장기도 주겠네 #shorts / YTN",
+   "views": 96000,
+   "viewsText": "조회수 9.6만회",
    "published": "",
    "kind": "short",
    "gain": 2000
   },
   {
-   "id": "ELNbCyVxscg",
-   "title": "사랑하면 장기도 주겠네 #shorts / YTN",
-   "views": 94000,
-   "viewsText": "조회수 9.4만회",
-   "published": "",
-   "kind": "short",
-   "gain": 17000
-  },
-  {
    "id": "eKMMoY5bB04",
    "title": "27년 연차 꿀팁 드립니다 #shorts / YTN",
-   "views": 55000,
-   "viewsText": "조회수 5.5만회",
+   "views": 56000,
+   "viewsText": "조회수 5.6만회",
    "published": "",
    "kind": "short",
-   "gain": 8000
+   "gain": 1000
   },
   {
    "id": "QVYWDIOf1gQ",
@@ -62,7 +65,7 @@
    "viewsText": "조회수 12만회",
    "published": "",
    "kind": "short",
-   "gain": 50000
+   "gain": 0
   },
   {
    "id": "QBFZR_calWc",
@@ -94,8 +97,8 @@
   {
    "id": "i9i3vlcHzRg",
    "title": "나는 AI 만들어준 사람? #shorts/ YTN",
-   "views": 4300,
-   "viewsText": "조회수 4.3천회",
+   "views": 4400,
+   "viewsText": "조회수 4.4천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -107,16 +110,16 @@
    "viewsText": "조회수 4.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "V-WYQ56qu-I",
    "title": "[팩트추적] 소방관 생명 지키는 장비인데 \"개인장비 40% 사용기한 초과\" #shrots / YTN",
-   "views": 3000,
-   "viewsText": "조회수 3천회",
+   "views": 3100,
+   "viewsText": "조회수 3.1천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "ZXe-Rv2o5R4",
@@ -125,7 +128,7 @@
    "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "g_gsRyBYNy0",
@@ -220,11 +223,11 @@
   {
    "id": "MhCZIVC_uSU",
    "title": "러시아 '한낮의 공습' #shorts / YTN",
-   "views": 9100,
-   "viewsText": "조회수 9.1천회",
+   "views": 9200,
+   "viewsText": "조회수 9.2천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "xPaiWxB69Pk",
@@ -242,7 +245,7 @@
    "viewsText": "조회수 9.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "gsBc7mWwZu8",
@@ -260,7 +263,7 @@
    "viewsText": "조회수 1.5만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "W7iPyGoXte0",
@@ -269,7 +272,7 @@
    "viewsText": "조회수 27만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "cIjn8YMxd3g",
@@ -278,7 +281,7 @@
    "viewsText": "조회수 2.9만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "o5LVXSn2OEc",
@@ -296,7 +299,7 @@
    "viewsText": "조회수 2.6만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "WGpwF884zlg",
@@ -305,7 +308,7 @@
    "viewsText": "조회수 2.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "xKWoDdez-yE",
@@ -350,7 +353,7 @@
    "viewsText": "조회수 7.9천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "-EVV7GSFu-E",

@@ -1,41 +1,44 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-05T23:05+09:00",
+ "checkedAt": "2026-12-06T03:23+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "Ej3ASbl808M",
    "title": "에어컨 리모컨 숨겨놓는 대표가 실존한다고?",
-   "views": 1500,
-   "viewsText": "조회수 1.5천회",
+   "views": 2300,
+   "viewsText": "조회수 2.3천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 800
   },
   {
    "id": "gq6XWwHtg7w",
    "title": "탕비실 간식들 야무지게 팔고 있었던 어이없는 사연 #스브스뉴스",
-   "views": 5500,
-   "viewsText": "조회수 5.5천회",
+   "views": 8700,
+   "viewsText": "조회수 8.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 3200
   },
   {
    "id": "-YNroJc8apw",
    "title": "직장에서는 그냥 다들 조용히 하세요 #스브스뉴스",
-   "views": 3100,
-   "viewsText": "조회수 3.1천회",
+   "views": 4100,
+   "viewsText": "조회수 4.1천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1000
   },
   {
    "id": "j0gAJUvTvoI",
    "title": "아저씨들이 제일 사랑하는 이모티콘의 정체",
-   "views": 7900,
-   "viewsText": "조회수 7.9천회",
+   "views": 8400,
+   "viewsText": "조회수 8.4천회",
    "published": "",
    "kind": "short",
-   "gain": 2700
+   "gain": 500
   },
   {
    "id": "1K3S30wT_MM",
@@ -44,31 +47,31 @@
    "viewsText": "조회수 3.9만회",
    "published": "",
    "kind": "short",
-   "gain": 4000
+   "gain": 0
   },
   {
    "id": "urnVBx0gH8Y",
    "title": "AI가 적은 거 수정도 없이 보내는 직원이 내 후배라면?",
-   "views": 6100,
-   "viewsText": "조회수 6.1천회",
+   "views": 6300,
+   "viewsText": "조회수 6.3천회",
    "published": "",
    "kind": "short",
-   "gain": 800
+   "gain": 200
   },
   {
    "id": "N1QVQE88Btw",
    "title": "K-직장인: ㅇㅋ 스키 탈게 #직장인 #shorts #스브스뉴스",
-   "views": 8600,
-   "viewsText": "조회수 8.6천회",
+   "views": 8700,
+   "viewsText": "조회수 8.7천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 100
   },
   {
    "id": "aEXLHy_Mpn4",
    "title": "돌아보는 그날 그 거리 #비상계엄 #shorts #스브스뉴스",
-   "views": 15000,
-   "viewsText": "조회수 1.5만회",
+   "views": 16000,
+   "viewsText": "조회수 1.6만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -80,7 +83,7 @@
    "viewsText": "조회수 3만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 0
   },
   {
    "id": "5LjLWS1JN1I",
@@ -89,7 +92,7 @@
    "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "G1DK5odbU_A",
@@ -98,7 +101,7 @@
    "viewsText": "조회수 3.3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "s0AXLKbhyGs",
@@ -107,7 +110,7 @@
    "viewsText": "조회수 1.7만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "lOyTtE-QILY",
@@ -125,7 +128,7 @@
    "viewsText": "조회수 8.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "e9X3JRT0US8",
@@ -134,7 +137,7 @@
    "viewsText": "조회수 3.8천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 0
   },
   {
    "id": "63KBgs8jHfI",
@@ -148,8 +151,8 @@
   {
    "id": "CfqpVESNfkg",
    "title": "직장에서 제일 꼴 보기 싫은 ‘이 행동'",
-   "views": 8300,
-   "viewsText": "조회수 8.3천회",
+   "views": 8400,
+   "viewsText": "조회수 8.4천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -161,7 +164,7 @@
    "viewsText": "조회수 9.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "SArik_2u_Tk",
@@ -170,7 +173,7 @@
    "viewsText": "조회수 1.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "KGXWxwsySVs",
@@ -197,7 +200,7 @@
    "viewsText": "조회수 5.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "wszShS-sGCA",
@@ -220,8 +223,8 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 6500,
-   "viewsText": "조회수 6.5천회",
+   "views": 6600,
+   "viewsText": "조회수 6.6천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -229,11 +232,11 @@
   {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 270000,
-   "viewsText": "조회수 27만회",
+   "views": 280000,
+   "viewsText": "조회수 28만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "vGobpdPJ7rc",

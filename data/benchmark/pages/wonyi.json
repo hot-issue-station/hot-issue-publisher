@@ -1,40 +1,41 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-05T23:05+09:00",
+ "checkedAt": "2026-12-06T03:23+09:00",
  "subscribers": "247만",
  "videos": [
   {
    "id": "U7ZZYmDRVus",
    "title": "드디어 만난 원이와 피디",
-   "views": 280000,
-   "viewsText": "조회수 28만회",
+   "views": 390000,
+   "viewsText": "조회수 39만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 110000
   },
   {
    "id": "iNK0cemCZA8",
    "title": "게임에서 원이 만나기",
-   "views": 880000,
-   "viewsText": "조회수 88만회",
+   "views": 900000,
+   "viewsText": "조회수 90만회",
    "published": "",
    "kind": "short",
-   "gain": 120000
+   "gain": 20000
   },
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 1820000,
-   "viewsText": "조회수 182만회",
+   "views": 1840000,
+   "viewsText": "조회수 184만회",
    "published": "",
    "kind": "short",
-   "gain": 70000
+   "gain": 20000
   },
   {
    "id": "N3MX2W5_Zfs",
    "title": "디즈니 영화 OST가 된 이유",
-   "views": 1630000,
-   "viewsText": "조회수 163만회",
+   "views": 1640000,
+   "viewsText": "조회수 164만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -42,8 +43,8 @@
   {
    "id": "kfK-LENbEUo",
    "title": "정작가의 컴백을 축하합니다",
-   "views": 2060000,
-   "viewsText": "조회수 206만회",
+   "views": 2070000,
+   "viewsText": "조회수 207만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -51,11 +52,11 @@
   {
    "id": "DKDmFgXzxs8",
    "title": "안원잘부 명장면 이모티콘2 출시!",
-   "views": 2870000,
-   "viewsText": "조회수 287만회",
+   "views": 2880000,
+   "viewsText": "조회수 288만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "zxNoW_LtVLE",
@@ -64,7 +65,7 @@
    "viewsText": "조회수 292만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "mFM2hP5LEhM",
@@ -82,34 +83,34 @@
    "viewsText": "조회수 644만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "GsYq_ouLAMQ",
    "title": "[B컷] 시그니엘 망고 빙수",
-   "views": 5600000,
-   "viewsText": "조회수 560만회",
+   "views": 5610000,
+   "viewsText": "조회수 561만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "BUeZskDCMpU",
    "title": "[B컷] 와인 처음 따는 원이",
-   "views": 3000000,
-   "viewsText": "조회수 300만회",
+   "views": 3010000,
+   "viewsText": "조회수 301만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7Q_myxhlcwE",
    "title": "안원잘부 명장면 이모티콘 출시!",
-   "views": 1840000,
-   "viewsText": "조회수 184만회",
+   "views": 1850000,
+   "viewsText": "조회수 185만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "COnZ3rYrAXc",
@@ -136,7 +137,7 @@
    "viewsText": "조회수 1397만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "gNJrbCSN2TM",
@@ -181,7 +182,7 @@
    "viewsText": "조회수 95만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "FxbR-V8GOjE",
@@ -190,7 +191,7 @@
    "viewsText": "조회수 581만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "tDs3mcabrFM",
