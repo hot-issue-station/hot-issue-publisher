@@ -1,26 +1,42 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-05T13:03+09:00",
+ "checkedAt": "2026-12-05T23:05+09:00",
  "subscribers": "374만",
  "videos": [
   {
+   "id": "5Jpsg45Yquw",
+   "title": "워렌 버핏 최고의 딜",
+   "views": 25000,
+   "viewsText": "조회수 2.5만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "zFt1RrtuShI",
+   "title": "청약통장 해지 안하는 법",
+   "views": 5500,
+   "viewsText": "조회수 5.5천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "ggKCEx-cOrA",
    "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-   "views": 75000,
-   "viewsText": "조회수 7.5만회",
+   "views": 80000,
+   "viewsText": "조회수 8만회",
    "published": "",
    "kind": "short",
-   "gain": 3000
+   "gain": 5000
   },
   {
    "id": "Q1CYq6iOcKI",
    "title": "워렌 버핏 옹이 남긴 말",
-   "views": 730000,
-   "viewsText": "조회수 73만회",
+   "views": 740000,
+   "viewsText": "조회수 74만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "F67XTSCwwQE",
@@ -331,35 +347,17 @@
   {
    "id": "ZhA3YmvkSI0",
    "title": "수많은 개미들을 울린 코스피 레전드 무빙",
-   "views": 860000,
-   "viewsText": "조회수 86만회",
+   "views": 870000,
+   "viewsText": "조회수 87만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7EuhhqsuuRg",
    "title": "하락장에서 깨진다고 자책하지 말자",
    "views": 670000,
    "viewsText": "조회수 67만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "CXRchmrrXj0",
-   "title": "대부분의 개미가 낚이는 과정",
-   "views": 660000,
-   "viewsText": "조회수 66만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "Kkwfabj2Dq0",
-   "title": "주식회사가 돈 벌면 그 돈 누구꺼임?",
-   "views": 190000,
-   "viewsText": "조회수 19만회",
    "published": "",
    "kind": "short",
    "gain": 0

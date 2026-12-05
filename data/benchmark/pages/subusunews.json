@@ -1,41 +1,65 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-05T13:03+09:00",
+ "checkedAt": "2026-12-05T23:05+09:00",
  "subscribers": "145만",
  "videos": [
   {
+   "id": "Ej3ASbl808M",
+   "title": "에어컨 리모컨 숨겨놓는 대표가 실존한다고?",
+   "views": 1500,
+   "viewsText": "조회수 1.5천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "gq6XWwHtg7w",
+   "title": "탕비실 간식들 야무지게 팔고 있었던 어이없는 사연 #스브스뉴스",
+   "views": 5500,
+   "viewsText": "조회수 5.5천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "-YNroJc8apw",
+   "title": "직장에서는 그냥 다들 조용히 하세요 #스브스뉴스",
+   "views": 3100,
+   "viewsText": "조회수 3.1천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "j0gAJUvTvoI",
    "title": "아저씨들이 제일 사랑하는 이모티콘의 정체",
-   "views": 5200,
-   "viewsText": "조회수 5.2천회",
+   "views": 7900,
+   "viewsText": "조회수 7.9천회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 2700
   },
   {
    "id": "1K3S30wT_MM",
    "title": "※한숨 빌런 시청 주의※",
-   "views": 35000,
-   "viewsText": "조회수 3.5만회",
+   "views": 39000,
+   "viewsText": "조회수 3.9만회",
    "published": "",
    "kind": "short",
-   "gain": 7000
+   "gain": 4000
   },
   {
    "id": "urnVBx0gH8Y",
    "title": "AI가 적은 거 수정도 없이 보내는 직원이 내 후배라면?",
-   "views": 5300,
-   "viewsText": "조회수 5.3천회",
+   "views": 6100,
+   "viewsText": "조회수 6.1천회",
    "published": "",
    "kind": "short",
-   "gain": 900
+   "gain": 800
   },
   {
    "id": "N1QVQE88Btw",
    "title": "K-직장인: ㅇㅋ 스키 탈게 #직장인 #shorts #스브스뉴스",
-   "views": 8300,
-   "viewsText": "조회수 8.3천회",
+   "views": 8600,
+   "viewsText": "조회수 8.6천회",
    "published": "",
    "kind": "short",
    "gain": 300
@@ -43,8 +67,8 @@
   {
    "id": "aEXLHy_Mpn4",
    "title": "돌아보는 그날 그 거리 #비상계엄 #shorts #스브스뉴스",
-   "views": 14000,
-   "viewsText": "조회수 1.4만회",
+   "views": 15000,
+   "viewsText": "조회수 1.5만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -52,17 +76,17 @@
   {
    "id": "3EOuY6NSxXQ",
    "title": "생일 선물 챙겨주는 요즘 회사 특",
-   "views": 28000,
-   "viewsText": "조회수 2.8만회",
+   "views": 30000,
+   "viewsText": "조회수 3만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 2000
   },
   {
    "id": "5LjLWS1JN1I",
    "title": "새해마다 감사 인사 쏟아진다는 이 기업의 정체 #shorts / 스브스뉴스",
-   "views": 3400,
-   "viewsText": "조회수 3.4천회",
+   "views": 3500,
+   "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -70,8 +94,8 @@
   {
    "id": "G1DK5odbU_A",
    "title": "사주로 팀 짜는 회사 어떰?",
-   "views": 3200,
-   "viewsText": "조회수 3.2천회",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -79,11 +103,11 @@
   {
    "id": "s0AXLKbhyGs",
    "title": "전직이 딜러 이런 거 아니야?",
-   "views": 16000,
-   "viewsText": "조회수 1.6만회",
+   "views": 17000,
+   "viewsText": "조회수 1.7만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "lOyTtE-QILY",
@@ -97,20 +121,20 @@
   {
    "id": "fhUUXHFUiWQ",
    "title": "내부 직원들 폭로 줄줄이 터지고 있다는 DL그룹 갑질 의혹 근황 #폭로 #shorts #스브스뉴스",
-   "views": 8400,
-   "viewsText": "조회수 8.4천회",
+   "views": 8500,
+   "viewsText": "조회수 8.5천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "e9X3JRT0US8",
    "title": "화장실에서도 지켜야 할 매너가 있다고?",
-   "views": 3500,
-   "viewsText": "조회수 3.5천회",
+   "views": 3800,
+   "viewsText": "조회수 3.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 300
   },
   {
    "id": "63KBgs8jHfI",
@@ -124,8 +148,8 @@
   {
    "id": "CfqpVESNfkg",
    "title": "직장에서 제일 꼴 보기 싫은 ‘이 행동'",
-   "views": 8200,
-   "viewsText": "조회수 8.2천회",
+   "views": 8300,
+   "viewsText": "조회수 8.3천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -133,8 +157,8 @@
   {
    "id": "MCjV8t2Ec88",
    "title": "법카로 밥 사주는 썸남 이해 가능?",
-   "views": 9700,
-   "viewsText": "조회수 9.7천회",
+   "views": 9800,
+   "viewsText": "조회수 9.8천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -142,11 +166,11 @@
   {
    "id": "SArik_2u_Tk",
    "title": "가챠 확률 공개 이거 진짜 필요함 #가챠 #shorts #스브스뉴스",
-   "views": 1600,
-   "viewsText": "조회수 1.6천회",
+   "views": 1700,
+   "viewsText": "조회수 1.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "KGXWxwsySVs",
@@ -169,11 +193,11 @@
   {
    "id": "5woaZj7DyAU",
    "title": "바람 맞으면 유독 더 간지러운 사람? #두드러기 #shorts #스브스뉴스",
-   "views": 5700,
-   "viewsText": "조회수 5.7천회",
+   "views": 5800,
+   "viewsText": "조회수 5.8천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "wszShS-sGCA",
@@ -196,11 +220,11 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 6400,
-   "viewsText": "조회수 6.4천회",
+   "views": 6500,
+   "viewsText": "조회수 6.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "2GaJDek5jp0",
@@ -209,7 +233,7 @@
    "viewsText": "조회수 27만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "vGobpdPJ7rc",
@@ -336,33 +360,6 @@
    "published": "",
    "kind": "short",
    "gain": 0
-  },
-  {
-   "id": "BM6xiPxwNxo",
-   "title": "남자친구 있는 애들 특",
-   "views": 2100,
-   "viewsText": "조회수 2.1천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "yb3X_ux-TRM",
-   "title": "※술자리 특※ 나 빼고 다 담배 피러 감",
-   "views": 15000,
-   "viewsText": "조회수 1.5만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "SlRpe8XKd1Q",
-   "title": "단돈 3천 원에 이 뷰라고??;; 떠오르는 순천 핫플 알아봄 #shorts /스브스뉴스",
-   "views": 60000,
-   "viewsText": "조회수 6만회",
-   "published": "",
-   "kind": "short",
-   "gain": 1000
   }
  ]
 }

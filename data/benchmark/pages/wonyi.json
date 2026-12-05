@@ -1,32 +1,40 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-05T13:03+09:00",
+ "checkedAt": "2026-12-05T23:05+09:00",
  "subscribers": "247만",
  "videos": [
   {
+   "id": "U7ZZYmDRVus",
+   "title": "드디어 만난 원이와 피디",
+   "views": 280000,
+   "viewsText": "조회수 28만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "iNK0cemCZA8",
    "title": "게임에서 원이 만나기",
-   "views": 760000,
-   "viewsText": "조회수 76만회",
+   "views": 880000,
+   "viewsText": "조회수 88만회",
    "published": "",
    "kind": "short",
-   "gain": 110000
+   "gain": 120000
   },
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 1750000,
-   "viewsText": "조회수 175만회",
+   "views": 1820000,
+   "viewsText": "조회수 182만회",
    "published": "",
    "kind": "short",
-   "gain": 50000
+   "gain": 70000
   },
   {
    "id": "N3MX2W5_Zfs",
    "title": "디즈니 영화 OST가 된 이유",
-   "views": 1620000,
-   "viewsText": "조회수 162만회",
+   "views": 1630000,
+   "viewsText": "조회수 163만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -34,11 +42,11 @@
   {
    "id": "kfK-LENbEUo",
    "title": "정작가의 컴백을 축하합니다",
-   "views": 2050000,
-   "viewsText": "조회수 205만회",
+   "views": 2060000,
+   "viewsText": "조회수 206만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "DKDmFgXzxs8",
@@ -47,16 +55,16 @@
    "viewsText": "조회수 287만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "zxNoW_LtVLE",
    "title": "치명적인 실수",
-   "views": 2910000,
-   "viewsText": "조회수 291만회",
+   "views": 2920000,
+   "viewsText": "조회수 292만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "mFM2hP5LEhM",
@@ -65,13 +73,13 @@
    "viewsText": "조회수 331만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "xCvbDeMKm3E",
    "title": "두 번째 급습",
-   "views": 6430000,
-   "viewsText": "조회수 643만회",
+   "views": 6440000,
+   "viewsText": "조회수 644만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -124,8 +132,8 @@
   {
    "id": "o-B0F16GwL0",
    "title": "[B컷] 의자 안 돌아가요",
-   "views": 13960000,
-   "viewsText": "조회수 1396만회",
+   "views": 13970000,
+   "viewsText": "조회수 1397만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -169,28 +177,20 @@
   {
    "id": "jilQNKreZBM",
    "title": "원이의 꿈",
-   "views": 940000,
-   "viewsText": "조회수 94만회",
+   "views": 950000,
+   "viewsText": "조회수 95만회",
    "published": "",
    "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "4ciHuGLi_1I",
-   "title": "센빠이!",
-   "views": 1830000,
-   "viewsText": "조회수 183만회",
-   "published": "",
-   "kind": "short"
+   "gain": 10000
   },
   {
    "id": "FxbR-V8GOjE",
    "title": "새로운 등교 친구",
-   "views": 5800000,
-   "viewsText": "조회수 580만회",
+   "views": 5810000,
+   "viewsText": "조회수 581만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "tDs3mcabrFM",

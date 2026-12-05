@@ -3,20 +3,59 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-05T13:03+09:00",
+ "checkedAt": "2026-12-05T23:05+09:00",
  "videos": [
+  {
+   "id": "Ej-G-_InAD4",
+   "title": "우리 모두 의식적으로 둥글어진 게 아닐까",
+   "published": "2026-12-05T09:00:30+00:00",
+   "url": "https://www.youtube.com/shorts/Ej-G-_InAD4",
+   "shorts": true,
+   "views": 1610,
+   "likes": 19,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5026,
+   "multiple": 0.3
+  },
+  {
+   "id": "51OpwhIdZt8",
+   "title": "성공한 사람들 누구나 무명 시절이 있었다",
+   "published": "2026-12-05T09:00:09+00:00",
+   "url": "https://www.youtube.com/shorts/51OpwhIdZt8",
+   "shorts": true,
+   "views": 1147,
+   "likes": 5,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5026,
+   "multiple": 0.2
+  },
+  {
+   "id": "L78zsB9nfKo",
+   "title": "나랑 밥 먹을래 죽을래",
+   "published": "2026-12-05T09:00:03+00:00",
+   "url": "https://www.youtube.com/shorts/L78zsB9nfKo",
+   "shorts": true,
+   "views": 1652,
+   "likes": 20,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5026,
+   "multiple": 0.3
+  },
   {
    "id": "HjpDfmzMr9I",
    "title": "이렇게 사람이 망가지는 것 같아요",
    "published": "2026-12-04T09:00:35+00:00",
    "url": "https://www.youtube.com/shorts/HjpDfmzMr9I",
    "shorts": true,
-   "views": 4101,
-   "likes": 36,
-   "viewsGain": 729,
+   "views": 5026,
+   "likes": 53,
+   "viewsGain": 925,
    "isNew": false,
-   "median": 4803.5,
-   "multiple": 0.9
+   "median": 5026,
+   "multiple": 1.0
   },
   {
    "id": "4JaKSs9YrgA",
@@ -24,11 +63,11 @@
    "published": "2026-12-04T09:00:23+00:00",
    "url": "https://www.youtube.com/shorts/4JaKSs9YrgA",
    "shorts": true,
-   "views": 1789,
-   "likes": 17,
-   "viewsGain": 159,
+   "views": 2102,
+   "likes": 25,
+   "viewsGain": 313,
    "isNew": false,
-   "median": 4803.5,
+   "median": 5026,
    "multiple": 0.4
   },
   {
@@ -37,12 +76,12 @@
    "published": "2026-12-04T09:00:01+00:00",
    "url": "https://www.youtube.com/shorts/xya54J6RFM4",
    "shorts": true,
-   "views": 2481,
-   "likes": 13,
-   "viewsGain": 277,
+   "views": 3222,
+   "likes": 26,
+   "viewsGain": 741,
    "isNew": false,
-   "median": 4803.5,
-   "multiple": 0.5
+   "median": 5026,
+   "multiple": 0.6
   },
   {
    "id": "O5nvMa97JHQ",
@@ -50,12 +89,12 @@
    "published": "2026-12-03T09:00:37+00:00",
    "url": "https://www.youtube.com/shorts/O5nvMa97JHQ",
    "shorts": true,
-   "views": 419863,
-   "likes": 7730,
-   "viewsGain": 31878,
+   "views": 460385,
+   "likes": 8393,
+   "viewsGain": 40522,
    "isNew": false,
-   "median": 4803.5,
-   "multiple": 87.4
+   "median": 5026,
+   "multiple": 91.6
   },
   {
    "id": "I2ZtatKZ3_c",
@@ -63,11 +102,11 @@
    "published": "2026-12-03T09:00:25+00:00",
    "url": "https://www.youtube.com/shorts/I2ZtatKZ3_c",
    "shorts": true,
-   "views": 7159,
-   "likes": 53,
-   "viewsGain": 384,
+   "views": 7780,
+   "likes": 66,
+   "viewsGain": 621,
    "isNew": false,
-   "median": 4803.5,
+   "median": 5026,
    "multiple": 1.5
   },
   {
@@ -76,12 +115,12 @@
    "published": "2026-12-03T09:00:16+00:00",
    "url": "https://www.youtube.com/shorts/D348PKLc6Tc",
    "shorts": true,
-   "views": 4718,
-   "likes": 40,
-   "viewsGain": 255,
+   "views": 5327,
+   "likes": 48,
+   "viewsGain": 609,
    "isNew": false,
-   "median": 4803.5,
-   "multiple": 1.0
+   "median": 5026,
+   "multiple": 1.1
   },
   {
    "id": "mIyu3iXRyi8",
@@ -89,12 +128,12 @@
    "published": "2026-12-02T09:00:34+00:00",
    "url": "https://www.youtube.com/shorts/mIyu3iXRyi8",
    "shorts": true,
-   "views": 3034,
-   "likes": 28,
-   "viewsGain": 152,
+   "views": 3359,
+   "likes": 35,
+   "viewsGain": 325,
    "isNew": false,
-   "median": 4803.5,
-   "multiple": 0.6
+   "median": 5026,
+   "multiple": 0.7
   },
   {
    "id": "7fseAer6fIk",
@@ -102,11 +141,11 @@
    "published": "2026-12-02T09:00:21+00:00",
    "url": "https://www.youtube.com/shorts/7fseAer6fIk",
    "shorts": true,
-   "views": 2684,
-   "likes": 22,
-   "viewsGain": 140,
+   "views": 2868,
+   "likes": 24,
+   "viewsGain": 184,
    "isNew": false,
-   "median": 4803.5,
+   "median": 5026,
    "multiple": 0.6
   },
   {
@@ -115,12 +154,12 @@
    "published": "2026-12-02T09:00:19+00:00",
    "url": "https://www.youtube.com/shorts/5l6XwmlV2Lc",
    "shorts": true,
-   "views": 4889,
-   "likes": 72,
-   "viewsGain": 234,
+   "views": 5351,
+   "likes": 80,
+   "viewsGain": 462,
    "isNew": false,
-   "median": 4803.5,
-   "multiple": 1.0
+   "median": 5026,
+   "multiple": 1.1
   },
   {
    "id": "Dn7ix-QcruM",
@@ -128,11 +167,11 @@
    "published": "2026-12-01T10:14:59+00:00",
    "url": "https://www.youtube.com/shorts/Dn7ix-QcruM",
    "shorts": true,
-   "views": 7802,
-   "likes": 39,
-   "viewsGain": 222,
+   "views": 8181,
+   "likes": 44,
+   "viewsGain": 379,
    "isNew": false,
-   "median": 4803.5,
+   "median": 5026,
    "multiple": 1.6
   },
   {
@@ -141,12 +180,12 @@
    "published": "2026-12-01T09:35:12+00:00",
    "url": "https://www.youtube.com/shorts/zt9ctuK2azI",
    "shorts": true,
-   "views": 9332,
-   "likes": 82,
-   "viewsGain": 799,
+   "views": 10311,
+   "likes": 86,
+   "viewsGain": 979,
    "isNew": false,
-   "median": 4803.5,
-   "multiple": 1.9
+   "median": 5026,
+   "multiple": 2.1
   },
   {
    "id": "p0un_tc3JOg",
@@ -154,66 +193,34 @@
    "published": "2026-12-01T09:33:17+00:00",
    "url": "https://www.youtube.com/shorts/p0un_tc3JOg",
    "shorts": true,
-   "views": 10957,
-   "likes": 209,
-   "viewsGain": 250,
+   "views": 11702,
+   "likes": 225,
+   "viewsGain": 745,
    "isNew": false,
-   "median": 4803.5,
+   "median": 5026,
    "multiple": 2.3
-  },
-  {
-   "id": "TdgjKnl_uiQ",
-   "title": "제가 오랫동안 짝사랑한 마음을 오늘 공개하려 합니다ㅣ우리 사이엔 편지가 있다2 EP.14 카더가든",
-   "published": "2026-12-01T09:00:23+00:00",
-   "url": "https://www.youtube.com/watch?v=TdgjKnl_uiQ",
-   "shorts": false,
-   "views": 84774,
-   "likes": 977,
-   "viewsGain": 2117,
-   "isNew": false,
-   "median": null,
-   "multiple": null
-  },
-  {
-   "id": "xvzda-LGhQQ",
-   "title": "시나리오 작가가 캐릭터를 만드는 방법",
-   "published": "2026-11-27T09:00:18+00:00",
-   "url": "https://www.youtube.com/shorts/xvzda-LGhQQ",
-   "shorts": true,
-   "views": 2402,
-   "likes": 13,
-   "viewsGain": 35,
-   "isNew": false,
-   "median": 4803.5,
-   "multiple": 0.5
-  },
-  {
-   "id": "2dCYqt4FoJ8",
-   "title": "오빠 미워 오빠 똥방구야",
-   "published": "2026-11-27T09:00:06+00:00",
-   "url": "https://www.youtube.com/shorts/2dCYqt4FoJ8",
-   "shorts": true,
-   "views": 5487,
-   "likes": 89,
-   "viewsGain": 35,
-   "isNew": false,
-   "median": 4803.5,
-   "multiple": 1.1
   }
  ],
  "viral": [
   {
    "title": "미감 좋은 남자의 센스 있는 선물",
    "url": "https://www.youtube.com/shorts/O5nvMa97JHQ",
-   "views": 419863,
-   "multiple": 87.4,
+   "views": 460385,
+   "multiple": 91.6,
    "shorts": true
   },
   {
    "title": "프로포즈는 꼭 근사하지 않아도 된다",
    "url": "https://www.youtube.com/shorts/p0un_tc3JOg",
-   "views": 10957,
+   "views": 11702,
    "multiple": 2.3,
+   "shorts": true
+  },
+  {
+   "title": "편지 쓸 거였으면 말로 했을 것 같아요",
+   "url": "https://www.youtube.com/shorts/zt9ctuK2azI",
+   "views": 10311,
+   "multiple": 2.1,
    "shorts": true
   }
  ]

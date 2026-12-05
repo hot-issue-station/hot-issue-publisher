@@ -3,19 +3,32 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-05T13:03+09:00",
+ "checkedAt": "2026-12-05T23:05+09:00",
  "videos": [
+  {
+   "id": "ilJ3vj6JZ70",
+   "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
+   "published": "2026-12-05T09:16:33+00:00",
+   "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
+   "shorts": false,
+   "views": 56795,
+   "likes": 1302,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 56795,
+   "multiple": 1.0
+  },
   {
    "id": "gCmVqh7CKiQ",
    "title": "김예건 유럽 데뷔골 반응이 더 무서운 이유 - 성인 팀 상대로 득점이 당연해 보였던 18살 신성",
    "published": "2026-12-04T10:09:01+00:00",
    "url": "https://www.youtube.com/watch?v=gCmVqh7CKiQ",
    "shorts": false,
-   "views": 21769,
-   "likes": 388,
-   "viewsGain": 3833,
+   "views": 26542,
+   "likes": 426,
+   "viewsGain": 4773,
    "isNew": false,
-   "median": 44041,
+   "median": 56795,
    "multiple": 0.5
   },
   {
@@ -24,12 +37,12 @@
    "published": "2026-12-03T09:28:02+00:00",
    "url": "https://www.youtube.com/watch?v=2_BcBBZ4r7w",
    "shorts": false,
-   "views": 64136,
-   "likes": 1270,
-   "viewsGain": 918,
+   "views": 65853,
+   "likes": 1288,
+   "viewsGain": 1717,
    "isNew": false,
-   "median": 44041,
-   "multiple": 1.5
+   "median": 56795,
+   "multiple": 1.2
   },
   {
    "id": "QZnpPqDpqA8",
@@ -37,12 +50,12 @@
    "published": "2026-12-02T10:06:41+00:00",
    "url": "https://www.youtube.com/watch?v=QZnpPqDpqA8",
    "shorts": false,
-   "views": 41689,
-   "likes": 969,
-   "viewsGain": 70,
+   "views": 42103,
+   "likes": 982,
+   "viewsGain": 414,
    "isNew": false,
-   "median": 44041,
-   "multiple": 0.9
+   "median": 56795,
+   "multiple": 0.7
   },
   {
    "id": "g1YNBQxQ6bg",
@@ -50,12 +63,12 @@
    "published": "2026-12-01T09:29:33+00:00",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
    "shorts": false,
-   "views": 225272,
-   "likes": 2217,
-   "viewsGain": 740,
+   "views": 226310,
+   "likes": 2227,
+   "viewsGain": 1038,
    "isNew": false,
-   "median": 44041,
-   "multiple": 5.1
+   "median": 56795,
+   "multiple": 4.0
   },
   {
    "id": "oVpwMiBdbbk",
@@ -63,12 +76,12 @@
    "published": "2026-11-30T09:14:43+00:00",
    "url": "https://www.youtube.com/watch?v=oVpwMiBdbbk",
    "shorts": false,
-   "views": 74159,
-   "likes": 1471,
-   "viewsGain": 7,
+   "views": 74229,
+   "likes": 1473,
+   "viewsGain": 70,
    "isNew": false,
-   "median": 44041,
-   "multiple": 1.7
+   "median": 56795,
+   "multiple": 1.3
   },
   {
    "id": "HrVb_fvtVEo",
@@ -76,12 +89,12 @@
    "published": "2026-11-29T09:58:50+00:00",
    "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
    "shorts": false,
-   "views": 222287,
-   "likes": 2745,
-   "viewsGain": 17,
+   "views": 222338,
+   "likes": 2747,
+   "viewsGain": 51,
    "isNew": false,
-   "median": 44041,
-   "multiple": 5.0
+   "median": 56795,
+   "multiple": 3.9
   },
   {
    "id": "vBgScOMtZXM",
@@ -89,12 +102,12 @@
    "published": "2026-11-28T09:37:17+00:00",
    "url": "https://www.youtube.com/watch?v=vBgScOMtZXM",
    "shorts": false,
-   "views": 44041,
-   "likes": 734,
-   "viewsGain": 110,
+   "views": 44133,
+   "likes": 735,
+   "viewsGain": 92,
    "isNew": false,
-   "median": 44041,
-   "multiple": 1.0
+   "median": 56795,
+   "multiple": 0.8
   },
   {
    "id": "3-MLdv2g0NY",
@@ -102,12 +115,12 @@
    "published": "2026-11-27T09:43:20+00:00",
    "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY",
    "shorts": false,
-   "views": 122343,
-   "likes": 1565,
-   "viewsGain": 293,
+   "views": 123212,
+   "likes": 1569,
+   "viewsGain": 869,
    "isNew": false,
-   "median": 44041,
-   "multiple": 2.8
+   "median": 56795,
+   "multiple": 2.2
   },
   {
    "id": "wLMdJBOHlVs",
@@ -115,12 +128,12 @@
    "published": "2026-11-26T10:03:30+00:00",
    "url": "https://www.youtube.com/watch?v=wLMdJBOHlVs",
    "shorts": false,
-   "views": 24660,
-   "likes": 583,
-   "viewsGain": 10,
+   "views": 24666,
+   "likes": 584,
+   "viewsGain": 6,
    "isNew": false,
-   "median": 44041,
-   "multiple": 0.6
+   "median": 56795,
+   "multiple": 0.4
   },
   {
    "id": "-Z4rN_Otbwg",
@@ -128,12 +141,12 @@
    "published": "2026-11-25T08:17:32+00:00",
    "url": "https://www.youtube.com/watch?v=-Z4rN_Otbwg",
    "shorts": false,
-   "views": 69323,
+   "views": 69335,
    "likes": 649,
-   "viewsGain": 15,
+   "viewsGain": 12,
    "isNew": false,
-   "median": 44041,
-   "multiple": 1.6
+   "median": 56795,
+   "multiple": 1.2
   },
   {
    "id": "B0S10mfCUhI",
@@ -141,12 +154,12 @@
    "published": "2026-11-23T10:10:40+00:00",
    "url": "https://www.youtube.com/watch?v=B0S10mfCUhI",
    "shorts": false,
-   "views": 16666,
-   "likes": 498,
-   "viewsGain": 14,
+   "views": 16704,
+   "likes": 499,
+   "viewsGain": 38,
    "isNew": false,
-   "median": 44041,
-   "multiple": 0.4
+   "median": 56795,
+   "multiple": 0.3
   },
   {
    "id": "t71dh5FPkIo",
@@ -154,12 +167,12 @@
    "published": "2026-11-22T10:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=t71dh5FPkIo",
    "shorts": false,
-   "views": 102377,
-   "likes": 1155,
-   "viewsGain": 69,
+   "views": 102433,
+   "likes": 1157,
+   "viewsGain": 56,
    "isNew": false,
-   "median": 44041,
-   "multiple": 2.3
+   "median": 56795,
+   "multiple": 1.8
   },
   {
    "id": "bR1lQgP02Dw",
@@ -167,12 +180,12 @@
    "published": "2026-11-21T09:50:02+00:00",
    "url": "https://www.youtube.com/watch?v=bR1lQgP02Dw",
    "shorts": false,
-   "views": 28662,
+   "views": 28689,
    "likes": 426,
-   "viewsGain": 32,
+   "viewsGain": 27,
    "isNew": false,
-   "median": 44041,
-   "multiple": 0.7
+   "median": 56795,
+   "multiple": 0.5
   },
   {
    "id": "mIAp9ZHOSuc",
@@ -180,54 +193,34 @@
    "published": "2026-11-20T09:49:56+00:00",
    "url": "https://www.youtube.com/watch?v=mIAp9ZHOSuc",
    "shorts": false,
-   "views": 14281,
+   "views": 14286,
    "likes": 404,
-   "viewsGain": 7,
+   "viewsGain": 5,
    "isNew": false,
-   "median": 44041,
+   "median": 56795,
    "multiple": 0.3
-  },
-  {
-   "id": "ZfN5LxatO10",
-   "title": "손흥민 20세 시절 동료와 기숙사 아줌마의 기억 - 독일을 폭격했던 스코어러의 추억",
-   "published": "2026-11-19T10:03:32+00:00",
-   "url": "https://www.youtube.com/watch?v=ZfN5LxatO10",
-   "shorts": false,
-   "views": 27104,
-   "likes": 790,
-   "viewsGain": 51,
-   "isNew": false,
-   "median": 44041,
-   "multiple": 0.6
   }
  ],
  "viral": [
   {
    "title": "손흥민 절친 모우라 은퇴의 기로에서 - 득점왕 만들어준 고마운 친구의 안타까운 근황",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
-   "views": 225272,
-   "multiple": 5.1,
+   "views": 226310,
+   "multiple": 4.0,
    "shorts": false
   },
   {
    "title": "손흥민 멀티골 기술보다 투혼이 감동인 이유 - LAFC 벼랑 끝에서 살린 플레이오프 대승",
    "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
-   "views": 222287,
-   "multiple": 5.0,
+   "views": 222338,
+   "multiple": 3.9,
    "shorts": false
   },
   {
    "title": "손흥민 반더벤 브로맨스 감동인 이유 - 어린 시절 관중석에서 지켜봤던 토트넘의 슈퍼 스타",
    "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY",
-   "views": 122343,
-   "multiple": 2.8,
-   "shorts": false
-  },
-  {
-   "title": "김민수 어시스트에 영국이 더 흥분한 이유 - BBC가 변호하는 레인저스의 경이로운 10번",
-   "url": "https://www.youtube.com/watch?v=t71dh5FPkIo",
-   "views": 102377,
-   "multiple": 2.3,
+   "views": 123212,
+   "multiple": 2.2,
    "shorts": false
   }
  ]

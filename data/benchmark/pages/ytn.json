@@ -1,43 +1,68 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-05T13:03+09:00",
+ "checkedAt": "2026-12-05T23:05+09:00",
  "subscribers": "544만",
  "videos": [
   {
-   "id": "yUKPwh8wy1s",
-   "title": "같은 질문 다른 답 #shorts/ YTN",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "id": "VcLclKXVLbw",
+   "title": "'입단속' 걸린 가세연 #shorts / YTN",
+   "views": 14000,
+   "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short"
   },
   {
-   "id": "ELNbCyVxscg",
-   "title": "사랑하면 장기도 주겠네 #shorts / YTN",
-   "views": 77000,
-   "viewsText": "조회수 7.7만회",
+   "id": "Di09TEei-yo",
+   "title": "한파와 포근함 '오락가락' #shorts / YTN",
+   "views": 36000,
+   "viewsText": "조회수 3.6만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "vOWnybP1Ol8",
+   "title": "겨울비가 무섭더라 #shorts / YTN",
+   "views": 23000,
+   "viewsText": "조회수 2.3만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "yUKPwh8wy1s",
+   "title": "같은 질문 다른 답 #shorts/ YTN",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
-   "gain": 13000
+   "gain": 2000
+  },
+  {
+   "id": "ELNbCyVxscg",
+   "title": "사랑하면 장기도 주겠네 #shorts / YTN",
+   "views": 94000,
+   "viewsText": "조회수 9.4만회",
+   "published": "",
+   "kind": "short",
+   "gain": 17000
   },
   {
    "id": "eKMMoY5bB04",
    "title": "27년 연차 꿀팁 드립니다 #shorts / YTN",
-   "views": 47000,
-   "viewsText": "조회수 4.7만회",
+   "views": 55000,
+   "viewsText": "조회수 5.5만회",
    "published": "",
    "kind": "short",
-   "gain": 4000
+   "gain": 8000
   },
   {
    "id": "QVYWDIOf1gQ",
    "title": "마티즈만한 멧돼지가 있다니까 #shorts / YTN",
-   "views": 70000,
-   "viewsText": "조회수 7만회",
+   "views": 120000,
+   "viewsText": "조회수 12만회",
    "published": "",
    "kind": "short",
-   "gain": 49000
+   "gain": 50000
   },
   {
    "id": "QBFZR_calWc",
@@ -55,7 +80,7 @@
    "viewsText": "조회수 2.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "cHySAqOeyqo",
@@ -69,20 +94,20 @@
   {
    "id": "i9i3vlcHzRg",
    "title": "나는 AI 만들어준 사람? #shorts/ YTN",
-   "views": 4200,
-   "viewsText": "조회수 4.2천회",
+   "views": 4300,
+   "viewsText": "조회수 4.3천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "-h7H5l9WrBA",
    "title": "[팩트추적] 소방관들 심리 치료 시급한데 지역마다 차이 나는 건강지원 #shrots / YTN",
-   "views": 4500,
-   "viewsText": "조회수 4.5천회",
+   "views": 4600,
+   "viewsText": "조회수 4.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "V-WYQ56qu-I",
@@ -96,11 +121,11 @@
   {
    "id": "ZXe-Rv2o5R4",
    "title": "[팩트추적] 국가직 전환 됐지만…여전히 부족한 소방 인력 #shrots / YTN",
-   "views": 4400,
-   "viewsText": "조회수 4.4천회",
+   "views": 4500,
+   "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "g_gsRyBYNy0",
@@ -199,7 +224,7 @@
    "viewsText": "조회수 9.1천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "xPaiWxB69Pk",
@@ -213,11 +238,11 @@
   {
    "id": "YpmCALQSgpQ",
    "title": "상속 대신 선택한 '00' #shorts / YTN",
-   "views": 90000,
-   "viewsText": "조회수 9만회",
+   "views": 91000,
+   "viewsText": "조회수 9.1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "gsBc7mWwZu8",
@@ -231,29 +256,29 @@
   {
    "id": "Q4TH5kE5aqI",
    "title": "7호선 '헬스남' 등장 #shorts / YTN",
-   "views": 14000,
-   "viewsText": "조회수 1.4만회",
+   "views": 15000,
+   "viewsText": "조회수 1.5만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "W7iPyGoXte0",
    "title": "지금 겨울 맞죠? #shorts / YTN",
-   "views": 260000,
-   "viewsText": "조회수 26만회",
+   "views": 270000,
+   "viewsText": "조회수 27만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "cIjn8YMxd3g",
    "title": "포르쉐 두고 '튀어' #shorts / YTN",
-   "views": 28000,
-   "viewsText": "조회수 2.8만회",
+   "views": 29000,
+   "viewsText": "조회수 2.9만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "o5LVXSn2OEc",
@@ -267,20 +292,20 @@
   {
    "id": "X6ntqoyz8_o",
    "title": "북한 전투기에 이게? #shorts / YTN",
-   "views": 25000,
-   "viewsText": "조회수 2.5만회",
+   "views": 26000,
+   "viewsText": "조회수 2.6만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "WGpwF884zlg",
    "title": "AI 사랑할수있나요? #shorts/ YTN",
-   "views": 2600,
-   "viewsText": "조회수 2.6천회",
+   "views": 2700,
+   "viewsText": "조회수 2.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "xKWoDdez-yE",
@@ -298,7 +323,7 @@
    "viewsText": "조회수 6.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "D_Y65BbiRPs",
@@ -321,11 +346,11 @@
   {
    "id": "7inND3N5baU",
    "title": "천장이 '우르르' #shorts / YTN",
-   "views": 7800,
-   "viewsText": "조회수 7.8천회",
+   "views": 7900,
+   "viewsText": "조회수 7.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "-EVV7GSFu-E",
@@ -335,33 +360,6 @@
    "published": "",
    "kind": "short",
    "gain": 0
-  },
-  {
-   "id": "xefi48oJ1sI",
-   "title": "잘 먹겠습니다 #shorts / YTN",
-   "views": 4700,
-   "viewsText": "조회수 4.7천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "-5ZeaYjPSkQ",
-   "title": "\"이번 폭풍 얕보지 마라\" #shorts / YTN",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "vUo_4jhvcyE",
-   "title": "스타벅스 고소한 고객 #shorts / YTN",
-   "views": 91000,
-   "viewsText": "조회수 9.1만회",
-   "published": "",
-   "kind": "short",
-   "gain": 4000
   }
  ]
 }
