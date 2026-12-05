@@ -1,35 +1,35 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-05T06:10+09:00",
+ "checkedAt": "2026-12-05T13:03+09:00",
  "subscribers": "247만",
  "videos": [
   {
    "id": "iNK0cemCZA8",
    "title": "게임에서 원이 만나기",
-   "views": 650000,
-   "viewsText": "조회수 65만회",
+   "views": 760000,
+   "viewsText": "조회수 76만회",
    "published": "",
    "kind": "short",
-   "gain": 150000
+   "gain": 110000
   },
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 1700000,
-   "viewsText": "조회수 170만회",
+   "views": 1750000,
+   "viewsText": "조회수 175만회",
    "published": "",
    "kind": "short",
-   "gain": 60000
+   "gain": 50000
   },
   {
    "id": "N3MX2W5_Zfs",
    "title": "디즈니 영화 OST가 된 이유",
-   "views": 1610000,
-   "viewsText": "조회수 161만회",
+   "views": 1620000,
+   "viewsText": "조회수 162만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "kfK-LENbEUo",
@@ -38,16 +38,16 @@
    "viewsText": "조회수 205만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "DKDmFgXzxs8",
    "title": "안원잘부 명장면 이모티콘2 출시!",
-   "views": 2860000,
-   "viewsText": "조회수 286만회",
+   "views": 2870000,
+   "viewsText": "조회수 287만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "zxNoW_LtVLE",
@@ -61,20 +61,20 @@
   {
    "id": "mFM2hP5LEhM",
    "title": "스팸 원이 에디션(?)",
-   "views": 3300000,
-   "viewsText": "조회수 330만회",
+   "views": 3310000,
+   "viewsText": "조회수 331만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "xCvbDeMKm3E",
    "title": "두 번째 급습",
-   "views": 6420000,
-   "viewsText": "조회수 642만회",
+   "views": 6430000,
+   "viewsText": "조회수 643만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "GsYq_ouLAMQ",
@@ -124,11 +124,11 @@
   {
    "id": "o-B0F16GwL0",
    "title": "[B컷] 의자 안 돌아가요",
-   "views": 13950000,
-   "viewsText": "조회수 1395만회",
+   "views": 13960000,
+   "viewsText": "조회수 1396만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "gNJrbCSN2TM",
@@ -174,6 +174,14 @@
    "published": "",
    "kind": "short",
    "gain": 0
+  },
+  {
+   "id": "4ciHuGLi_1I",
+   "title": "센빠이!",
+   "views": 1830000,
+   "viewsText": "조회수 183만회",
+   "published": "",
+   "kind": "short"
   },
   {
    "id": "FxbR-V8GOjE",
@@ -351,15 +359,6 @@
    "title": "고윤정이 2명",
    "views": 5510000,
    "viewsText": "조회수 551만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "xsNWeKpL5IQ",
-   "title": "우리 연예인 다 됐노",
-   "views": 1730000,
-   "viewsText": "조회수 173만회",
    "published": "",
    "kind": "short",
    "gain": 0

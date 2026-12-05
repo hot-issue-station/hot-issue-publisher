@@ -1,14 +1,22 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-12-05T06:10+09:00",
+ "checkedAt": "2026-12-05T13:03+09:00",
  "subscribers": "239만",
  "videos": [
   {
+   "id": "2O_Y-twcLjY",
+   "title": "이집트 ver. 인신공양(?) #shorts",
+   "views": 3100,
+   "viewsText": "조회수 3.1천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "yyC7C4MBdPM",
    "title": "나라마다 환타 맛이 다른 이유 #shorts",
-   "views": 4400,
-   "viewsText": "조회수 4.4천회",
+   "views": 5000,
+   "viewsText": "조회수 5천회",
    "published": "",
    "kind": "short",
    "gain": 600
@@ -16,26 +24,26 @@
   {
    "id": "u5gjwRI2hTs",
    "title": "아즈텍인들은 왜 사람을 먹었을까? #shorts",
-   "views": 5900,
-   "viewsText": "조회수 5.9천회",
+   "views": 6700,
+   "viewsText": "조회수 6.7천회",
    "published": "",
    "kind": "short",
-   "gain": 700
+   "gain": 800
   },
   {
    "id": "joq2PuUJyww",
    "title": "인간을 사냥한 아즈텍 제국? #shorts",
-   "views": 8900,
-   "viewsText": "조회수 8.9천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 500
+   "gain": 1100
   },
   {
    "id": "6RzYtZwzqfI",
    "title": "한국 vs 이탈리아 환타 비교 시음ㄷㄷ #shorts",
-   "views": 15000,
-   "viewsText": "조회수 1.5만회",
+   "views": 16000,
+   "viewsText": "조회수 1.6만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -79,11 +87,11 @@
   {
    "id": "pC8PrVAycNI",
    "title": "크리스토퍼 놀란 감독이 틀렸다? #shorts",
-   "views": 7900,
-   "viewsText": "조회수 7.9천회",
+   "views": 8000,
+   "viewsText": "조회수 8천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "7lymCCg10U4",
@@ -326,7 +334,7 @@
    "viewsText": "조회수 7.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "zHzHgad2t6c",
@@ -351,15 +359,6 @@
    "title": "디카페인이 맛 없었던 이유 #shorts",
    "views": 65000,
    "viewsText": "조회수 6.5만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "Z0urIy4GzKA",
-   "title": "수메르 = 소머리? #shorts",
-   "views": 14000,
-   "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short",
    "gain": 0

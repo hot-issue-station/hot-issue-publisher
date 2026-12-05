@@ -3,19 +3,32 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-05T06:10+09:00",
+ "checkedAt": "2026-12-05T13:03+09:00",
  "videos": [
+  {
+   "id": "2O_Y-twcLjY",
+   "title": "이집트 ver. 인신공양(?) #shorts",
+   "published": "2026-12-04T23:00:15+00:00",
+   "url": "https://www.youtube.com/shorts/2O_Y-twcLjY",
+   "shorts": true,
+   "views": 3191,
+   "likes": 37,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 6185.5,
+   "multiple": 0.5
+  },
   {
    "id": "LaX9O7-RjdI",
    "title": "홍시 맛은 모르지만… MZ 세대 사이에서 유행이라는 ‘장금이 한복 체험’ / 14F",
    "published": "2026-12-04T10:01:52+00:00",
    "url": "https://www.youtube.com/watch?v=LaX9O7-RjdI",
    "shorts": false,
-   "views": 31655,
-   "likes": 222,
-   "viewsGain": 7352,
+   "views": 38816,
+   "likes": 268,
+   "viewsGain": 7161,
    "isNew": false,
-   "median": 193814,
+   "median": 203437,
    "multiple": 0.2
   },
   {
@@ -24,12 +37,12 @@
    "published": "2026-12-04T03:00:27+00:00",
    "url": "https://www.youtube.com/shorts/yyC7C4MBdPM",
    "shorts": true,
-   "views": 4441,
-   "likes": 82,
-   "viewsGain": 636,
+   "views": 5052,
+   "likes": 89,
+   "viewsGain": 611,
    "isNew": false,
-   "median": 7455.5,
-   "multiple": 0.6
+   "median": 6185.5,
+   "multiple": 0.8
   },
   {
    "id": "u5gjwRI2hTs",
@@ -37,12 +50,12 @@
    "published": "2026-12-03T23:00:30+00:00",
    "url": "https://www.youtube.com/shorts/u5gjwRI2hTs",
    "shorts": true,
-   "views": 5933,
-   "likes": 78,
-   "viewsGain": 679,
+   "views": 6713,
+   "likes": 82,
+   "viewsGain": 780,
    "isNew": false,
-   "median": 7455.5,
-   "multiple": 0.8
+   "median": 6185.5,
+   "multiple": 1.1
   },
   {
    "id": "jgH83ChkWr8",
@@ -50,11 +63,11 @@
    "published": "2026-12-03T09:29:26+00:00",
    "url": "https://www.youtube.com/watch?v=jgH83ChkWr8",
    "shorts": false,
-   "views": 193814,
-   "likes": 948,
-   "viewsGain": 8114,
+   "views": 203437,
+   "likes": 1014,
+   "viewsGain": 9623,
    "isNew": false,
-   "median": 193814,
+   "median": 203437,
    "multiple": 1.0
   },
   {
@@ -63,12 +76,12 @@
    "published": "2026-12-02T23:00:39+00:00",
    "url": "https://www.youtube.com/shorts/joq2PuUJyww",
    "shorts": true,
-   "views": 8978,
-   "likes": 133,
-   "viewsGain": 561,
+   "views": 10073,
+   "likes": 144,
+   "viewsGain": 1095,
    "isNew": false,
-   "median": 7455.5,
-   "multiple": 1.2
+   "median": 6185.5,
+   "multiple": 1.6
   },
   {
    "id": "U8RatOVJ0T8",
@@ -76,11 +89,11 @@
    "published": "2026-12-02T09:53:49+00:00",
    "url": "https://www.youtube.com/watch?v=U8RatOVJ0T8",
    "shorts": false,
-   "views": 63837,
-   "likes": 327,
-   "viewsGain": 504,
+   "views": 64613,
+   "likes": 330,
+   "viewsGain": 776,
    "isNew": false,
-   "median": 193814,
+   "median": 203437,
    "multiple": 0.3
   },
   {
@@ -89,11 +102,11 @@
    "published": "2026-12-02T08:30:25+00:00",
    "url": "https://www.youtube.com/watch?v=4KuPOmR7m8o",
    "shorts": false,
-   "views": 196697,
-   "likes": 1027,
-   "viewsGain": 6461,
+   "views": 204276,
+   "likes": 1104,
+   "viewsGain": 7579,
    "isNew": false,
-   "median": 193814,
+   "median": 203437,
    "multiple": 1.0
   },
   {
@@ -102,12 +115,12 @@
    "published": "2026-12-02T03:00:00+00:00",
    "url": "https://www.youtube.com/shorts/6RzYtZwzqfI",
    "shorts": true,
-   "views": 15635,
-   "likes": 133,
-   "viewsGain": 1226,
+   "views": 16663,
+   "likes": 144,
+   "viewsGain": 1028,
    "isNew": false,
-   "median": 7455.5,
-   "multiple": 2.1
+   "median": 6185.5,
+   "multiple": 2.7
   },
   {
    "id": "F9hxudqS3C4",
@@ -115,11 +128,11 @@
    "published": "2026-12-01T09:33:43+00:00",
    "url": "https://www.youtube.com/watch?v=F9hxudqS3C4",
    "shorts": false,
-   "views": 46669,
-   "likes": 216,
-   "viewsGain": 461,
+   "views": 47022,
+   "likes": 219,
+   "viewsGain": 353,
    "isNew": false,
-   "median": 193814,
+   "median": 203437,
    "multiple": 0.2
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-12-01T09:00:08+00:00",
    "url": "https://www.youtube.com/watch?v=ENGwPtIXTWY",
    "shorts": false,
-   "views": 212602,
-   "likes": 930,
-   "viewsGain": 6302,
+   "views": 216805,
+   "likes": 944,
+   "viewsGain": 4203,
    "isNew": false,
-   "median": 193814,
+   "median": 203437,
    "multiple": 1.1
   },
   {
@@ -141,12 +154,12 @@
    "published": "2026-12-01T08:30:36+00:00",
    "url": "https://www.youtube.com/watch?v=33zcZwOKRwk",
    "shorts": false,
-   "views": 227428,
-   "likes": 905,
-   "viewsGain": 3711,
+   "views": 230312,
+   "likes": 918,
+   "viewsGain": 2884,
    "isNew": false,
-   "median": 193814,
-   "multiple": 1.2
+   "median": 203437,
+   "multiple": 1.1
   },
   {
    "id": "Q-kqd_6e4-g",
@@ -154,11 +167,11 @@
    "published": "2026-11-30T09:45:40+00:00",
    "url": "https://www.youtube.com/watch?v=Q-kqd_6e4-g",
    "shorts": false,
-   "views": 105329,
-   "likes": 338,
-   "viewsGain": 397,
+   "views": 105864,
+   "likes": 340,
+   "viewsGain": 535,
    "isNew": false,
-   "median": 193814,
+   "median": 203437,
    "multiple": 0.5
   },
   {
@@ -167,12 +180,12 @@
    "published": "2026-11-30T09:00:24+00:00",
    "url": "https://www.youtube.com/watch?v=oqDrt-6gf2A",
    "shorts": false,
-   "views": 705461,
-   "likes": 3019,
-   "viewsGain": 6521,
+   "views": 716597,
+   "likes": 3043,
+   "viewsGain": 11136,
    "isNew": false,
-   "median": 193814,
-   "multiple": 3.6
+   "median": 203437,
+   "multiple": 3.5
   },
   {
    "id": "hXzmW7QJ6O8",
@@ -180,40 +193,27 @@
    "published": "2026-11-28T04:00:09+00:00",
    "url": "https://www.youtube.com/shorts/hXzmW7QJ6O8",
    "shorts": true,
-   "views": 5649,
+   "views": 5658,
    "likes": 23,
-   "viewsGain": 3,
+   "viewsGain": 9,
    "isNew": false,
-   "median": 7455.5,
-   "multiple": 0.8
-  },
-  {
-   "id": "hpYeFzB7Weg",
-   "title": "최근에 캐비어 먹어본 사람? #shorts",
-   "published": "2026-11-28T03:00:31+00:00",
-   "url": "https://www.youtube.com/shorts/hpYeFzB7Weg",
-   "shorts": true,
-   "views": 9472,
-   "likes": 67,
-   "viewsGain": 11,
-   "isNew": false,
-   "median": 7455.5,
-   "multiple": 1.3
+   "median": 6185.5,
+   "multiple": 0.9
   }
  ],
  "viral": [
   {
    "title": "환타 차별론? 이건 환타 입장도 들어봐야한다🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=oqDrt-6gf2A",
-   "views": 705461,
-   "multiple": 3.6,
+   "views": 716597,
+   "multiple": 3.5,
    "shorts": false
   },
   {
    "title": "한국 vs 이탈리아 환타 비교 시음ㄷㄷ #shorts",
    "url": "https://www.youtube.com/shorts/6RzYtZwzqfI",
-   "views": 15635,
-   "multiple": 2.1,
+   "views": 16663,
+   "multiple": 2.7,
    "shorts": true
   }
  ]
