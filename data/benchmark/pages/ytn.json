@@ -1,51 +1,53 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-06T23:15+09:00",
+ "checkedAt": "2026-12-07T03:13+09:00",
  "subscribers": "544만",
  "videos": [
   {
    "id": "v66kyQNhsQw",
    "title": "강풍에 간판이 '쾅' #shorts / YTN",
-   "views": 9800,
-   "viewsText": "조회수 9.8천회",
+   "views": 13000,
+   "viewsText": "조회수 1.3만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 3200
   },
   {
    "id": "NO7ZGkSr-uo",
    "title": "요즘 멧돼지가 유행인가요? #shorts / YTN",
-   "views": 32000,
-   "viewsText": "조회수 3.2만회",
+   "views": 47000,
+   "viewsText": "조회수 4.7만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 15000
   },
   {
    "id": "VcLclKXVLbw",
    "title": "'입단속' 걸린 가세연 #shorts / YTN",
-   "views": 25000,
-   "viewsText": "조회수 2.5만회",
+   "views": 26000,
+   "viewsText": "조회수 2.6만회",
    "published": "",
    "kind": "short",
-   "gain": 3000
+   "gain": 1000
   },
   {
    "id": "Di09TEei-yo",
    "title": "한파와 포근함 '오락가락' #shorts / YTN",
-   "views": 87000,
-   "viewsText": "조회수 8.7만회",
+   "views": 89000,
+   "viewsText": "조회수 8.9만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 2000
   },
   {
    "id": "vOWnybP1Ol8",
    "title": "겨울비가 무섭더라 #shorts / YTN",
-   "views": 33000,
-   "viewsText": "조회수 3.3만회",
+   "views": 34000,
+   "viewsText": "조회수 3.4만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 1000
   },
   {
    "id": "yUKPwh8wy1s",
@@ -59,8 +61,8 @@
   {
    "id": "ELNbCyVxscg",
    "title": "사랑하면 장기도 주겠네 #shorts / YTN",
-   "views": 98000,
-   "viewsText": "조회수 9.8만회",
+   "views": 99000,
+   "viewsText": "조회수 9.9만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -72,7 +74,7 @@
    "viewsText": "조회수 5.6만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "QVYWDIOf1gQ",
@@ -81,7 +83,7 @@
    "viewsText": "조회수 15만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "QBFZR_calWc",
@@ -90,7 +92,7 @@
    "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "5fyxxtA8puU",
@@ -108,16 +110,16 @@
    "viewsText": "조회수 4만회",
    "published": "",
    "kind": "short",
-   "gain": -1000
+   "gain": 0
   },
   {
    "id": "i9i3vlcHzRg",
    "title": "나는 AI 만들어준 사람? #shorts/ YTN",
-   "views": 4400,
-   "viewsText": "조회수 4.4천회",
+   "views": 4500,
+   "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "-h7H5l9WrBA",
@@ -198,7 +200,7 @@
    "viewsText": "조회수 2.1만회",
    "published": "",
    "kind": "short",
-   "gain": -1000
+   "gain": 0
   },
   {
    "id": "ja7dCErtOBk",
@@ -243,7 +245,7 @@
    "viewsText": "조회수 9.3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "xPaiWxB69Pk",
@@ -252,7 +254,7 @@
    "viewsText": "조회수 2.7만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "YpmCALQSgpQ",
@@ -270,7 +272,7 @@
    "viewsText": "조회수 19만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "Q4TH5kE5aqI",
@@ -333,7 +335,7 @@
    "viewsText": "조회수 4.1천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "_rmOAxrCLZ8",

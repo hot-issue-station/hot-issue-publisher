@@ -1,35 +1,35 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-06T23:15+09:00",
+ "checkedAt": "2026-12-07T03:13+09:00",
  "subscribers": "248만",
  "videos": [
   {
    "id": "U7ZZYmDRVus",
    "title": "드디어 만난 원이와 피디",
-   "views": 510000,
-   "viewsText": "조회수 51만회",
+   "views": 520000,
+   "viewsText": "조회수 52만회",
    "published": "",
    "kind": "short",
-   "gain": 50000
+   "gain": 10000
   },
   {
    "id": "iNK0cemCZA8",
    "title": "게임에서 원이 만나기",
-   "views": 940000,
-   "viewsText": "조회수 94만회",
+   "views": 950000,
+   "viewsText": "조회수 95만회",
    "published": "",
    "kind": "short",
-   "gain": 20000
+   "gain": 10000
   },
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 1910000,
-   "viewsText": "조회수 191만회",
+   "views": 1920000,
+   "viewsText": "조회수 192만회",
    "published": "",
    "kind": "short",
-   "gain": 40000
+   "gain": 10000
   },
   {
    "id": "N3MX2W5_Zfs",
@@ -38,7 +38,7 @@
    "viewsText": "조회수 165만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "kfK-LENbEUo",
@@ -47,7 +47,7 @@
    "viewsText": "조회수 208만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "DKDmFgXzxs8",
@@ -74,7 +74,7 @@
    "viewsText": "조회수 332만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "xCvbDeMKm3E",
@@ -83,7 +83,7 @@
    "viewsText": "조회수 645만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "GsYq_ouLAMQ",
@@ -119,7 +119,7 @@
    "viewsText": "조회수 171만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "8aZYgM9GeL0",
@@ -133,8 +133,8 @@
   {
    "id": "o-B0F16GwL0",
    "title": "[B컷] 의자 안 돌아가요",
-   "views": 13990000,
-   "viewsText": "조회수 1399만회",
+   "views": 14000000,
+   "viewsText": "조회수 1400만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -209,7 +209,7 @@
    "viewsText": "조회수 248만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "GUHzPMtxAqY",
@@ -281,7 +281,7 @@
    "viewsText": "조회수 436만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "P5GHz5HW9Uk",
@@ -344,7 +344,7 @@
    "viewsText": "조회수 701만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "hrFWuCyHXpY",

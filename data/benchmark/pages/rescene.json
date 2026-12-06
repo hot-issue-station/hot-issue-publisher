@@ -1,25 +1,26 @@
 {
  "name": "RESCENE 공식",
  "channel": "https://www.youtube.com/@RESCENE_official",
- "checkedAt": "2026-12-06T23:15+09:00",
+ "checkedAt": "2026-12-07T03:13+09:00",
  "subscribers": "146만",
  "videos": [
   {
    "id": "4dwVI_fg3AM",
    "title": "고양이 귀여워하는 중",
-   "views": 97000,
-   "viewsText": "조회수 9.7만회",
+   "views": 160000,
+   "viewsText": "조회수 16만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 63000
   },
   {
    "id": "hwnNIMlVd7M",
    "title": "2026 AAA 🏆🖤",
-   "views": 800000,
-   "viewsText": "조회수 80만회",
+   "views": 900000,
+   "viewsText": "조회수 90만회",
    "published": "",
    "kind": "short",
-   "gain": 350000
+   "gain": 100000
   },
   {
    "id": "YocR9Jw20n8",
@@ -28,13 +29,13 @@
    "viewsText": "조회수 20만회",
    "published": "",
    "kind": "short",
-   "gain": 30000
+   "gain": 0
   },
   {
    "id": "4Ldam_klmr0",
    "title": "냠냠",
-   "views": 280000,
-   "viewsText": "조회수 28만회",
+   "views": 290000,
+   "viewsText": "조회수 29만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -46,7 +47,7 @@
    "viewsText": "조회수 36만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "1q7Z_Y1x8hs",
@@ -55,13 +56,13 @@
    "viewsText": "조회수 43만회",
    "published": "",
    "kind": "short",
-   "gain": 20000
+   "gain": 0
   },
   {
    "id": "Yk6qAZnJjMk",
    "title": "make a wish 🎂😎",
-   "views": 550000,
-   "viewsText": "조회수 55만회",
+   "views": 560000,
+   "viewsText": "조회수 56만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -78,11 +79,11 @@
   {
    "id": "N7hYj8c8XiU",
    "title": "06즈 둘이 ✌️",
-   "views": 530000,
-   "viewsText": "조회수 53만회",
+   "views": 540000,
+   "viewsText": "조회수 54만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "C3CS5PcpJgE",
@@ -91,7 +92,7 @@
    "viewsText": "조회수 62만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "r7_e9D30BNI",
@@ -105,11 +106,11 @@
   {
    "id": "VDIGT03SjV4",
    "title": "🤍",
-   "views": 1700000,
-   "viewsText": "조회수 170만회",
+   "views": 1710000,
+   "viewsText": "조회수 171만회",
    "published": "",
    "kind": "short",
-   "gain": 30000
+   "gain": 10000
   },
   {
    "id": "rBzWnqIa4pg",
@@ -127,16 +128,16 @@
    "viewsText": "조회수 37만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "H2imHSvYzbQ",
    "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #엄지 선배님@EHSBUJ.official",
-   "views": 920000,
-   "viewsText": "조회수 92만회",
+   "views": 930000,
+   "viewsText": "조회수 93만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "J2Z4ygM0naI",
@@ -145,25 +146,25 @@
    "viewsText": "조회수 183만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "TUYyp3RMPGA",
    "title": "2026 MAMA 🏆❤️",
-   "views": 33330000,
-   "viewsText": "조회수 3333만회",
+   "views": 33340000,
+   "viewsText": "조회수 3334만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "UbWJPh1gEz0",
    "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #산 선배님@ATEEZofficial",
-   "views": 1330000,
-   "viewsText": "조회수 133만회",
+   "views": 1340000,
+   "viewsText": "조회수 134만회",
    "published": "",
    "kind": "short",
-   "gain": 30000
+   "gain": 10000
   },
   {
    "id": "LmQgbEkJe_g",
@@ -172,7 +173,7 @@
    "viewsText": "조회수 64만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "FwgX5NirbZc",
@@ -190,7 +191,7 @@
    "viewsText": "조회수 55만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "DNup-qPMO58",
@@ -204,11 +205,11 @@
   {
    "id": "Zjl9BmhdEfE",
    "title": "#루이 #하루 님에게 빠져들지 Do you? @XLOV_official",
-   "views": 1250000,
-   "viewsText": "조회수 125만회",
+   "views": 1260000,
+   "viewsText": "조회수 126만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "qdksE7qutqg",
@@ -226,7 +227,7 @@
    "viewsText": "조회수 177만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "9ZncqjlOTZY",
@@ -276,11 +277,11 @@
   {
    "id": "WVYtWUGGZBU",
    "title": "베스트프렌드 이름 대기 🤭💗",
-   "views": 3070000,
-   "viewsText": "조회수 307만회",
+   "views": 3080000,
+   "viewsText": "조회수 308만회",
    "published": "",
    "kind": "short",
-   "gain": 30000
+   "gain": 10000
   },
   {
    "id": "mHGsC6tFG_4",
@@ -312,11 +313,11 @@
   {
    "id": "WgFMNPr9-C4",
    "title": "빠져들지 Do you?",
-   "views": 2230000,
-   "viewsText": "조회수 223만회",
+   "views": 2240000,
+   "viewsText": "조회수 224만회",
    "published": "",
    "kind": "short",
-   "gain": 20000
+   "gain": 10000
   },
   {
    "id": "R6FaDmyBCK8",

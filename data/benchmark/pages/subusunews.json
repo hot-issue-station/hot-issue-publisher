@@ -1,59 +1,62 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-06T23:15+09:00",
+ "checkedAt": "2026-12-07T03:13+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "lrJ0oRwUYR8",
    "title": "마이크로 매니징? 그러니까 당신이 상사고 내가 부하지",
-   "views": 2400,
-   "viewsText": "조회수 2.4천회",
+   "views": 4000,
+   "viewsText": "조회수 4천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1600
   },
   {
    "id": "8t3aVNT_GXw",
    "title": "남들 다 자는 새벽에 굳이 굳이 출근하는 이유",
-   "views": 5400,
-   "viewsText": "조회수 5.4천회",
+   "views": 11000,
+   "viewsText": "조회수 1.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 5600
   },
   {
    "id": "rArRRV4OX3k",
    "title": "육아휴직 쓰기 힘든 이유",
-   "views": 3300,
-   "viewsText": "조회수 3.3천회",
+   "views": 5500,
+   "viewsText": "조회수 5.5천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 2200
   },
   {
    "id": "Ej3ASbl808M",
    "title": "에어컨 리모컨 숨겨놓는 대표가 실존한다고?",
-   "views": 3800,
-   "viewsText": "조회수 3.8천회",
+   "views": 4000,
+   "viewsText": "조회수 4천회",
    "published": "",
    "kind": "short",
-   "gain": 900
+   "gain": 200
   },
   {
    "id": "gq6XWwHtg7w",
    "title": "탕비실 간식들 야무지게 팔고 있었던 어이없는 사연 #스브스뉴스",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
+   "views": 13000,
+   "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 1000
   },
   {
    "id": "-YNroJc8apw",
    "title": "직장에서는 그냥 다들 조용히 하세요 #스브스뉴스",
-   "views": 6100,
-   "viewsText": "조회수 6.1천회",
+   "views": 6300,
+   "viewsText": "조회수 6.3천회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 200
   },
   {
    "id": "j0gAJUvTvoI",
@@ -62,7 +65,7 @@
    "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 900
+   "gain": 0
   },
   {
    "id": "1K3S30wT_MM",
@@ -71,25 +74,25 @@
    "viewsText": "조회수 4만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "urnVBx0gH8Y",
    "title": "AI가 적은 거 수정도 없이 보내는 직원이 내 후배라면?",
-   "views": 6700,
-   "viewsText": "조회수 6.7천회",
+   "views": 6800,
+   "viewsText": "조회수 6.8천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 100
   },
   {
    "id": "N1QVQE88Btw",
    "title": "K-직장인: ㅇㅋ 스키 탈게 #직장인 #shorts #스브스뉴스",
-   "views": 9200,
-   "viewsText": "조회수 9.2천회",
+   "views": 9300,
+   "viewsText": "조회수 9.3천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "aEXLHy_Mpn4",
@@ -107,7 +110,7 @@
    "viewsText": "조회수 3.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "5LjLWS1JN1I",
@@ -116,7 +119,7 @@
    "viewsText": "조회수 3.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "G1DK5odbU_A",
@@ -125,7 +128,7 @@
    "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "s0AXLKbhyGs",
@@ -139,11 +142,11 @@
   {
    "id": "lOyTtE-QILY",
    "title": "왜 미국과 중국은 한국의 핵추진잠수함 도입 추진을 두고 충돌했을까? #핵잠수함 #shorts #스브스뉴스",
-   "views": 19000,
-   "viewsText": "조회수 1.9만회",
+   "views": 20000,
+   "viewsText": "조회수 2만회",
    "published": "",
    "kind": "short",
-   "gain": -1000
+   "gain": 1000
   },
   {
    "id": "fhUUXHFUiWQ",
@@ -152,16 +155,16 @@
    "viewsText": "조회수 8.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "e9X3JRT0US8",
    "title": "화장실에서도 지켜야 할 매너가 있다고?",
-   "views": 3800,
-   "viewsText": "조회수 3.8천회",
+   "views": 3900,
+   "viewsText": "조회수 3.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "63KBgs8jHfI",
@@ -179,7 +182,7 @@
    "viewsText": "조회수 8.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "MCjV8t2Ec88",
@@ -247,11 +250,11 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 8100,
-   "viewsText": "조회수 8.1천회",
+   "views": 8300,
+   "viewsText": "조회수 8.3천회",
    "published": "",
    "kind": "short",
-   "gain": 700
+   "gain": 200
   },
   {
    "id": "2GaJDek5jp0",
@@ -260,7 +263,7 @@
    "viewsText": "조회수 29만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "vGobpdPJ7rc",
@@ -278,7 +281,7 @@
    "viewsText": "조회수 3.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "j3LgR6hsgPk",
@@ -332,7 +335,7 @@
    "viewsText": "조회수 3.1천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "CyLfcNbzsgM",
