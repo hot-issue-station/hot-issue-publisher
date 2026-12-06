@@ -1,35 +1,35 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-06T05:52+09:00",
+ "checkedAt": "2026-12-06T12:41+09:00",
  "subscribers": "544만",
  "videos": [
   {
    "id": "VcLclKXVLbw",
    "title": "'입단속' 걸린 가세연 #shorts / YTN",
-   "views": 19000,
-   "viewsText": "조회수 1.9만회",
+   "views": 22000,
+   "viewsText": "조회수 2.2만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 3000
   },
   {
    "id": "Di09TEei-yo",
    "title": "한파와 포근함 '오락가락' #shorts / YTN",
-   "views": 69000,
-   "viewsText": "조회수 6.9만회",
+   "views": 77000,
+   "viewsText": "조회수 7.7만회",
    "published": "",
    "kind": "short",
-   "gain": 5000
+   "gain": 8000
   },
   {
    "id": "vOWnybP1Ol8",
    "title": "겨울비가 무섭더라 #shorts / YTN",
-   "views": 28000,
-   "viewsText": "조회수 2.8만회",
+   "views": 31000,
+   "viewsText": "조회수 3.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 3000
   },
   {
    "id": "yUKPwh8wy1s",
@@ -38,16 +38,16 @@
    "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "ELNbCyVxscg",
    "title": "사랑하면 장기도 주겠네 #shorts / YTN",
-   "views": 96000,
-   "viewsText": "조회수 9.6만회",
+   "views": 97000,
+   "viewsText": "조회수 9.7만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "eKMMoY5bB04",
@@ -56,13 +56,13 @@
    "viewsText": "조회수 5.5만회",
    "published": "",
    "kind": "short",
-   "gain": -1000
+   "gain": 0
   },
   {
    "id": "QVYWDIOf1gQ",
    "title": "마티즈만한 멧돼지가 있다니까 #shorts / YTN",
-   "views": 130000,
-   "viewsText": "조회수 13만회",
+   "views": 140000,
+   "viewsText": "조회수 14만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -88,11 +88,11 @@
   {
    "id": "cHySAqOeyqo",
    "title": "오랜만에 움직여볼까? #shorts / YTN",
-   "views": 40000,
-   "viewsText": "조회수 4만회",
+   "views": 41000,
+   "viewsText": "조회수 4.1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "i9i3vlcHzRg",
@@ -182,7 +182,7 @@
    "viewsText": "조회수 2.2만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "ja7dCErtOBk",
@@ -340,11 +340,11 @@
   {
    "id": "rij1nlvWV_I",
    "title": "이거 방탄 열차야! #shorts / YTN",
-   "views": 8000,
-   "viewsText": "조회수 8천회",
+   "views": 8100,
+   "viewsText": "조회수 8.1천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "7inND3N5baU",

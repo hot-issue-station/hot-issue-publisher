@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-06T05:52+09:00",
+ "checkedAt": "2026-12-06T12:41+09:00",
  "videos": [
   {
    "id": "2O_Y-twcLjY",
@@ -11,12 +11,12 @@
    "published": "2026-12-04T23:00:15+00:00",
    "url": "https://www.youtube.com/shorts/2O_Y-twcLjY",
    "shorts": true,
-   "views": 10328,
-   "likes": 106,
-   "viewsGain": 633,
+   "views": 12293,
+   "likes": 143,
+   "viewsGain": 1965,
    "isNew": false,
-   "median": 9370.5,
-   "multiple": 1.1
+   "median": 10614.5,
+   "multiple": 1.2
   },
   {
    "id": "LaX9O7-RjdI",
@@ -24,11 +24,11 @@
    "published": "2026-12-04T10:01:52+00:00",
    "url": "https://www.youtube.com/watch?v=LaX9O7-RjdI",
    "shorts": false,
-   "views": 59770,
-   "likes": 374,
-   "viewsGain": 592,
+   "views": 62549,
+   "likes": 387,
+   "viewsGain": 2779,
    "isNew": false,
-   "median": 224260,
+   "median": 228884,
    "multiple": 0.3
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-04T03:00:27+00:00",
    "url": "https://www.youtube.com/shorts/yyC7C4MBdPM",
    "shorts": true,
-   "views": 6027,
-   "likes": 103,
-   "viewsGain": 254,
+   "views": 6419,
+   "likes": 108,
+   "viewsGain": 392,
    "isNew": false,
-   "median": 9370.5,
+   "median": 10614.5,
    "multiple": 0.6
   },
   {
@@ -50,12 +50,12 @@
    "published": "2026-12-03T23:00:30+00:00",
    "url": "https://www.youtube.com/shorts/u5gjwRI2hTs",
    "shorts": true,
-   "views": 8413,
-   "likes": 92,
-   "viewsGain": 399,
+   "views": 8936,
+   "likes": 96,
+   "viewsGain": 523,
    "isNew": false,
-   "median": 9370.5,
-   "multiple": 0.9
+   "median": 10614.5,
+   "multiple": 0.8
   },
   {
    "id": "jgH83ChkWr8",
@@ -63,11 +63,11 @@
    "published": "2026-12-03T09:29:26+00:00",
    "url": "https://www.youtube.com/watch?v=jgH83ChkWr8",
    "shorts": false,
-   "views": 229221,
-   "likes": 1113,
-   "viewsGain": 1123,
+   "views": 232893,
+   "likes": 1126,
+   "viewsGain": 3672,
    "isNew": false,
-   "median": 224260,
+   "median": 228884,
    "multiple": 1.0
   },
   {
@@ -76,12 +76,12 @@
    "published": "2026-12-02T23:00:39+00:00",
    "url": "https://www.youtube.com/shorts/joq2PuUJyww",
    "shorts": true,
-   "views": 12813,
-   "likes": 176,
-   "viewsGain": 290,
+   "views": 13491,
+   "likes": 186,
+   "viewsGain": 678,
    "isNew": false,
-   "median": 9370.5,
-   "multiple": 1.4
+   "median": 10614.5,
+   "multiple": 1.3
   },
   {
    "id": "U8RatOVJ0T8",
@@ -89,11 +89,11 @@
    "published": "2026-12-02T09:53:49+00:00",
    "url": "https://www.youtube.com/watch?v=U8RatOVJ0T8",
    "shorts": false,
-   "views": 66919,
-   "likes": 342,
-   "viewsGain": 396,
+   "views": 67523,
+   "likes": 344,
+   "viewsGain": 604,
    "isNew": false,
-   "median": 224260,
+   "median": 228884,
    "multiple": 0.3
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-02T08:30:25+00:00",
    "url": "https://www.youtube.com/watch?v=4KuPOmR7m8o",
    "shorts": false,
-   "views": 224260,
-   "likes": 1321,
-   "viewsGain": 1608,
+   "views": 231451,
+   "likes": 1400,
+   "viewsGain": 7191,
    "isNew": false,
-   "median": 224260,
+   "median": 228884,
    "multiple": 1.0
   },
   {
@@ -115,12 +115,12 @@
    "published": "2026-12-02T03:00:00+00:00",
    "url": "https://www.youtube.com/shorts/6RzYtZwzqfI",
    "shorts": true,
-   "views": 19158,
-   "likes": 163,
-   "viewsGain": 250,
+   "views": 19896,
+   "likes": 169,
+   "viewsGain": 738,
    "isNew": false,
-   "median": 9370.5,
-   "multiple": 2.0
+   "median": 10614.5,
+   "multiple": 1.9
   },
   {
    "id": "F9hxudqS3C4",
@@ -128,11 +128,11 @@
    "published": "2026-12-01T09:33:43+00:00",
    "url": "https://www.youtube.com/watch?v=F9hxudqS3C4",
    "shorts": false,
-   "views": 48333,
-   "likes": 224,
-   "viewsGain": 281,
+   "views": 48754,
+   "likes": 225,
+   "viewsGain": 421,
    "isNew": false,
-   "median": 224260,
+   "median": 228884,
    "multiple": 0.2
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-01T09:00:08+00:00",
    "url": "https://www.youtube.com/watch?v=ENGwPtIXTWY",
    "shorts": false,
-   "views": 227293,
-   "likes": 991,
-   "viewsGain": 579,
+   "views": 228884,
+   "likes": 996,
+   "viewsGain": 1591,
    "isNew": false,
-   "median": 224260,
+   "median": 228884,
    "multiple": 1.0
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-01T08:30:36+00:00",
    "url": "https://www.youtube.com/watch?v=33zcZwOKRwk",
    "shorts": false,
-   "views": 241327,
-   "likes": 937,
-   "viewsGain": 1525,
+   "views": 244952,
+   "likes": 950,
+   "viewsGain": 3625,
    "isNew": false,
-   "median": 224260,
+   "median": 228884,
    "multiple": 1.1
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-11-30T09:45:40+00:00",
    "url": "https://www.youtube.com/watch?v=Q-kqd_6e4-g",
    "shorts": false,
-   "views": 107784,
-   "likes": 344,
-   "viewsGain": 67,
+   "views": 108221,
+   "likes": 345,
+   "viewsGain": 437,
    "isNew": false,
-   "median": 224260,
+   "median": 228884,
    "multiple": 0.5
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-11-30T09:00:24+00:00",
    "url": "https://www.youtube.com/watch?v=oqDrt-6gf2A",
    "shorts": false,
-   "views": 748830,
-   "likes": 3129,
-   "viewsGain": 1688,
+   "views": 757979,
+   "likes": 3152,
+   "viewsGain": 9149,
    "isNew": false,
-   "median": 224260,
+   "median": 228884,
    "multiple": 3.3
   },
   {
@@ -193,28 +193,21 @@
    "published": "2026-11-28T04:00:09+00:00",
    "url": "https://www.youtube.com/shorts/hXzmW7QJ6O8",
    "shorts": true,
-   "views": 5687,
-   "likes": 23,
-   "viewsGain": 3,
+   "views": 5698,
+   "likes": 24,
+   "viewsGain": 11,
    "isNew": false,
-   "median": 9370.5,
-   "multiple": 0.6
+   "median": 10614.5,
+   "multiple": 0.5
   }
  ],
  "viral": [
   {
    "title": "환타 차별론? 이건 환타 입장도 들어봐야한다🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=oqDrt-6gf2A",
-   "views": 748830,
+   "views": 757979,
    "multiple": 3.3,
    "shorts": false
-  },
-  {
-   "title": "한국 vs 이탈리아 환타 비교 시음ㄷㄷ #shorts",
-   "url": "https://www.youtube.com/shorts/6RzYtZwzqfI",
-   "views": 19158,
-   "multiple": 2.0,
-   "shorts": true
   }
  ]
 }

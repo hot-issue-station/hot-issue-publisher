@@ -1,23 +1,23 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-06T05:52+09:00",
+ "checkedAt": "2026-12-06T12:41+09:00",
  "subscribers": "247만",
  "videos": [
   {
    "id": "U7ZZYmDRVus",
    "title": "드디어 만난 원이와 피디",
-   "views": 410000,
-   "viewsText": "조회수 41만회",
+   "views": 460000,
+   "viewsText": "조회수 46만회",
    "published": "",
    "kind": "short",
-   "gain": 20000
+   "gain": 50000
   },
   {
    "id": "iNK0cemCZA8",
    "title": "게임에서 원이 만나기",
-   "views": 910000,
-   "viewsText": "조회수 91만회",
+   "views": 920000,
+   "viewsText": "조회수 92만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -25,11 +25,11 @@
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 1850000,
-   "viewsText": "조회수 185만회",
+   "views": 1870000,
+   "viewsText": "조회수 187만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 20000
   },
   {
    "id": "N3MX2W5_Zfs",
@@ -61,11 +61,11 @@
   {
    "id": "zxNoW_LtVLE",
    "title": "치명적인 실수",
-   "views": 2920000,
-   "viewsText": "조회수 292만회",
+   "views": 2930000,
+   "viewsText": "조회수 293만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "mFM2hP5LEhM",
@@ -124,11 +124,11 @@
   {
    "id": "8aZYgM9GeL0",
    "title": "드라켄의 진실",
-   "views": 3390000,
-   "viewsText": "조회수 339만회",
+   "views": 3400000,
+   "viewsText": "조회수 340만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "o-B0F16GwL0",
@@ -137,16 +137,16 @@
    "viewsText": "조회수 1398만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "gNJrbCSN2TM",
    "title": "백제자객과 프리티걸",
-   "views": 4730000,
-   "viewsText": "조회수 473만회",
+   "views": 4740000,
+   "viewsText": "조회수 474만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "F5CbMShscuk",
@@ -358,11 +358,11 @@
   {
    "id": "gRESmZMqlFA",
    "title": "고윤정이 2명",
-   "views": 5510000,
-   "viewsText": "조회수 551만회",
+   "views": 5520000,
+   "viewsText": "조회수 552만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   }
  ]
 }

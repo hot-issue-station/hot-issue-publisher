@@ -1,44 +1,44 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-12-06T05:52+09:00",
+ "checkedAt": "2026-12-06T12:41+09:00",
  "subscribers": "239만",
  "videos": [
   {
    "id": "2O_Y-twcLjY",
    "title": "이집트 ver. 인신공양(?) #shorts",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
-   "published": "",
-   "kind": "short",
-   "gain": 400
-  },
-  {
-   "id": "yyC7C4MBdPM",
-   "title": "나라마다 환타 맛이 다른 이유 #shorts",
-   "views": 6000,
-   "viewsText": "조회수 6천회",
-   "published": "",
-   "kind": "short",
-   "gain": 300
-  },
-  {
-   "id": "u5gjwRI2hTs",
-   "title": "아즈텍인들은 왜 사람을 먹었을까? #shorts",
-   "views": 8400,
-   "viewsText": "조회수 8.4천회",
-   "published": "",
-   "kind": "short",
-   "gain": 400
-  },
-  {
-   "id": "joq2PuUJyww",
-   "title": "인간을 사냥한 아즈텍 제국? #shorts",
    "views": 12000,
    "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 2000
+  },
+  {
+   "id": "yyC7C4MBdPM",
+   "title": "나라마다 환타 맛이 다른 이유 #shorts",
+   "views": 6400,
+   "viewsText": "조회수 6.4천회",
+   "published": "",
+   "kind": "short",
+   "gain": 400
+  },
+  {
+   "id": "u5gjwRI2hTs",
+   "title": "아즈텍인들은 왜 사람을 먹었을까? #shorts",
+   "views": 8900,
+   "viewsText": "조회수 8.9천회",
+   "published": "",
+   "kind": "short",
+   "gain": 500
+  },
+  {
+   "id": "joq2PuUJyww",
+   "title": "인간을 사냥한 아즈텍 제국? #shorts",
+   "views": 13000,
+   "viewsText": "조회수 1.3만회",
+   "published": "",
+   "kind": "short",
+   "gain": 1000
   },
   {
    "id": "6RzYtZwzqfI",
@@ -47,7 +47,7 @@
    "viewsText": "조회수 1.9만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "hXzmW7QJ6O8",
@@ -79,11 +79,11 @@
   {
    "id": "UzczY-i4a8g",
    "title": "Korea is living 2050 #shorts",
-   "views": 6000,
-   "viewsText": "조회수 6천회",
+   "views": 6100,
+   "viewsText": "조회수 6.1천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "pC8PrVAycNI",
