@@ -1,26 +1,26 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-07T03:13+09:00",
+ "checkedAt": "2026-12-07T05:54+09:00",
  "subscribers": "544만",
  "videos": [
   {
    "id": "v66kyQNhsQw",
    "title": "강풍에 간판이 '쾅' #shorts / YTN",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
+   "views": 14000,
+   "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short",
-   "gain": 3200
+   "gain": 1000
   },
   {
    "id": "NO7ZGkSr-uo",
    "title": "요즘 멧돼지가 유행인가요? #shorts / YTN",
-   "views": 47000,
-   "viewsText": "조회수 4.7만회",
+   "views": 49000,
+   "viewsText": "조회수 4.9만회",
    "published": "",
    "kind": "short",
-   "gain": 15000
+   "gain": 2000
   },
   {
    "id": "VcLclKXVLbw",
@@ -29,7 +29,7 @@
    "viewsText": "조회수 2.6만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "Di09TEei-yo",
@@ -38,7 +38,7 @@
    "viewsText": "조회수 8.9만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 0
   },
   {
    "id": "vOWnybP1Ol8",
@@ -47,7 +47,7 @@
    "viewsText": "조회수 3.4만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "yUKPwh8wy1s",
@@ -65,7 +65,7 @@
    "viewsText": "조회수 9.9만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "eKMMoY5bB04",
@@ -119,7 +119,7 @@
    "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "-h7H5l9WrBA",
@@ -313,11 +313,11 @@
   {
    "id": "X6ntqoyz8_o",
    "title": "북한 전투기에 이게? #shorts / YTN",
-   "views": 26000,
-   "viewsText": "조회수 2.6만회",
+   "views": 27000,
+   "viewsText": "조회수 2.7만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "WGpwF884zlg",
@@ -340,11 +340,11 @@
   {
    "id": "_rmOAxrCLZ8",
    "title": "102억 원 의혹 묻자 #shorts / YTN",
-   "views": 6800,
-   "viewsText": "조회수 6.8천회",
+   "views": 6900,
+   "viewsText": "조회수 6.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "D_Y65BbiRPs",

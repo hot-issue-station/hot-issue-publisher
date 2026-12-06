@@ -1,35 +1,35 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-07T03:13+09:00",
+ "checkedAt": "2026-12-07T05:54+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "lrJ0oRwUYR8",
    "title": "마이크로 매니징? 그러니까 당신이 상사고 내가 부하지",
-   "views": 4000,
-   "viewsText": "조회수 4천회",
+   "views": 4300,
+   "viewsText": "조회수 4.3천회",
    "published": "",
    "kind": "short",
-   "gain": 1600
+   "gain": 300
   },
   {
    "id": "8t3aVNT_GXw",
    "title": "남들 다 자는 새벽에 굳이 굳이 출근하는 이유",
-   "views": 11000,
-   "viewsText": "조회수 1.1만회",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
-   "gain": 5600
+   "gain": 1000
   },
   {
    "id": "rArRRV4OX3k",
    "title": "육아휴직 쓰기 힘든 이유",
-   "views": 5500,
-   "viewsText": "조회수 5.5천회",
+   "views": 5900,
+   "viewsText": "조회수 5.9천회",
    "published": "",
    "kind": "short",
-   "gain": 2200
+   "gain": 400
   },
   {
    "id": "Ej3ASbl808M",
@@ -38,7 +38,7 @@
    "viewsText": "조회수 4천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "gq6XWwHtg7w",
@@ -47,7 +47,7 @@
    "viewsText": "조회수 1.3만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "-YNroJc8apw",
@@ -56,7 +56,7 @@
    "viewsText": "조회수 6.3천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "j0gAJUvTvoI",
@@ -83,7 +83,7 @@
    "viewsText": "조회수 6.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "N1QVQE88Btw",
@@ -92,7 +92,7 @@
    "viewsText": "조회수 9.3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "aEXLHy_Mpn4",
@@ -146,7 +146,7 @@
    "viewsText": "조회수 2만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "fhUUXHFUiWQ",
@@ -164,7 +164,7 @@
    "viewsText": "조회수 3.9천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "63KBgs8jHfI",
@@ -187,11 +187,11 @@
   {
    "id": "MCjV8t2Ec88",
    "title": "법카로 밥 사주는 썸남 이해 가능?",
-   "views": 9900,
-   "viewsText": "조회수 9.9천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "SArik_2u_Tk",
@@ -250,11 +250,11 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 8300,
-   "viewsText": "조회수 8.3천회",
+   "views": 8400,
+   "viewsText": "조회수 8.4천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "2GaJDek5jp0",
