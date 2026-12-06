@@ -1,44 +1,44 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-06T12:41+09:00",
+ "checkedAt": "2026-12-06T23:15+09:00",
  "subscribers": "375만",
  "videos": [
   {
    "id": "5Jpsg45Yquw",
    "title": "워렌 버핏 최고의 딜",
-   "views": 210000,
-   "viewsText": "조회수 21만회",
+   "views": 330000,
+   "viewsText": "조회수 33만회",
    "published": "",
    "kind": "short",
-   "gain": 80000
+   "gain": 120000
   },
   {
    "id": "zFt1RrtuShI",
    "title": "청약통장 해지 안하는 법",
-   "views": 35000,
-   "viewsText": "조회수 3.5만회",
+   "views": 43000,
+   "viewsText": "조회수 4.3만회",
    "published": "",
    "kind": "short",
-   "gain": 6000
+   "gain": 8000
   },
   {
    "id": "ggKCEx-cOrA",
    "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-   "views": 84000,
-   "viewsText": "조회수 8.4만회",
+   "views": 88000,
+   "viewsText": "조회수 8.8만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 4000
   },
   {
    "id": "Q1CYq6iOcKI",
    "title": "워렌 버핏 옹이 남긴 말",
-   "views": 740000,
-   "viewsText": "조회수 74만회",
+   "views": 750000,
+   "viewsText": "조회수 75만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "F67XTSCwwQE",
@@ -88,11 +88,11 @@
   {
    "id": "5mSF8npmm9A",
    "title": "이거 진짜에요?",
-   "views": 160000,
-   "viewsText": "조회수 16만회",
+   "views": 170000,
+   "viewsText": "조회수 17만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "5LEMniVcweU",
@@ -115,11 +115,11 @@
   {
    "id": "xVKY3CWUoSE",
    "title": "딸깍으로 떠먹여주는 서비스",
-   "views": 66000,
-   "viewsText": "조회수 6.6만회",
+   "views": 67000,
+   "viewsText": "조회수 6.7만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "lioIrGMoIbs",

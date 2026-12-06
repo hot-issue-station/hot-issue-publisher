@@ -1,14 +1,14 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-06T12:41+09:00",
- "subscribers": "247만",
+ "checkedAt": "2026-12-06T23:15+09:00",
+ "subscribers": "248만",
  "videos": [
   {
    "id": "U7ZZYmDRVus",
    "title": "드디어 만난 원이와 피디",
-   "views": 460000,
-   "viewsText": "조회수 46만회",
+   "views": 510000,
+   "viewsText": "조회수 51만회",
    "published": "",
    "kind": "short",
    "gain": 50000
@@ -16,38 +16,38 @@
   {
    "id": "iNK0cemCZA8",
    "title": "게임에서 원이 만나기",
-   "views": 920000,
-   "viewsText": "조회수 92만회",
-   "published": "",
-   "kind": "short",
-   "gain": 10000
-  },
-  {
-   "id": "26K4DYPHBYY",
-   "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 1870000,
-   "viewsText": "조회수 187만회",
+   "views": 940000,
+   "viewsText": "조회수 94만회",
    "published": "",
    "kind": "short",
    "gain": 20000
   },
   {
-   "id": "N3MX2W5_Zfs",
-   "title": "디즈니 영화 OST가 된 이유",
-   "views": 1640000,
-   "viewsText": "조회수 164만회",
+   "id": "26K4DYPHBYY",
+   "title": "[B컷] 아니 안 궁금하다고요!!!",
+   "views": 1910000,
+   "viewsText": "조회수 191만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 40000
+  },
+  {
+   "id": "N3MX2W5_Zfs",
+   "title": "디즈니 영화 OST가 된 이유",
+   "views": 1650000,
+   "viewsText": "조회수 165만회",
+   "published": "",
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "kfK-LENbEUo",
    "title": "정작가의 컴백을 축하합니다",
-   "views": 2070000,
-   "viewsText": "조회수 207만회",
+   "views": 2080000,
+   "viewsText": "조회수 208만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "DKDmFgXzxs8",
@@ -65,25 +65,25 @@
    "viewsText": "조회수 293만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "mFM2hP5LEhM",
    "title": "스팸 원이 에디션(?)",
-   "views": 3310000,
-   "viewsText": "조회수 331만회",
+   "views": 3320000,
+   "viewsText": "조회수 332만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "xCvbDeMKm3E",
    "title": "두 번째 급습",
-   "views": 6440000,
-   "viewsText": "조회수 644만회",
+   "views": 6450000,
+   "viewsText": "조회수 645만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "GsYq_ouLAMQ",
@@ -115,11 +115,11 @@
   {
    "id": "COnZ3rYrAXc",
    "title": "리마인이 된 리센느",
-   "views": 1700000,
-   "viewsText": "조회수 170만회",
+   "views": 1710000,
+   "viewsText": "조회수 171만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "8aZYgM9GeL0",
@@ -128,16 +128,16 @@
    "viewsText": "조회수 340만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "o-B0F16GwL0",
    "title": "[B컷] 의자 안 돌아가요",
-   "views": 13980000,
-   "viewsText": "조회수 1398만회",
+   "views": 13990000,
+   "viewsText": "조회수 1399만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "gNJrbCSN2TM",
@@ -146,7 +146,7 @@
    "viewsText": "조회수 474만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "F5CbMShscuk",
@@ -205,11 +205,11 @@
   {
    "id": "5qmyo1nR3no",
    "title": "서예하는 미나미",
-   "views": 2470000,
-   "viewsText": "조회수 247만회",
+   "views": 2480000,
+   "viewsText": "조회수 248만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "GUHzPMtxAqY",
@@ -277,11 +277,11 @@
   {
    "id": "5zg26mxu4_w",
    "title": "리센느의 월드컵 응원법",
-   "views": 4350000,
-   "viewsText": "조회수 435만회",
+   "views": 4360000,
+   "viewsText": "조회수 436만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "P5GHz5HW9Uk",
@@ -340,11 +340,11 @@
   {
    "id": "nHY4EK0kVH0",
    "title": "저한테 왜 그러시는 거예요",
-   "views": 7000000,
-   "viewsText": "조회수 700만회",
+   "views": 7010000,
+   "viewsText": "조회수 701만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "hrFWuCyHXpY",
@@ -362,7 +362,7 @@
    "viewsText": "조회수 552만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   }
  ]
 }

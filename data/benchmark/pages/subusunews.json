@@ -1,68 +1,92 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-06T12:41+09:00",
+ "checkedAt": "2026-12-06T23:15+09:00",
  "subscribers": "145만",
  "videos": [
   {
+   "id": "lrJ0oRwUYR8",
+   "title": "마이크로 매니징? 그러니까 당신이 상사고 내가 부하지",
+   "views": 2400,
+   "viewsText": "조회수 2.4천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "8t3aVNT_GXw",
+   "title": "남들 다 자는 새벽에 굳이 굳이 출근하는 이유",
+   "views": 5400,
+   "viewsText": "조회수 5.4천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "rArRRV4OX3k",
+   "title": "육아휴직 쓰기 힘든 이유",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "Ej3ASbl808M",
    "title": "에어컨 리모컨 숨겨놓는 대표가 실존한다고?",
-   "views": 2900,
-   "viewsText": "조회수 2.9천회",
+   "views": 3800,
+   "viewsText": "조회수 3.8천회",
    "published": "",
    "kind": "short",
-   "gain": 400
+   "gain": 900
   },
   {
    "id": "gq6XWwHtg7w",
    "title": "탕비실 간식들 야무지게 팔고 있었던 어이없는 사연 #스브스뉴스",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
-   "gain": 800
+   "gain": 2000
   },
   {
    "id": "-YNroJc8apw",
    "title": "직장에서는 그냥 다들 조용히 하세요 #스브스뉴스",
-   "views": 5100,
-   "viewsText": "조회수 5.1천회",
+   "views": 6100,
+   "viewsText": "조회수 6.1천회",
    "published": "",
    "kind": "short",
-   "gain": 800
+   "gain": 1000
   },
   {
    "id": "j0gAJUvTvoI",
    "title": "아저씨들이 제일 사랑하는 이모티콘의 정체",
-   "views": 9100,
-   "viewsText": "조회수 9.1천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 600
+   "gain": 900
   },
   {
    "id": "1K3S30wT_MM",
    "title": "※한숨 빌런 시청 주의※",
-   "views": 39000,
-   "viewsText": "조회수 3.9만회",
+   "views": 40000,
+   "viewsText": "조회수 4만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "urnVBx0gH8Y",
    "title": "AI가 적은 거 수정도 없이 보내는 직원이 내 후배라면?",
-   "views": 6400,
-   "viewsText": "조회수 6.4천회",
+   "views": 6700,
+   "viewsText": "조회수 6.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 300
   },
   {
    "id": "N1QVQE88Btw",
    "title": "K-직장인: ㅇㅋ 스키 탈게 #직장인 #shorts #스브스뉴스",
-   "views": 9000,
-   "viewsText": "조회수 9천회",
+   "views": 9200,
+   "viewsText": "조회수 9.2천회",
    "published": "",
    "kind": "short",
    "gain": 200
@@ -79,29 +103,29 @@
   {
    "id": "3EOuY6NSxXQ",
    "title": "생일 선물 챙겨주는 요즘 회사 특",
-   "views": 30000,
-   "viewsText": "조회수 3만회",
+   "views": 31000,
+   "viewsText": "조회수 3.1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "5LjLWS1JN1I",
    "title": "새해마다 감사 인사 쏟아진다는 이 기업의 정체 #shorts / 스브스뉴스",
-   "views": 3500,
-   "viewsText": "조회수 3.5천회",
+   "views": 3600,
+   "viewsText": "조회수 3.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "G1DK5odbU_A",
    "title": "사주로 팀 짜는 회사 어떰?",
-   "views": 3400,
-   "viewsText": "조회수 3.4천회",
+   "views": 3500,
+   "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "s0AXLKbhyGs",
@@ -110,25 +134,25 @@
    "viewsText": "조회수 1.8만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "lOyTtE-QILY",
    "title": "왜 미국과 중국은 한국의 핵추진잠수함 도입 추진을 두고 충돌했을까? #핵잠수함 #shorts #스브스뉴스",
-   "views": 20000,
-   "viewsText": "조회수 2만회",
+   "views": 19000,
+   "viewsText": "조회수 1.9만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": -1000
   },
   {
    "id": "fhUUXHFUiWQ",
    "title": "내부 직원들 폭로 줄줄이 터지고 있다는 DL그룹 갑질 의혹 근황 #폭로 #shorts #스브스뉴스",
-   "views": 8500,
-   "viewsText": "조회수 8.5천회",
+   "views": 8600,
+   "viewsText": "조회수 8.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "e9X3JRT0US8",
@@ -151,11 +175,11 @@
   {
    "id": "CfqpVESNfkg",
    "title": "직장에서 제일 꼴 보기 싫은 ‘이 행동'",
-   "views": 8400,
-   "viewsText": "조회수 8.4천회",
+   "views": 8500,
+   "viewsText": "조회수 8.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "MCjV8t2Ec88",
@@ -164,7 +188,7 @@
    "viewsText": "조회수 9.9천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "SArik_2u_Tk",
@@ -191,7 +215,7 @@
    "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "5woaZj7DyAU",
@@ -223,20 +247,20 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 7400,
-   "viewsText": "조회수 7.4천회",
+   "views": 8100,
+   "viewsText": "조회수 8.1천회",
    "published": "",
    "kind": "short",
-   "gain": 600
+   "gain": 700
   },
   {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 280000,
-   "viewsText": "조회수 28만회",
+   "views": 290000,
+   "viewsText": "조회수 29만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "vGobpdPJ7rc",
@@ -250,11 +274,11 @@
   {
    "id": "EZu61uKmqc0",
    "title": "한 입만 마셔봐 제발~ 안 마신다고 했잖아!",
-   "views": 3500,
-   "viewsText": "조회수 3.5천회",
+   "views": 3600,
+   "viewsText": "조회수 3.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "j3LgR6hsgPk",
@@ -290,7 +314,7 @@
    "viewsText": "조회수 2.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "wEyblYB8_5k",
@@ -304,11 +328,11 @@
   {
    "id": "ClbUf7jM_iM",
    "title": "훠궈에 지 국물 내 국물이 어딨어",
-   "views": 3000,
-   "viewsText": "조회수 3천회",
+   "views": 3100,
+   "viewsText": "조회수 3.1천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "CyLfcNbzsgM",
@@ -333,33 +357,6 @@
    "title": "13살 김주애, 사실 후계자 아닐 것? #북한 #shorts #스브스뉴스",
    "views": 3500,
    "viewsText": "조회수 3.5천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "QrEi5mDqnkY",
-   "title": "이번 겨울에 스키장 가실 건가요? #스키장 #shorts #스브스뉴스",
-   "views": 4700,
-   "viewsText": "조회수 4.7천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "HimIuWwzJnE",
-   "title": "저는 핸드폰 중독자를 경멸해요",
-   "views": 1900,
-   "viewsText": "조회수 1.9천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "RhPkw9_bvEo",
-   "title": "유병권이 집에서 술 마시면 생기는 일",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
    "published": "",
    "kind": "short",
    "gain": 0

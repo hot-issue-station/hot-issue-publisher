@@ -1,56 +1,70 @@
 {
  "name": "RESCENE 공식",
  "channel": "https://www.youtube.com/@RESCENE_official",
- "checkedAt": "2026-12-06T12:41+09:00",
+ "checkedAt": "2026-12-06T23:15+09:00",
  "subscribers": "146만",
  "videos": [
   {
-   "id": "hwnNIMlVd7M",
-   "title": "2026 AAA 🏆🖤",
-   "views": 450000,
-   "viewsText": "조회수 45만회",
+   "id": "4dwVI_fg3AM",
+   "title": "고양이 귀여워하는 중",
+   "views": 97000,
+   "viewsText": "조회수 9.7만회",
    "published": "",
    "kind": "short"
+  },
+  {
+   "id": "hwnNIMlVd7M",
+   "title": "2026 AAA 🏆🖤",
+   "views": 800000,
+   "viewsText": "조회수 80만회",
+   "published": "",
+   "kind": "short",
+   "gain": 350000
   },
   {
    "id": "YocR9Jw20n8",
    "title": "나만 믿어",
-   "views": 170000,
-   "viewsText": "조회수 17만회",
+   "views": 200000,
+   "viewsText": "조회수 20만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 30000
   },
   {
    "id": "4Ldam_klmr0",
    "title": "냠냠",
-   "views": 270000,
-   "viewsText": "조회수 27만회",
+   "views": 280000,
+   "viewsText": "조회수 28만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "bwwaV0vdYKs",
    "title": "🩶🫶🩶",
-   "views": 350000,
-   "viewsText": "조회수 35만회",
+   "views": 360000,
+   "viewsText": "조회수 36만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "1q7Z_Y1x8hs",
    "title": "😉🫦",
-   "views": 410000,
-   "viewsText": "조회수 41만회",
+   "views": 430000,
+   "viewsText": "조회수 43만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 20000
   },
   {
    "id": "Yk6qAZnJjMk",
    "title": "make a wish 🎂😎",
-   "views": 540000,
-   "viewsText": "조회수 54만회",
+   "views": 550000,
+   "viewsText": "조회수 55만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "ckEm_y-72ew",
@@ -58,7 +72,8 @@
    "views": 990000,
    "viewsText": "조회수 99만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "N7hYj8c8XiU",
@@ -66,15 +81,17 @@
    "views": 530000,
    "viewsText": "조회수 53만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "C3CS5PcpJgE",
    "title": "#엄지 선배님에게 빠져들지 Do you? @EHSBUJ.official",
-   "views": 610000,
-   "viewsText": "조회수 61만회",
+   "views": 620000,
+   "viewsText": "조회수 62만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "r7_e9D30BNI",
@@ -82,15 +99,17 @@
    "views": 560000,
    "viewsText": "조회수 56만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "VDIGT03SjV4",
    "title": "🤍",
-   "views": 1670000,
-   "viewsText": "조회수 167만회",
+   "views": 1700000,
+   "viewsText": "조회수 170만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 30000
   },
   {
    "id": "rBzWnqIa4pg",
@@ -98,15 +117,17 @@
    "views": 600000,
    "viewsText": "조회수 60만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "AmmKvOae4CE",
    "title": "#LEO, #ANXIN 님에게 빠져들지 Do you? @ALD1.official",
-   "views": 360000,
-   "viewsText": "조회수 36만회",
+   "views": 370000,
+   "viewsText": "조회수 37만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "H2imHSvYzbQ",
@@ -114,15 +135,17 @@
    "views": 920000,
    "viewsText": "조회수 92만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "J2Z4ygM0naI",
    "title": "#바다 님에게 빠져들지 Do you? @Bada_bebe",
-   "views": 1820000,
-   "viewsText": "조회수 182만회",
+   "views": 1830000,
+   "viewsText": "조회수 183만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "TUYyp3RMPGA",
@@ -130,23 +153,26 @@
    "views": 33330000,
    "viewsText": "조회수 3333만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "UbWJPh1gEz0",
    "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #산 선배님@ATEEZofficial",
-   "views": 1300000,
-   "viewsText": "조회수 130만회",
+   "views": 1330000,
+   "viewsText": "조회수 133만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 30000
   },
   {
    "id": "LmQgbEkJe_g",
    "title": "Love 💔",
-   "views": 630000,
-   "viewsText": "조회수 63만회",
+   "views": 640000,
+   "viewsText": "조회수 64만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "FwgX5NirbZc",
@@ -154,15 +180,17 @@
    "views": 290000,
    "viewsText": "조회수 29만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "cN0Rm_p0Lcs",
    "title": "🐱🐾",
-   "views": 540000,
-   "viewsText": "조회수 54만회",
+   "views": 550000,
+   "viewsText": "조회수 55만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "DNup-qPMO58",
@@ -170,7 +198,8 @@
    "views": 740000,
    "viewsText": "조회수 74만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "Zjl9BmhdEfE",
@@ -178,7 +207,8 @@
    "views": 1250000,
    "viewsText": "조회수 125만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "qdksE7qutqg",
@@ -186,15 +216,17 @@
    "views": 340000,
    "viewsText": "조회수 34만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "w9WpX-ZCG4I",
    "title": "#우영 선배님에게 빠져들지 Do you? @ATEEZofficial",
-   "views": 1760000,
-   "viewsText": "조회수 176만회",
+   "views": 1770000,
+   "viewsText": "조회수 177만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "9ZncqjlOTZY",
@@ -202,7 +234,8 @@
    "views": 930000,
    "viewsText": "조회수 93만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "wT-7We1qmaQ",
@@ -210,7 +243,8 @@
    "views": 310000,
    "viewsText": "조회수 31만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "vIP7mUzD-wU",
@@ -218,7 +252,8 @@
    "views": 310000,
    "viewsText": "조회수 31만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "SHkvZbsZiN8",
@@ -226,7 +261,8 @@
    "views": 390000,
    "viewsText": "조회수 39만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "1BtPuLvMxz4",
@@ -234,15 +270,17 @@
    "views": 900000,
    "viewsText": "조회수 90만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "WVYtWUGGZBU",
    "title": "베스트프렌드 이름 대기 🤭💗",
-   "views": 3040000,
-   "viewsText": "조회수 304만회",
+   "views": 3070000,
+   "viewsText": "조회수 307만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 30000
   },
   {
    "id": "mHGsC6tFG_4",
@@ -250,7 +288,8 @@
    "views": 230000,
    "viewsText": "조회수 23만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "kJaEoI-5nfE",
@@ -258,7 +297,8 @@
    "views": 280000,
    "viewsText": "조회수 28만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "aKGrpYghEY4",
@@ -266,15 +306,17 @@
    "views": 240000,
    "viewsText": "조회수 24만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "WgFMNPr9-C4",
    "title": "빠져들지 Do you?",
-   "views": 2210000,
-   "viewsText": "조회수 221만회",
+   "views": 2230000,
+   "viewsText": "조회수 223만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 20000
   },
   {
    "id": "R6FaDmyBCK8",
@@ -282,7 +324,8 @@
    "views": 320000,
    "viewsText": "조회수 32만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "zgX-au56vcA",
@@ -290,7 +333,8 @@
    "views": 370000,
    "viewsText": "조회수 37만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "Wjs0JtTnlHY",
@@ -298,7 +342,8 @@
    "views": 190000,
    "viewsText": "조회수 19만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "T_gjoo1qKBU",
@@ -306,7 +351,8 @@
    "views": 700000,
    "viewsText": "조회수 70만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "Swo1MWFnK1c",
@@ -314,15 +360,8 @@
    "views": 720000,
    "viewsText": "조회수 72만회",
    "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "ZZqAlMwMPMg",
-   "title": "백화요란 그 파트",
-   "views": 2210000,
-   "viewsText": "조회수 221만회",
-   "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   }
  ]
 }

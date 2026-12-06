@@ -3,7 +3,7 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-06T12:41+09:00",
+ "checkedAt": "2026-12-06T23:15+09:00",
  "videos": [
   {
    "id": "XvV_bU6kT3M",
@@ -11,12 +11,12 @@
    "published": "2026-12-05T09:00:31+00:00",
    "url": "https://www.youtube.com/watch?v=XvV_bU6kT3M",
    "shorts": false,
-   "views": 231949,
-   "likes": 2427,
-   "viewsGain": 37548,
+   "views": 305082,
+   "likes": 2711,
+   "viewsGain": 73133,
    "isNew": false,
-   "median": 155764,
-   "multiple": 1.5
+   "median": 159597,
+   "multiple": 1.9
   },
   {
    "id": "UINICihUAnU",
@@ -24,12 +24,12 @@
    "published": "2026-12-05T08:00:28+00:00",
    "url": "https://www.youtube.com/shorts/UINICihUAnU",
    "shorts": true,
-   "views": 242599,
-   "likes": 2740,
-   "viewsGain": 37448,
+   "views": 289375,
+   "likes": 3085,
+   "viewsGain": 46776,
    "isNew": false,
-   "median": 146842.0,
-   "multiple": 1.7
+   "median": 150590.0,
+   "multiple": 1.9
   },
   {
    "id": "MxZF8QMDqB4",
@@ -37,12 +37,12 @@
    "published": "2026-12-04T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=MxZF8QMDqB4",
    "shorts": false,
-   "views": 322366,
-   "likes": 1381,
-   "viewsGain": 20328,
+   "views": 352455,
+   "likes": 1452,
+   "viewsGain": 30089,
    "isNew": false,
-   "median": 155764,
-   "multiple": 2.1
+   "median": 159597,
+   "multiple": 2.2
   },
   {
    "id": "IslNjbjGlsY",
@@ -50,11 +50,11 @@
    "published": "2026-12-04T08:00:11+00:00",
    "url": "https://www.youtube.com/shorts/IslNjbjGlsY",
    "shorts": true,
-   "views": 155582,
-   "likes": 2563,
-   "viewsGain": 1875,
+   "views": 159321,
+   "likes": 2600,
+   "viewsGain": 3739,
    "isNew": false,
-   "median": 146842.0,
+   "median": 150590.0,
    "multiple": 1.1
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-04T06:46:01+00:00",
    "url": "https://www.youtube.com/watch?v=wTEH0Xyk_WA",
    "shorts": false,
-   "views": 135715,
-   "likes": 624,
-   "viewsGain": 883,
+   "views": 137766,
+   "likes": 627,
+   "viewsGain": 2051,
    "isNew": false,
-   "median": 155764,
+   "median": 159597,
    "multiple": 0.9
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-04T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/qqWIFhiuDOg",
    "shorts": true,
-   "views": 138102,
-   "likes": 1375,
-   "viewsGain": 2375,
+   "views": 141859,
+   "likes": 1398,
+   "viewsGain": 3757,
    "isNew": false,
-   "median": 146842.0,
+   "median": 150590.0,
    "multiple": 0.9
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-03T09:00:06+00:00",
    "url": "https://www.youtube.com/watch?v=Vg6NdAUxZsc",
    "shorts": false,
-   "views": 186432,
-   "likes": 1240,
-   "viewsGain": 5117,
+   "views": 199296,
+   "likes": 1287,
+   "viewsGain": 12864,
    "isNew": false,
-   "median": 155764,
+   "median": 159597,
    "multiple": 1.2
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-03T08:00:14+00:00",
    "url": "https://www.youtube.com/shorts/XAiMk9R4DGg",
    "shorts": true,
-   "views": 135973,
-   "likes": 848,
-   "viewsGain": 2661,
+   "views": 141423,
+   "likes": 875,
+   "viewsGain": 5450,
    "isNew": false,
-   "median": 146842.0,
+   "median": 150590.0,
    "multiple": 0.9
   },
   {
@@ -115,12 +115,12 @@
    "published": "2026-12-03T05:34:57+00:00",
    "url": "https://www.youtube.com/watch?v=eVfRVX3r21o",
    "shorts": false,
-   "views": 135522,
-   "likes": 885,
-   "viewsGain": 148,
+   "views": 131520,
+   "likes": 884,
+   "viewsGain": -4002,
    "isNew": false,
-   "median": 155764,
-   "multiple": 0.9
+   "median": 159597,
+   "multiple": 0.8
   },
   {
    "id": "QhXK7ZB0XQE",
@@ -128,11 +128,11 @@
    "published": "2026-12-03T03:00:04+00:00",
    "url": "https://www.youtube.com/shorts/QhXK7ZB0XQE",
    "shorts": true,
-   "views": 48239,
-   "likes": 423,
-   "viewsGain": 724,
+   "views": 49145,
+   "likes": 430,
+   "viewsGain": 906,
    "isNew": false,
-   "median": 146842.0,
+   "median": 150590.0,
    "multiple": 0.3
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-02T09:00:35+00:00",
    "url": "https://www.youtube.com/watch?v=9pl55FACvzA",
    "shorts": false,
-   "views": 155764,
-   "likes": 1114,
-   "viewsGain": 1516,
+   "views": 159597,
+   "likes": 1138,
+   "viewsGain": 3833,
    "isNew": false,
-   "median": 155764,
+   "median": 159597,
    "multiple": 1.0
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-02T08:00:30+00:00",
    "url": "https://www.youtube.com/shorts/le1zJrOpJSo",
    "shorts": true,
-   "views": 171511,
-   "likes": 834,
-   "viewsGain": 1681,
+   "views": 175500,
+   "likes": 850,
+   "viewsGain": 3989,
    "isNew": false,
-   "median": 146842.0,
+   "median": 150590.0,
    "multiple": 1.2
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-02T06:35:32+00:00",
    "url": "https://www.youtube.com/watch?v=-T7xR51QDmg",
    "shorts": false,
-   "views": 126639,
-   "likes": 854,
-   "viewsGain": 164,
+   "views": 126854,
+   "likes": 855,
+   "viewsGain": 215,
    "isNew": false,
-   "median": 155764,
+   "median": 159597,
    "multiple": 0.8
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-02T03:16:00+00:00",
    "url": "https://www.youtube.com/shorts/0JhPxPvruxI",
    "shorts": true,
-   "views": 182096,
-   "likes": 1329,
-   "viewsGain": 1111,
+   "views": 184316,
+   "likes": 1340,
+   "viewsGain": 2220,
    "isNew": false,
-   "median": 146842.0,
+   "median": 150590.0,
    "multiple": 1.2
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-02T03:00:00+00:00",
    "url": "https://www.youtube.com/shorts/O4ua-opu4Ro",
    "shorts": true,
-   "views": 76721,
-   "likes": 468,
-   "viewsGain": 589,
+   "views": 77675,
+   "likes": 470,
+   "viewsGain": 954,
    "isNew": false,
-   "median": 146842.0,
+   "median": 150590.0,
    "multiple": 0.5
   }
  ],
@@ -205,8 +205,8 @@
   {
    "title": "주식 고점일 때 난 이런 선택을 해버려",
    "url": "https://www.youtube.com/watch?v=MxZF8QMDqB4",
-   "views": 322366,
-   "multiple": 2.1,
+   "views": 352455,
+   "multiple": 2.2,
    "shorts": false
   }
  ]
