@@ -1,17 +1,17 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-08T01:44+09:00",
+ "checkedAt": "2026-12-08T08:15+09:00",
  "subscribers": "248만",
  "videos": [
   {
    "id": "U7ZZYmDRVus",
    "title": "드디어 만난 원이와 피디",
-   "views": 550000,
-   "viewsText": "조회수 55만회",
+   "views": 560000,
+   "viewsText": "조회수 56만회",
    "published": "",
    "kind": "short",
-   "gain": 20000
+   "gain": 10000
   },
   {
    "id": "iNK0cemCZA8",
@@ -20,7 +20,7 @@
    "viewsText": "조회수 97만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "26K4DYPHBYY",
@@ -29,7 +29,7 @@
    "viewsText": "조회수 197만회",
    "published": "",
    "kind": "short",
-   "gain": 40000
+   "gain": 0
   },
   {
    "id": "N3MX2W5_Zfs",
@@ -47,7 +47,7 @@
    "viewsText": "조회수 209만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "DKDmFgXzxs8",
@@ -65,7 +65,7 @@
    "viewsText": "조회수 294만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "mFM2hP5LEhM",
@@ -133,8 +133,8 @@
   {
    "id": "o-B0F16GwL0",
    "title": "[B컷] 의자 안 돌아가요",
-   "views": 14010000,
-   "viewsText": "조회수 1401만회",
+   "views": 14020000,
+   "viewsText": "조회수 1402만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -299,7 +299,7 @@
    "viewsText": "조회수 760만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "6cPEEeEAKiM",

@@ -1,48 +1,53 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-08T01:44+09:00",
+ "checkedAt": "2026-12-08T08:15+09:00",
  "subscribers": "544만",
  "videos": [
   {
    "id": "aNVFuR98b3Q",
    "title": "취업 사기(?)를 당했어요… / YTN",
-   "views": 3400,
-   "viewsText": "조회수 3.4천회",
+   "views": 4100,
+   "viewsText": "조회수 4.1천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 700
   },
   {
    "id": "ZlPzbg54CGM",
    "title": "\"부축도 해줬는데\" #shorts / YTN",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "views": 12000,
+   "viewsText": "조회수 1.2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 2000
   },
   {
    "id": "HAgHTCl9tNw",
    "title": "트럭 남겨둔 채 나 혼자... #shorts / YTN",
-   "views": 8300,
-   "viewsText": "조회수 8.3천회",
+   "views": 9700,
+   "viewsText": "조회수 9.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1400
   },
   {
    "id": "QIP9zKQlHZM",
    "title": "기막힌 인연에 '소름' #shorts / YTN",
-   "views": 92000,
-   "viewsText": "조회수 9.2만회",
+   "views": 120000,
+   "viewsText": "조회수 12만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 28000
   },
   {
    "id": "ecRYxEGnkPs",
    "title": "식중독균이 '바글바글' #shorts / YTN",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "views": 14000,
+   "viewsText": "조회수 1.4만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 4000
   },
   {
    "id": "1xI1sH-whCM",
@@ -50,15 +55,17 @@
    "views": 10000,
    "viewsText": "조회수 1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "dfhTsr6M8GU",
    "title": "\"아빠, 은퇴 축하해요!\" #shorts / YTN",
-   "views": 5000,
-   "viewsText": "조회수 5천회",
+   "views": 5100,
+   "viewsText": "조회수 5.1천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "APTW4aFCbwY",
@@ -66,82 +73,89 @@
    "views": 6600,
    "viewsText": "조회수 6.6천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "R1sPvzlv4JE",
    "title": "경찰 만나기 3분 전 #shorts / YTN",
-   "views": 4000,
-   "viewsText": "조회수 4천회",
+   "views": 4300,
+   "viewsText": "조회수 4.3천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 300
   },
   {
    "id": "rDLuI71qgV4",
    "title": "원숭이의 반격 #shorts / YTN",
-   "views": 5400,
-   "viewsText": "조회수 5.4천회",
+   "views": 5700,
+   "viewsText": "조회수 5.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 300
   },
   {
    "id": "rMiAv6iMdOA",
    "title": "스키장도 울고 나도 울었다 #shorts / YTN",
-   "views": 8800,
-   "viewsText": "조회수 8.8천회",
+   "views": 11000,
+   "viewsText": "조회수 1.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 2200
   },
   {
    "id": "XaqCgjwT-_w",
    "title": "토끼와 곰이 거리에? #shorts / YTN",
-   "views": 2400,
-   "viewsText": "조회수 2.4천회",
+   "views": 2300,
+   "viewsText": "조회수 2.3천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": -100
   },
   {
    "id": "DiUZpQfrKNw",
    "title": "AI 음악에 철퇴내린 유튜브 #shorts / YTN",
-   "views": 2600,
-   "viewsText": "조회수 2.6천회",
+   "views": 2700,
+   "viewsText": "조회수 2.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "X9PJU2eh6V0",
    "title": "젠슨 황 사진에 '떠들썩' #shorts / YTN",
-   "views": 120000,
-   "viewsText": "조회수 12만회",
+   "views": 190000,
+   "viewsText": "조회수 19만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 70000
   },
   {
    "id": "YJedy5gp1ag",
    "title": "자동차를 이긴 우박 #shorts / YTN",
-   "views": 22000,
-   "viewsText": "조회수 2.2만회",
+   "views": 23000,
+   "viewsText": "조회수 2.3만회",
    "published": "",
    "kind": "short",
-   "gain": 18000
+   "gain": 1000
   },
   {
    "id": "-RKov8yqI7w",
    "title": "순식간에 1년 농사 끝 #shorts / YTN",
-   "views": 36000,
-   "viewsText": "조회수 3.6만회",
+   "views": 40000,
+   "viewsText": "조회수 4만회",
    "published": "",
    "kind": "short",
-   "gain": 30200
+   "gain": 4000
   },
   {
    "id": "HzCn1aNrfaM",
    "title": "하늘에서 구슬이? #shorts / YTN",
-   "views": 18000,
-   "viewsText": "조회수 1.8만회",
+   "views": 17000,
+   "viewsText": "조회수 1.7만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": -1000
   },
   {
    "id": "GDKQHDLe1Ls",
@@ -150,7 +164,7 @@
    "viewsText": "조회수 1.5만회",
    "published": "",
    "kind": "short",
-   "gain": 9700
+   "gain": 0
   },
   {
    "id": "FDL8by82mGw",
@@ -159,25 +173,25 @@
    "viewsText": "조회수 9.7천회",
    "published": "",
    "kind": "short",
-   "gain": 5800
+   "gain": 0
   },
   {
    "id": "kx4RnESgK3Q",
    "title": "크리스마스 트리 폭격한 드론 #shorts / YTN",
-   "views": 79000,
-   "viewsText": "조회수 7.9만회",
+   "views": 82000,
+   "viewsText": "조회수 8.2만회",
    "published": "",
    "kind": "short",
-   "gain": 53000
+   "gain": 3000
   },
   {
    "id": "v7Flb7k0v3Y",
    "title": "인면수심 미국 10대들 #shorts / YTN",
-   "views": 110000,
-   "viewsText": "조회수 11만회",
+   "views": 120000,
+   "viewsText": "조회수 12만회",
    "published": "",
    "kind": "short",
-   "gain": 74000
+   "gain": 10000
   },
   {
    "id": "v66kyQNhsQw",
@@ -191,11 +205,11 @@
   {
    "id": "NO7ZGkSr-uo",
    "title": "요즘 멧돼지가 유행인가요? #shorts / YTN",
-   "views": 63000,
-   "viewsText": "조회수 6.3만회",
+   "views": 64000,
+   "viewsText": "조회수 6.4만회",
    "published": "",
    "kind": "short",
-   "gain": 8000
+   "gain": 1000
   },
   {
    "id": "VcLclKXVLbw",
@@ -209,11 +223,11 @@
   {
    "id": "Di09TEei-yo",
    "title": "한파와 포근함 '오락가락' #shorts / YTN",
-   "views": 92000,
-   "viewsText": "조회수 9.2만회",
+   "views": 93000,
+   "viewsText": "조회수 9.3만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 1000
   },
   {
    "id": "vOWnybP1Ol8",
@@ -222,7 +236,7 @@
    "viewsText": "조회수 3.5만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "yUKPwh8wy1s",
@@ -240,7 +254,7 @@
    "viewsText": "조회수 10만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "eKMMoY5bB04",
@@ -249,7 +263,7 @@
    "viewsText": "조회수 5.7만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "QVYWDIOf1gQ",
@@ -290,11 +304,11 @@
   {
    "id": "i9i3vlcHzRg",
    "title": "나는 AI 만들어준 사람? #shorts/ YTN",
-   "views": 4500,
-   "viewsText": "조회수 4.5천회",
+   "views": 4600,
+   "viewsText": "조회수 4.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "-h7H5l9WrBA",
@@ -303,7 +317,7 @@
    "viewsText": "조회수 4.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "V-WYQ56qu-I",
@@ -321,7 +335,7 @@
    "viewsText": "조회수 4.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "g_gsRyBYNy0",
@@ -330,7 +344,7 @@
    "viewsText": "조회수 5.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "4YM86ry_RD0",

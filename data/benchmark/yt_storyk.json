@@ -3,7 +3,7 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-08T01:44+09:00",
+ "checkedAt": "2026-12-08T08:15+09:00",
  "videos": [
   {
    "id": "Gp9IEDuEnUA",
@@ -11,12 +11,12 @@
    "published": "2026-12-07T09:40:07+00:00",
    "url": "https://www.youtube.com/watch?v=Gp9IEDuEnUA",
    "shorts": false,
-   "views": 67287,
-   "likes": 1549,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 67287,
-   "multiple": 1.0
+   "views": 93567,
+   "likes": 1780,
+   "viewsGain": 26280,
+   "isNew": false,
+   "median": 69398,
+   "multiple": 1.3
   },
   {
    "id": "6duQQdOjAmA",
@@ -24,11 +24,11 @@
    "published": "2026-12-06T10:20:08+00:00",
    "url": "https://www.youtube.com/watch?v=6duQQdOjAmA",
    "shorts": false,
-   "views": 18383,
-   "likes": 590,
-   "viewsGain": 2256,
+   "views": 18751,
+   "likes": 595,
+   "viewsGain": 368,
    "isNew": false,
-   "median": 67287,
+   "median": 69398,
    "multiple": 0.3
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-05T09:16:33+00:00",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
    "shorts": false,
-   "views": 218486,
-   "likes": 2389,
-   "viewsGain": 33060,
+   "views": 222231,
+   "likes": 2399,
+   "viewsGain": 3745,
    "isNew": false,
-   "median": 67287,
+   "median": 69398,
    "multiple": 3.2
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-04T10:09:01+00:00",
    "url": "https://www.youtube.com/watch?v=gCmVqh7CKiQ",
    "shorts": false,
-   "views": 29349,
-   "likes": 452,
-   "viewsGain": 289,
+   "views": 29415,
+   "likes": 453,
+   "viewsGain": 66,
    "isNew": false,
-   "median": 67287,
+   "median": 69398,
    "multiple": 0.4
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-03T09:28:02+00:00",
    "url": "https://www.youtube.com/watch?v=2_BcBBZ4r7w",
    "shorts": false,
-   "views": 67254,
+   "views": 67301,
    "likes": 1304,
-   "viewsGain": 191,
+   "viewsGain": 47,
    "isNew": false,
-   "median": 67287,
+   "median": 69398,
    "multiple": 1.0
   },
   {
@@ -76,12 +76,12 @@
    "published": "2026-12-02T10:06:41+00:00",
    "url": "https://www.youtube.com/watch?v=QZnpPqDpqA8",
    "shorts": false,
-   "views": 44057,
-   "likes": 1002,
-   "viewsGain": 795,
+   "views": 44304,
+   "likes": 1004,
+   "viewsGain": 247,
    "isNew": false,
-   "median": 67287,
-   "multiple": 0.7
+   "median": 69398,
+   "multiple": 0.6
   },
   {
    "id": "g1YNBQxQ6bg",
@@ -89,12 +89,12 @@
    "published": "2026-12-01T09:29:33+00:00",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
    "shorts": false,
-   "views": 232176,
-   "likes": 2270,
-   "viewsGain": 1988,
+   "views": 232671,
+   "likes": 2271,
+   "viewsGain": 495,
    "isNew": false,
-   "median": 67287,
-   "multiple": 3.5
+   "median": 69398,
+   "multiple": 3.4
   },
   {
    "id": "oVpwMiBdbbk",
@@ -102,11 +102,11 @@
    "published": "2026-11-30T09:14:43+00:00",
    "url": "https://www.youtube.com/watch?v=oVpwMiBdbbk",
    "shorts": false,
-   "views": 74402,
+   "views": 74429,
    "likes": 1477,
-   "viewsGain": 24,
+   "viewsGain": 27,
    "isNew": false,
-   "median": 67287,
+   "median": 69398,
    "multiple": 1.1
   },
   {
@@ -115,12 +115,12 @@
    "published": "2026-11-29T09:58:50+00:00",
    "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
    "shorts": false,
-   "views": 222535,
+   "views": 222546,
    "likes": 2749,
-   "viewsGain": 51,
+   "viewsGain": 11,
    "isNew": false,
-   "median": 67287,
-   "multiple": 3.3
+   "median": 69398,
+   "multiple": 3.2
   },
   {
    "id": "vBgScOMtZXM",
@@ -128,12 +128,12 @@
    "published": "2026-11-28T09:37:17+00:00",
    "url": "https://www.youtube.com/watch?v=vBgScOMtZXM",
    "shorts": false,
-   "views": 44402,
+   "views": 44427,
    "likes": 739,
-   "viewsGain": 70,
+   "viewsGain": 25,
    "isNew": false,
-   "median": 67287,
-   "multiple": 0.7
+   "median": 69398,
+   "multiple": 0.6
   },
   {
    "id": "3-MLdv2g0NY",
@@ -141,11 +141,11 @@
    "published": "2026-11-27T09:43:20+00:00",
    "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY",
    "shorts": false,
-   "views": 128852,
-   "likes": 1594,
-   "viewsGain": 1854,
+   "views": 129393,
+   "likes": 1596,
+   "viewsGain": 541,
    "isNew": false,
-   "median": 67287,
+   "median": 69398,
    "multiple": 1.9
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-11-26T10:03:30+00:00",
    "url": "https://www.youtube.com/watch?v=wLMdJBOHlVs",
    "shorts": false,
-   "views": 24725,
+   "views": 24729,
    "likes": 588,
-   "viewsGain": 12,
+   "viewsGain": 4,
    "isNew": false,
-   "median": 67287,
+   "median": 69398,
    "multiple": 0.4
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-11-25T08:17:32+00:00",
    "url": "https://www.youtube.com/watch?v=-Z4rN_Otbwg",
    "shorts": false,
-   "views": 69389,
+   "views": 69398,
    "likes": 650,
-   "viewsGain": 17,
+   "viewsGain": 9,
    "isNew": false,
-   "median": 67287,
+   "median": 69398,
    "multiple": 1.0
   },
   {
@@ -180,12 +180,12 @@
    "published": "2026-11-23T10:10:40+00:00",
    "url": "https://www.youtube.com/watch?v=B0S10mfCUhI",
    "shorts": false,
-   "views": 17021,
+   "views": 17027,
    "likes": 501,
-   "viewsGain": 11,
+   "viewsGain": 6,
    "isNew": false,
-   "median": 67287,
-   "multiple": 0.3
+   "median": 69398,
+   "multiple": 0.2
   },
   {
    "id": "t71dh5FPkIo",
@@ -193,11 +193,11 @@
    "published": "2026-11-22T10:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=t71dh5FPkIo",
    "shorts": false,
-   "views": 102627,
+   "views": 102670,
    "likes": 1159,
-   "viewsGain": 74,
+   "viewsGain": 43,
    "isNew": false,
-   "median": 67287,
+   "median": 69398,
    "multiple": 1.5
   }
  ],
@@ -205,21 +205,21 @@
   {
    "title": "손흥민 절친 모우라 은퇴의 기로에서 - 득점왕 만들어준 고마운 친구의 안타까운 근황",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
-   "views": 232176,
-   "multiple": 3.5,
-   "shorts": false
-  },
-  {
-   "title": "손흥민 멀티골 기술보다 투혼이 감동인 이유 - LAFC 벼랑 끝에서 살린 플레이오프 대승",
-   "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
-   "views": 222535,
-   "multiple": 3.3,
+   "views": 232671,
+   "multiple": 3.4,
    "shorts": false
   },
   {
    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
-   "views": 218486,
+   "views": 222231,
+   "multiple": 3.2,
+   "shorts": false
+  },
+  {
+   "title": "손흥민 멀티골 기술보다 투혼이 감동인 이유 - LAFC 벼랑 끝에서 살린 플레이오프 대승",
+   "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
+   "views": 222546,
    "multiple": 3.2,
    "shorts": false
   }

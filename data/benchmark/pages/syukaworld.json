@@ -1,7 +1,7 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-08T01:44+09:00",
+ "checkedAt": "2026-12-08T08:15+09:00",
  "subscribers": "375만",
  "videos": [
   {
@@ -11,7 +11,7 @@
    "viewsText": "조회수 44만회",
    "published": "",
    "kind": "short",
-   "gain": 40000
+   "gain": 0
   },
   {
    "id": "zFt1RrtuShI",
@@ -20,13 +20,13 @@
    "viewsText": "조회수 5.1만회",
    "published": "",
    "kind": "short",
-   "gain": 4000
+   "gain": 0
   },
   {
    "id": "ggKCEx-cOrA",
    "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-   "views": 91000,
-   "viewsText": "조회수 9.1만회",
+   "views": 92000,
+   "viewsText": "조회수 9.2만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -38,7 +38,7 @@
    "viewsText": "조회수 77만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "F67XTSCwwQE",
@@ -65,7 +65,7 @@
    "viewsText": "조회수 88만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "NINJ94H2s04",
@@ -191,7 +191,7 @@
    "viewsText": "조회수 49만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "Lf89bw8zlXM",
@@ -353,7 +353,7 @@
    "viewsText": "조회수 88만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "7EuhhqsuuRg",

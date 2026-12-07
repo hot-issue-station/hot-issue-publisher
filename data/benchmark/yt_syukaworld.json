@@ -3,7 +3,7 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-08T01:44+09:00",
+ "checkedAt": "2026-12-08T08:15+09:00",
  "videos": [
   {
    "id": "6ubzhbwv0gc",
@@ -11,12 +11,12 @@
    "published": "2026-12-07T12:01:54+00:00",
    "url": "https://www.youtube.com/watch?v=6ubzhbwv0gc",
    "shorts": false,
-   "views": 109337,
-   "likes": 628,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 151751.0,
-   "multiple": 0.7
+   "views": 118495,
+   "likes": 674,
+   "viewsGain": 9158,
+   "isNew": false,
+   "median": 151974.0,
+   "multiple": 0.8
   },
   {
    "id": "7UYHGVp2ELM",
@@ -24,12 +24,12 @@
    "published": "2026-12-07T03:00:05+00:00",
    "url": "https://www.youtube.com/shorts/7UYHGVp2ELM",
    "shorts": true,
-   "views": 90931,
-   "likes": 772,
-   "viewsGain": 85470,
+   "views": 106485,
+   "likes": 888,
+   "viewsGain": 15554,
    "isNew": false,
-   "median": 150716,
-   "multiple": 0.6
+   "median": 152199,
+   "multiple": 0.7
   },
   {
    "id": "XvV_bU6kT3M",
@@ -37,11 +37,11 @@
    "published": "2026-12-05T09:00:31+00:00",
    "url": "https://www.youtube.com/watch?v=XvV_bU6kT3M",
    "shorts": false,
-   "views": 355032,
-   "likes": 2966,
-   "viewsGain": 23482,
+   "views": 357033,
+   "likes": 2978,
+   "viewsGain": 2001,
    "isNew": false,
-   "median": 151751.0,
+   "median": 151974.0,
    "multiple": 2.3
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-05T08:00:28+00:00",
    "url": "https://www.youtube.com/shorts/UINICihUAnU",
    "shorts": true,
-   "views": 330136,
-   "likes": 3408,
-   "viewsGain": 18296,
+   "views": 332602,
+   "likes": 3442,
+   "viewsGain": 2466,
    "isNew": false,
-   "median": 150716,
+   "median": 152199,
    "multiple": 2.2
   },
   {
@@ -63,12 +63,12 @@
    "published": "2026-12-04T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=MxZF8QMDqB4",
    "shorts": false,
-   "views": 386518,
-   "likes": 1548,
-   "viewsGain": 18836,
+   "views": 389196,
+   "likes": 1558,
+   "viewsGain": 2678,
    "isNew": false,
-   "median": 151751.0,
-   "multiple": 2.5
+   "median": 151974.0,
+   "multiple": 2.6
   },
   {
    "id": "IslNjbjGlsY",
@@ -76,11 +76,11 @@
    "published": "2026-12-04T08:00:11+00:00",
    "url": "https://www.youtube.com/shorts/IslNjbjGlsY",
    "shorts": true,
-   "views": 166209,
-   "likes": 2680,
-   "viewsGain": 4447,
+   "views": 167193,
+   "likes": 2691,
+   "viewsGain": 984,
    "isNew": false,
-   "median": 150716,
+   "median": 152199,
    "multiple": 1.1
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-04T06:46:01+00:00",
    "url": "https://www.youtube.com/watch?v=wTEH0Xyk_WA",
    "shorts": false,
-   "views": 139554,
-   "likes": 632,
-   "viewsGain": 997,
+   "views": 139819,
+   "likes": 633,
+   "viewsGain": 265,
    "isNew": false,
-   "median": 151751.0,
+   "median": 151974.0,
    "multiple": 0.9
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-04T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/qqWIFhiuDOg",
    "shorts": true,
-   "views": 147837,
-   "likes": 1422,
-   "viewsGain": 2723,
+   "views": 148377,
+   "likes": 1426,
+   "viewsGain": 540,
    "isNew": false,
-   "median": 150716,
+   "median": 152199,
    "multiple": 1.0
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-03T09:00:06+00:00",
    "url": "https://www.youtube.com/watch?v=Vg6NdAUxZsc",
    "shorts": false,
-   "views": 213162,
-   "likes": 1341,
-   "viewsGain": 8045,
+   "views": 213849,
+   "likes": 1343,
+   "viewsGain": 687,
    "isNew": false,
-   "median": 151751.0,
+   "median": 151974.0,
    "multiple": 1.4
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-03T08:00:14+00:00",
    "url": "https://www.youtube.com/shorts/XAiMk9R4DGg",
    "shorts": true,
-   "views": 150716,
-   "likes": 923,
-   "viewsGain": 4921,
+   "views": 152199,
+   "likes": 925,
+   "viewsGain": 1483,
    "isNew": false,
-   "median": 150716,
+   "median": 152199,
    "multiple": 1.0
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-03T05:34:57+00:00",
    "url": "https://www.youtube.com/watch?v=eVfRVX3r21o",
    "shorts": false,
-   "views": 132391,
+   "views": 132455,
    "likes": 886,
-   "viewsGain": 493,
+   "viewsGain": 64,
    "isNew": false,
-   "median": 151751.0,
+   "median": 151974.0,
    "multiple": 0.9
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-03T03:00:04+00:00",
    "url": "https://www.youtube.com/shorts/QhXK7ZB0XQE",
    "shorts": true,
-   "views": 50965,
-   "likes": 435,
-   "viewsGain": 826,
+   "views": 51308,
+   "likes": 439,
+   "viewsGain": 343,
    "isNew": false,
-   "median": 150716,
+   "median": 152199,
    "multiple": 0.3
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-02T09:00:35+00:00",
    "url": "https://www.youtube.com/watch?v=9pl55FACvzA",
    "shorts": false,
-   "views": 163948,
-   "likes": 1151,
-   "viewsGain": 1970,
+   "views": 164129,
+   "likes": 1152,
+   "viewsGain": 181,
    "isNew": false,
-   "median": 151751.0,
+   "median": 151974.0,
    "multiple": 1.1
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-02T08:00:30+00:00",
    "url": "https://www.youtube.com/shorts/le1zJrOpJSo",
    "shorts": true,
-   "views": 181803,
-   "likes": 866,
-   "viewsGain": 3303,
+   "views": 182757,
+   "likes": 871,
+   "viewsGain": 954,
    "isNew": false,
-   "median": 150716,
+   "median": 152199,
    "multiple": 1.2
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-02T06:35:32+00:00",
    "url": "https://www.youtube.com/watch?v=-T7xR51QDmg",
    "shorts": false,
-   "views": 127420,
+   "views": 127495,
    "likes": 856,
-   "viewsGain": 240,
+   "viewsGain": 75,
    "isNew": false,
-   "median": 151751.0,
+   "median": 151974.0,
    "multiple": 0.8
   }
  ],
@@ -205,21 +205,21 @@
   {
    "title": "주식 고점일 때 난 이런 선택을 해버려",
    "url": "https://www.youtube.com/watch?v=MxZF8QMDqB4",
-   "views": 386518,
-   "multiple": 2.5,
+   "views": 389196,
+   "multiple": 2.6,
    "shorts": false
   },
   {
    "title": "니니 청문회",
    "url": "https://www.youtube.com/watch?v=XvV_bU6kT3M",
-   "views": 355032,
+   "views": 357033,
    "multiple": 2.3,
    "shorts": false
   },
   {
    "title": "니니 찐친 등장",
    "url": "https://www.youtube.com/shorts/UINICihUAnU",
-   "views": 330136,
+   "views": 332602,
    "multiple": 2.2,
    "shorts": true
   }
