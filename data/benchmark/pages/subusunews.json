@@ -1,41 +1,73 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-07T12:59+09:00",
+ "checkedAt": "2026-12-08T01:44+09:00",
  "subscribers": "145만",
  "videos": [
   {
+   "id": "7_NzfXLMzAU",
+   "title": "원장도 모른 채 환자에게 투여된 주사액 속 '이것' #의원 #shorts #스브스뉴스",
+   "views": 1500,
+   "viewsText": "조회수 1.5천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "2xpyRrqGmRs",
+   "title": "콜라보 상품만 천만 장 넘게 판 스파오 근황 #스파오콜라보 #shorts #스브스뉴스",
+   "views": 2400,
+   "viewsText": "조회수 2.4천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "6SPJSUR_SKA",
+   "title": "2026 아시안게임이 쏘아 올린 작은 공? #병역특례 #shorts #스브스뉴스",
+   "views": 3800,
+   "viewsText": "조회수 3.8천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "D9dqrNPBCRY",
+   "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
+   "views": 1400,
+   "viewsText": "조회수 1.4천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "lrJ0oRwUYR8",
    "title": "마이크로 매니징? 그러니까 당신이 상사고 내가 부하지",
-   "views": 5100,
-   "viewsText": "조회수 5.1천회",
-   "published": "",
-   "kind": "short",
-   "gain": 800
-  },
-  {
-   "id": "8t3aVNT_GXw",
-   "title": "남들 다 자는 새벽에 굳이 굳이 출근하는 이유",
-   "views": 15000,
-   "viewsText": "조회수 1.5만회",
-   "published": "",
-   "kind": "short",
-   "gain": 3000
-  },
-  {
-   "id": "rArRRV4OX3k",
-   "title": "육아휴직 쓰기 힘든 이유",
-   "views": 7200,
-   "viewsText": "조회수 7.2천회",
+   "views": 6400,
+   "viewsText": "조회수 6.4천회",
    "published": "",
    "kind": "short",
    "gain": 1300
   },
   {
+   "id": "8t3aVNT_GXw",
+   "title": "남들 다 자는 새벽에 굳이 굳이 출근하는 이유",
+   "views": 20000,
+   "viewsText": "조회수 2만회",
+   "published": "",
+   "kind": "short",
+   "gain": 5000
+  },
+  {
+   "id": "rArRRV4OX3k",
+   "title": "육아휴직 쓰기 힘든 이유",
+   "views": 9000,
+   "viewsText": "조회수 9천회",
+   "published": "",
+   "kind": "short",
+   "gain": 1800
+  },
+  {
    "id": "Ej3ASbl808M",
    "title": "에어컨 리모컨 숨겨놓는 대표가 실존한다고?",
-   "views": 4200,
-   "viewsText": "조회수 4.2천회",
+   "views": 4400,
+   "viewsText": "조회수 4.4천회",
    "published": "",
    "kind": "short",
    "gain": 200
@@ -43,20 +75,20 @@
   {
    "id": "gq6XWwHtg7w",
    "title": "탕비실 간식들 야무지게 팔고 있었던 어이없는 사연 #스브스뉴스",
-   "views": 14000,
-   "viewsText": "조회수 1.4만회",
+   "views": 16000,
+   "viewsText": "조회수 1.6만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 2000
   },
   {
    "id": "-YNroJc8apw",
    "title": "직장에서는 그냥 다들 조용히 하세요 #스브스뉴스",
-   "views": 6500,
-   "viewsText": "조회수 6.5천회",
+   "views": 6800,
+   "viewsText": "조회수 6.8천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 300
   },
   {
    "id": "j0gAJUvTvoI",
@@ -65,7 +97,7 @@
    "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "1K3S30wT_MM",
@@ -79,11 +111,11 @@
   {
    "id": "urnVBx0gH8Y",
    "title": "AI가 적은 거 수정도 없이 보내는 직원이 내 후배라면?",
-   "views": 6900,
-   "viewsText": "조회수 6.9천회",
+   "views": 7100,
+   "viewsText": "조회수 7.1천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 200
   },
   {
    "id": "N1QVQE88Btw",
@@ -92,16 +124,16 @@
    "viewsText": "조회수 9.4천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "aEXLHy_Mpn4",
    "title": "돌아보는 그날 그 거리 #비상계엄 #shorts #스브스뉴스",
-   "views": 17000,
-   "viewsText": "조회수 1.7만회",
+   "views": 18000,
+   "viewsText": "조회수 1.8만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "3EOuY6NSxXQ",
@@ -128,7 +160,7 @@
    "viewsText": "조회수 3.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "s0AXLKbhyGs",
@@ -137,7 +169,7 @@
    "viewsText": "조회수 1.9만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "lOyTtE-QILY",
@@ -151,11 +183,11 @@
   {
    "id": "fhUUXHFUiWQ",
    "title": "내부 직원들 폭로 줄줄이 터지고 있다는 DL그룹 갑질 의혹 근황 #폭로 #shorts #스브스뉴스",
-   "views": 8600,
-   "viewsText": "조회수 8.6천회",
+   "views": 8700,
+   "viewsText": "조회수 8.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "e9X3JRT0US8",
@@ -178,11 +210,11 @@
   {
    "id": "CfqpVESNfkg",
    "title": "직장에서 제일 꼴 보기 싫은 ‘이 행동'",
-   "views": 8500,
-   "viewsText": "조회수 8.5천회",
+   "views": 8600,
+   "viewsText": "조회수 8.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "MCjV8t2Ec88",
@@ -250,17 +282,17 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 8700,
-   "viewsText": "조회수 8.7천회",
+   "views": 9200,
+   "viewsText": "조회수 9.2천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 500
   },
   {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 300000,
-   "viewsText": "조회수 30만회",
+   "views": 310000,
+   "viewsText": "조회수 31만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -324,42 +356,6 @@
    "title": "술자리 시비 걸리는 상황 특",
    "views": 1900,
    "viewsText": "조회수 1.9천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "ClbUf7jM_iM",
-   "title": "훠궈에 지 국물 내 국물이 어딨어",
-   "views": 3100,
-   "viewsText": "조회수 3.1천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "CyLfcNbzsgM",
-   "title": "\"의사 양성에 드는 돈이 얼만데;;\" 칼 빼든 일본 #의사 #shorts #스브스뉴스",
-   "views": 3500,
-   "viewsText": "조회수 3.5천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "uwZKTkvHgWo",
-   "title": "일본 의료계도 한국화 되고 있다고? #일본 #shorts #스브스뉴스",
-   "views": 5800,
-   "viewsText": "조회수 5.8천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "Idxf2CIVpa4",
-   "title": "13살 김주애, 사실 후계자 아닐 것? #북한 #shorts #스브스뉴스",
-   "views": 3500,
-   "viewsText": "조회수 3.5천회",
    "published": "",
    "kind": "short",
    "gain": 0

@@ -1,32 +1,32 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-07T12:59+09:00",
+ "checkedAt": "2026-12-08T01:44+09:00",
  "subscribers": "375만",
  "videos": [
   {
    "id": "5Jpsg45Yquw",
    "title": "워렌 버핏 최고의 딜",
-   "views": 400000,
-   "viewsText": "조회수 40만회",
+   "views": 440000,
+   "viewsText": "조회수 44만회",
    "published": "",
    "kind": "short",
-   "gain": 30000
+   "gain": 40000
   },
   {
    "id": "zFt1RrtuShI",
    "title": "청약통장 해지 안하는 법",
-   "views": 47000,
-   "viewsText": "조회수 4.7만회",
+   "views": 51000,
+   "viewsText": "조회수 5.1만회",
    "published": "",
    "kind": "short",
-   "gain": 2000
+   "gain": 4000
   },
   {
    "id": "ggKCEx-cOrA",
    "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-   "views": 90000,
-   "viewsText": "조회수 9만회",
+   "views": 91000,
+   "viewsText": "조회수 9.1만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -34,11 +34,11 @@
   {
    "id": "Q1CYq6iOcKI",
    "title": "워렌 버핏 옹이 남긴 말",
-   "views": 760000,
-   "viewsText": "조회수 76만회",
+   "views": 770000,
+   "viewsText": "조회수 77만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "F67XTSCwwQE",
@@ -47,7 +47,7 @@
    "viewsText": "조회수 61만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "7RK0-KngzOo",
@@ -61,11 +61,11 @@
   {
    "id": "xhzS_pawX9Y",
    "title": "슈카 서울대 입학 해명",
-   "views": 870000,
-   "viewsText": "조회수 87만회",
+   "views": 880000,
+   "viewsText": "조회수 88만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "NINJ94H2s04",
@@ -110,7 +110,7 @@
    "viewsText": "조회수 32만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "xVKY3CWUoSE",
@@ -187,11 +187,11 @@
   {
    "id": "UfwnDQNYiLI",
    "title": "코스피 고점 대비 -40%, 한여름 밤의 꿈",
-   "views": 480000,
-   "viewsText": "조회수 48만회",
+   "views": 490000,
+   "viewsText": "조회수 49만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "Lf89bw8zlXM",
@@ -349,11 +349,11 @@
   {
    "id": "ZhA3YmvkSI0",
    "title": "수많은 개미들을 울린 코스피 레전드 무빙",
-   "views": 870000,
-   "viewsText": "조회수 87만회",
+   "views": 880000,
+   "viewsText": "조회수 88만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7EuhhqsuuRg",
