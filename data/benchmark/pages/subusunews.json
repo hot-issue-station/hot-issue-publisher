@@ -1,71 +1,71 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-07T05:54+09:00",
+ "checkedAt": "2026-12-07T12:59+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "lrJ0oRwUYR8",
    "title": "마이크로 매니징? 그러니까 당신이 상사고 내가 부하지",
-   "views": 4300,
-   "viewsText": "조회수 4.3천회",
+   "views": 5100,
+   "viewsText": "조회수 5.1천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 800
   },
   {
    "id": "8t3aVNT_GXw",
    "title": "남들 다 자는 새벽에 굳이 굳이 출근하는 이유",
-   "views": 12000,
-   "viewsText": "조회수 1.2만회",
+   "views": 15000,
+   "viewsText": "조회수 1.5만회",
+   "published": "",
+   "kind": "short",
+   "gain": 3000
+  },
+  {
+   "id": "rArRRV4OX3k",
+   "title": "육아휴직 쓰기 힘든 이유",
+   "views": 7200,
+   "viewsText": "조회수 7.2천회",
+   "published": "",
+   "kind": "short",
+   "gain": 1300
+  },
+  {
+   "id": "Ej3ASbl808M",
+   "title": "에어컨 리모컨 숨겨놓는 대표가 실존한다고?",
+   "views": 4200,
+   "viewsText": "조회수 4.2천회",
+   "published": "",
+   "kind": "short",
+   "gain": 200
+  },
+  {
+   "id": "gq6XWwHtg7w",
+   "title": "탕비실 간식들 야무지게 팔고 있었던 어이없는 사연 #스브스뉴스",
+   "views": 14000,
+   "viewsText": "조회수 1.4만회",
    "published": "",
    "kind": "short",
    "gain": 1000
   },
   {
-   "id": "rArRRV4OX3k",
-   "title": "육아휴직 쓰기 힘든 이유",
-   "views": 5900,
-   "viewsText": "조회수 5.9천회",
-   "published": "",
-   "kind": "short",
-   "gain": 400
-  },
-  {
-   "id": "Ej3ASbl808M",
-   "title": "에어컨 리모컨 숨겨놓는 대표가 실존한다고?",
-   "views": 4000,
-   "viewsText": "조회수 4천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "gq6XWwHtg7w",
-   "title": "탕비실 간식들 야무지게 팔고 있었던 어이없는 사연 #스브스뉴스",
-   "views": 13000,
-   "viewsText": "조회수 1.3만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
    "id": "-YNroJc8apw",
    "title": "직장에서는 그냥 다들 조용히 하세요 #스브스뉴스",
-   "views": 6300,
-   "viewsText": "조회수 6.3천회",
+   "views": 6500,
+   "viewsText": "조회수 6.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 200
   },
   {
    "id": "j0gAJUvTvoI",
    "title": "아저씨들이 제일 사랑하는 이모티콘의 정체",
-   "views": 10000,
-   "viewsText": "조회수 1만회",
+   "views": 11000,
+   "viewsText": "조회수 1.1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "1K3S30wT_MM",
@@ -79,20 +79,20 @@
   {
    "id": "urnVBx0gH8Y",
    "title": "AI가 적은 거 수정도 없이 보내는 직원이 내 후배라면?",
-   "views": 6800,
-   "viewsText": "조회수 6.8천회",
+   "views": 6900,
+   "viewsText": "조회수 6.9천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "N1QVQE88Btw",
    "title": "K-직장인: ㅇㅋ 스키 탈게 #직장인 #shorts #스브스뉴스",
-   "views": 9300,
-   "viewsText": "조회수 9.3천회",
+   "views": 9400,
+   "viewsText": "조회수 9.4천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "aEXLHy_Mpn4",
@@ -124,20 +124,20 @@
   {
    "id": "G1DK5odbU_A",
    "title": "사주로 팀 짜는 회사 어떰?",
-   "views": 3500,
-   "viewsText": "조회수 3.5천회",
+   "views": 3600,
+   "viewsText": "조회수 3.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "s0AXLKbhyGs",
    "title": "전직이 딜러 이런 거 아니야?",
-   "views": 18000,
-   "viewsText": "조회수 1.8만회",
+   "views": 19000,
+   "viewsText": "조회수 1.9만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "lOyTtE-QILY",
@@ -191,7 +191,7 @@
    "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "SArik_2u_Tk",
@@ -250,20 +250,20 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 8400,
-   "viewsText": "조회수 8.4천회",
+   "views": 8700,
+   "viewsText": "조회수 8.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 300
   },
   {
    "id": "2GaJDek5jp0",
    "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 290000,
-   "viewsText": "조회수 29만회",
+   "views": 300000,
+   "viewsText": "조회수 30만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "vGobpdPJ7rc",

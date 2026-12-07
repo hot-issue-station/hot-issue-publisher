@@ -1,32 +1,32 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-07T05:54+09:00",
+ "checkedAt": "2026-12-07T12:59+09:00",
  "subscribers": "375만",
  "videos": [
   {
    "id": "5Jpsg45Yquw",
    "title": "워렌 버핏 최고의 딜",
-   "views": 370000,
-   "viewsText": "조회수 37만회",
+   "views": 400000,
+   "viewsText": "조회수 40만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 30000
   },
   {
    "id": "zFt1RrtuShI",
    "title": "청약통장 해지 안하는 법",
-   "views": 45000,
-   "viewsText": "조회수 4.5만회",
+   "views": 47000,
+   "viewsText": "조회수 4.7만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 2000
   },
   {
    "id": "ggKCEx-cOrA",
    "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-   "views": 89000,
-   "viewsText": "조회수 8.9만회",
+   "views": 90000,
+   "viewsText": "조회수 9만회",
    "published": "",
    "kind": "short",
    "gain": 1000
@@ -38,16 +38,16 @@
    "viewsText": "조회수 76만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "F67XTSCwwQE",
    "title": "감히 황제 자리를 탐한 자",
-   "views": 600000,
-   "viewsText": "조회수 60만회",
+   "views": 610000,
+   "viewsText": "조회수 61만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "7RK0-KngzOo",
@@ -106,11 +106,11 @@
   {
    "id": "xmLFwy-UdNU",
    "title": "노안의 라식",
-   "views": 310000,
-   "viewsText": "조회수 31만회",
+   "views": 320000,
+   "viewsText": "조회수 32만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "xVKY3CWUoSE",
