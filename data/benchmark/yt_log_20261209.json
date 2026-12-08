@@ -163,5 +163,158 @@
     "gain": 3106
    }
   ]
+ },
+ {
+  "at": "2026-12-09T06:33+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "BaZttnC11cs",
+    "title": "최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론 / 14F",
+    "views": 94827,
+    "gain": 33307
+   },
+   {
+    "id": "pqf71c_8Jjw",
+    "title": "606만 부도 모자란다… ‘은행 달력’은 왜 매년 부족할까?  / 14F",
+    "views": 46422,
+    "gain": 9800
+   },
+   {
+    "id": "33zcZwOKRwk",
+    "title": "인신공양부터 스페인의 침략까지… 아즈텍 제국의 모든 것 (곽민수X박정원) ㅣ10분 토론 / 14F",
+    "views": 290647,
+    "gain": 2456
+   }
+  ]
+ },
+ {
+  "at": "2026-12-09T06:33+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "q_0OVZipOHE",
+    "title": "싸우면 도망부터 갔던 여자가 초안정형 남자를 만났다ㅣ우리 사이엔 편지가 있다2 EP.15 선우정아",
+    "views": 21063,
+    "gain": 5306
+   },
+   {
+    "id": "O5nvMa97JHQ",
+    "title": "미감 좋은 남자의 센스 있는 선물",
+    "views": 575521,
+    "gain": 2899
+   },
+   {
+    "id": "viGt7oslDuw",
+    "title": "지금 그 사람이 대나무 숲에서 듣고 있어",
+    "views": 6064,
+    "gain": 2462
+   }
+  ]
+ },
+ {
+  "at": "2026-12-09T06:33+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-09T06:33+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "Sg0VPa-cIi0",
+    "title": "여어- 슈사장 식사 많이 잡쉈어?",
+    "views": 190559,
+    "gain": 24640
+   },
+   {
+    "id": "Hsz08DQVLM8",
+    "title": "삼전 몇 층 사세요?",
+    "views": 128635,
+    "gain": 8731
+   },
+   {
+    "id": "UINICihUAnU",
+    "title": "니니 찐친 등장",
+    "views": 371057,
+    "gain": 3779
+   }
+  ]
+ },
+ {
+  "at": "2026-12-09T06:33+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "jzzYo8mcxn4",
+   "IOxcTJ6NO9k",
+   "sRKFeFUfDxk",
+   "UTZcDOQE9nU",
+   "XeNm2tpRjY4",
+   "5rbuJHf4vbw",
+   "FdoNvtynhJc",
+   "nrh12PiK83Y",
+   "kZWFYJgPgzQ",
+   "6PFTex4YxDE",
+   "HNOqa3-zEZ8",
+   "4s4wYKVUPsk",
+   "MxDqIoG5chc",
+   "JcAZVqMcl8g",
+   "BAYYlsnRYnE"
+  ],
+  "top": [
+   {
+    "id": "HNOqa3-zEZ8",
+    "title": "2년 넘는 갈등 끝 복귀...뉴진스 다시 돌풍 가능할까 / YTN",
+    "views": 7397,
+    "gain": null
+   },
+   {
+    "id": "XeNm2tpRjY4",
+    "title": "강원 산간 대설경보 확대...설악산·오대산 통제 / YTN",
+    "views": 5150,
+    "gain": null
+   },
+   {
+    "id": "nrh12PiK83Y",
+    "title": "강원 산간 대설경보 확대...설악산·오대산 통제  / YTN",
+    "views": 3677,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-09T06:33+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "V-I7neqKHo8",
+    "title": "김민수 20살 공격수의 소름 돋는 위상 - 레인저스 17경기 무패 행진과 리그 단독 1위 탈환",
+    "views": 48328,
+    "gain": 9685
+   },
+   {
+    "id": "Gp9IEDuEnUA",
+    "title": "손흥민 동상 충격적인 영국 반응 - 토트넘 145년 역사의 첫 문화 유산과 압도적인 여론",
+    "views": 157751,
+    "gain": 4493
+   },
+   {
+    "id": "ilJ3vj6JZ70",
+    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
+    "views": 250823,
+    "gain": 1955
+   }
+  ]
  }
 ]
