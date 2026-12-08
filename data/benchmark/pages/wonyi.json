@@ -1,32 +1,32 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-08T11:32+09:00",
+ "checkedAt": "2026-12-08T17:00+09:00",
  "subscribers": "248만",
  "videos": [
   {
    "id": "U7ZZYmDRVus",
    "title": "드디어 만난 원이와 피디",
-   "views": 560000,
-   "viewsText": "조회수 56만회",
+   "views": 570000,
+   "viewsText": "조회수 57만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "iNK0cemCZA8",
    "title": "게임에서 원이 만나기",
-   "views": 970000,
-   "viewsText": "조회수 97만회",
+   "views": 980000,
+   "viewsText": "조회수 98만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 1980000,
-   "viewsText": "조회수 198만회",
+   "views": 1990000,
+   "viewsText": "조회수 199만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -88,11 +88,11 @@
   {
    "id": "GsYq_ouLAMQ",
    "title": "[B컷] 시그니엘 망고 빙수",
-   "views": 5610000,
-   "viewsText": "조회수 561만회",
+   "views": 5620000,
+   "viewsText": "조회수 562만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "BUeZskDCMpU",
@@ -101,7 +101,7 @@
    "viewsText": "조회수 302만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "7Q_myxhlcwE",
@@ -286,11 +286,11 @@
   {
    "id": "P5GHz5HW9Uk",
    "title": "우리도 리센느야",
-   "views": 6470000,
-   "viewsText": "조회수 647만회",
+   "views": 6480000,
+   "viewsText": "조회수 648만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "ORksT1QDf3k",

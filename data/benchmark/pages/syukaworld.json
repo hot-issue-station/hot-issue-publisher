@@ -1,14 +1,14 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-08T11:32+09:00",
+ "checkedAt": "2026-12-08T17:00+09:00",
  "subscribers": "375만",
  "videos": [
   {
    "id": "5Jpsg45Yquw",
    "title": "워렌 버핏 최고의 딜",
-   "views": 450000,
-   "viewsText": "조회수 45만회",
+   "views": 460000,
+   "viewsText": "조회수 46만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -20,7 +20,7 @@
    "viewsText": "조회수 5.2만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "ggKCEx-cOrA",
@@ -97,11 +97,11 @@
   {
    "id": "5LEMniVcweU",
    "title": "걱정 노노",
-   "views": 76000,
-   "viewsText": "조회수 7.6만회",
+   "views": 77000,
+   "viewsText": "조회수 7.7만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "xmLFwy-UdNU",

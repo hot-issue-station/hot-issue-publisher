@@ -463,5 +463,161 @@
     "gain": 352
    }
   ]
+ },
+ {
+  "at": "2026-12-08T17:00+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "c-hmSvuPQzM",
+    "title": "이 정도면 웨이팅을 즐기는 걸지도… 요즘 오픈런 필수라는 ‘머랭롤’ / 14F",
+    "views": 69598,
+    "gain": 9840
+   },
+   {
+    "id": "7RZnY7OruG0",
+    "title": "서울 최고의 가성비 맛집은? (w.송원섭 기자)🥄ㅣ돈슐랭 / 14F",
+    "views": 57801,
+    "gain": 5896
+   },
+   {
+    "id": "33zcZwOKRwk",
+    "title": "인신공양부터 스페인의 침략까지… 아즈텍 제국의 모든 것 (곽민수X박정원) ㅣ10분 토론 / 14F",
+    "views": 282692,
+    "gain": 3192
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T17:00+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "O5nvMa97JHQ",
+    "title": "미감 좋은 남자의 센스 있는 선물",
+    "views": 564926,
+    "gain": 4793
+   },
+   {
+    "id": "L78zsB9nfKo",
+    "title": "나랑 밥 먹을래 죽을래",
+    "views": 7741,
+    "gain": 562
+   },
+   {
+    "id": "Ej-G-_InAD4",
+    "title": "우리 모두 의식적으로 둥글어진 게 아닐까",
+    "views": 7017,
+    "gain": 243
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T17:00+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-08T17:00+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [
+   "2SliOrhH3dg",
+   "Hsz08DQVLM8"
+  ],
+  "top": [
+   {
+    "id": "UINICihUAnU",
+    "title": "니니 찐친 등장",
+    "views": 349121,
+    "gain": 10974
+   },
+   {
+    "id": "MxZF8QMDqB4",
+    "title": "주식 고점일 때 난 이런 선택을 해버려",
+    "views": 399847,
+    "gain": 6617
+   },
+   {
+    "id": "XvV_bU6kT3M",
+    "title": "니니 청문회",
+    "views": 366091,
+    "gain": 5740
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T17:00+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "SnLf-Jl4YgA",
+   "qgtbAN_6ncU",
+   "PKsdYCqJ6Zs",
+   "_7IrMl92iyc",
+   "jAMXgg2WkJ8",
+   "UFDvBA5TTpI",
+   "gU0u5uqBHIY",
+   "_A53VGvikxw",
+   "KKbvOXbbwrw",
+   "Mk7KAmkTyDU",
+   "Smqqpxf3gJQ",
+   "QzVk3ujJF9Y",
+   "yhkQ2dmZla0",
+   "dda5f1Tk2Gw",
+   "rsqml3t3Sro"
+  ],
+  "top": [
+   {
+    "id": "_7IrMl92iyc",
+    "title": "'사면초가' 젠슨 황 '재사임설'까지…미 정부도 몰랐던 중국 '충격 정황' [에디터픽] YTN",
+    "views": 26310,
+    "gain": null
+   },
+   {
+    "id": "PKsdYCqJ6Zs",
+    "title": "갈수록 커지는 중동의 전쟁 불씨...이란 \"통제 불능 상황\" 경고 [에디터픽] / YTN",
+    "views": 5039,
+    "gain": null
+   },
+   {
+    "id": "qgtbAN_6ncU",
+    "title": "\"소집 대비하라\"…전쟁 대비 나선 영국, 젤렌스키의 '섬뜩한' 경고 [에디터픽] / YTN",
+    "views": 2144,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T17:00+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "Gp9IEDuEnUA",
+    "title": "손흥민 동상 충격적인 영국 반응 - 토트넘 145년 역사의 첫 문화 유산과 압도적인 여론",
+    "views": 124963,
+    "gain": 16164
+   },
+   {
+    "id": "ilJ3vj6JZ70",
+    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
+    "views": 238707,
+    "gain": 11883
+   },
+   {
+    "id": "g1YNBQxQ6bg",
+    "title": "손흥민 절친 모우라 은퇴의 기로에서 - 득점왕 만들어준 고마운 친구의 안타까운 근황",
+    "views": 234062,
+    "gain": 1144
+   }
+  ]
  }
 ]

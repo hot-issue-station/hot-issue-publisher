@@ -1,32 +1,48 @@
 {
  "name": "RESCENE 공식",
  "channel": "https://www.youtube.com/@RESCENE_official",
- "checkedAt": "2026-12-08T11:32+09:00",
+ "checkedAt": "2026-12-08T17:00+09:00",
  "subscribers": "146만",
  "videos": [
   {
+   "id": "Kf0VZlp7Mg4",
+   "title": "같이 한번 해볼래",
+   "views": 25000,
+   "viewsText": "조회수 2.5만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "7fEpAXQTJQU",
+   "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ 나니와단시 선배님@naniwadanshi",
+   "views": 19000,
+   "viewsText": "조회수 1.9만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "G8KE4M_4K1Q",
    "title": "다 죽자 등장",
-   "views": 1340000,
-   "viewsText": "조회수 134만회",
+   "views": 1440000,
+   "viewsText": "조회수 144만회",
    "published": "",
    "kind": "short",
-   "gain": 70000
+   "gain": 100000
   },
   {
    "id": "4dwVI_fg3AM",
    "title": "고양이 귀여워하는 중",
-   "views": 260000,
-   "viewsText": "조회수 26만회",
+   "views": 270000,
+   "viewsText": "조회수 27만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "hwnNIMlVd7M",
    "title": "2026 AAA 🏆🖤",
-   "views": 1020000,
-   "viewsText": "조회수 102만회",
+   "views": 1030000,
+   "viewsText": "조회수 103만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -38,7 +54,7 @@
    "viewsText": "조회수 24만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "4Ldam_klmr0",
@@ -92,7 +108,7 @@
    "viewsText": "조회수 56만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "C3CS5PcpJgE",
@@ -115,8 +131,8 @@
   {
    "id": "VDIGT03SjV4",
    "title": "🤍",
-   "views": 1790000,
-   "viewsText": "조회수 179만회",
+   "views": 1800000,
+   "viewsText": "조회수 180만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -133,11 +149,11 @@
   {
    "id": "AmmKvOae4CE",
    "title": "#LEO, #ANXIN 님에게 빠져들지 Do you? @ALD1.official",
-   "views": 370000,
-   "viewsText": "조회수 37만회",
+   "views": 380000,
+   "viewsText": "조회수 38만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "H2imHSvYzbQ",
@@ -209,7 +225,7 @@
    "viewsText": "조회수 75만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "Zjl9BmhdEfE",
@@ -290,7 +306,7 @@
    "viewsText": "조회수 316만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "mHGsC6tFG_4",
@@ -326,7 +342,7 @@
    "viewsText": "조회수 228만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "R6FaDmyBCK8",
@@ -345,24 +361,6 @@
    "published": "",
    "kind": "short",
    "gain": 0
-  },
-  {
-   "id": "Wjs0JtTnlHY",
-   "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #안태규 님@DragonPony_official",
-   "views": 190000,
-   "viewsText": "조회수 19만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "T_gjoo1qKBU",
-   "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #최현석 선배님@TREASURE",
-   "views": 710000,
-   "viewsText": "조회수 71만회",
-   "published": "",
-   "kind": "short",
-   "gain": 10000
   }
  ]
 }
