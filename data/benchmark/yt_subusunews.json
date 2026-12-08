@@ -3,20 +3,85 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-08T17:00+09:00",
+ "checkedAt": "2026-12-09T01:23+09:00",
  "videos": [
+  {
+   "id": "-5OgflPSy1A",
+   "title": "아직도 내 눈에는 잘생긴 내 남편에게",
+   "published": "2026-12-08T11:14:39+00:00",
+   "url": "https://www.youtube.com/shorts/-5OgflPSy1A",
+   "shorts": true,
+   "views": 959,
+   "likes": 22,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5554.0,
+   "multiple": 0.2
+  },
+  {
+   "id": "AQXqF4X2WpQ",
+   "title": "사회 초년생 커플의 현실적인 고민",
+   "published": "2026-12-08T10:46:50+00:00",
+   "url": "https://www.youtube.com/shorts/AQXqF4X2WpQ",
+   "shorts": true,
+   "views": 2353,
+   "likes": 31,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5554.0,
+   "multiple": 0.4
+  },
+  {
+   "id": "viGt7oslDuw",
+   "title": "지금 그 사람이 대나무 숲에서 듣고 있어",
+   "published": "2026-12-08T10:44:05+00:00",
+   "url": "https://www.youtube.com/shorts/viGt7oslDuw",
+   "shorts": true,
+   "views": 3602,
+   "likes": 72,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5554.0,
+   "multiple": 0.6
+  },
+  {
+   "id": "PWP4agEq1Zc",
+   "title": "유부녀로서 동거 많이 추천합니다",
+   "published": "2026-12-08T10:41:58+00:00",
+   "url": "https://www.youtube.com/shorts/PWP4agEq1Zc",
+   "shorts": true,
+   "views": 3860,
+   "likes": 35,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5554.0,
+   "multiple": 0.7
+  },
+  {
+   "id": "q_0OVZipOHE",
+   "title": "싸우면 도망부터 갔던 여자가 초안정형 남자를 만났다ㅣ우리 사이엔 편지가 있다2 EP.15 선우정아",
+   "published": "2026-12-08T09:00:03+00:00",
+   "url": "https://www.youtube.com/watch?v=q_0OVZipOHE",
+   "shorts": false,
+   "views": 15757,
+   "likes": 321,
+   "viewsGain": null,
+   "isNew": true,
+   "median": null,
+   "multiple": null
+  },
   {
    "id": "Ej-G-_InAD4",
    "title": "우리 모두 의식적으로 둥글어진 게 아닐까",
    "published": "2026-12-05T09:00:30+00:00",
    "url": "https://www.youtube.com/shorts/Ej-G-_InAD4",
    "shorts": true,
-   "views": 7017,
-   "likes": 87,
-   "viewsGain": 243,
+   "views": 7381,
+   "likes": 90,
+   "viewsGain": 364,
    "isNew": false,
-   "median": 7017,
-   "multiple": 1.0
+   "median": 5554.0,
+   "multiple": 1.3
   },
   {
    "id": "51OpwhIdZt8",
@@ -24,12 +89,12 @@
    "published": "2026-12-05T09:00:09+00:00",
    "url": "https://www.youtube.com/shorts/51OpwhIdZt8",
    "shorts": true,
-   "views": 5679,
-   "likes": 111,
-   "viewsGain": 209,
+   "views": 5987,
+   "likes": 120,
+   "viewsGain": 308,
    "isNew": false,
-   "median": 7017,
-   "multiple": 0.8
+   "median": 5554.0,
+   "multiple": 1.1
   },
   {
    "id": "L78zsB9nfKo",
@@ -37,12 +102,12 @@
    "published": "2026-12-05T09:00:03+00:00",
    "url": "https://www.youtube.com/shorts/L78zsB9nfKo",
    "shorts": true,
-   "views": 7741,
-   "likes": 99,
-   "viewsGain": 562,
+   "views": 8341,
+   "likes": 103,
+   "viewsGain": 600,
    "isNew": false,
-   "median": 7017,
-   "multiple": 1.1
+   "median": 5554.0,
+   "multiple": 1.5
   },
   {
    "id": "HjpDfmzMr9I",
@@ -50,12 +115,12 @@
    "published": "2026-12-04T09:00:35+00:00",
    "url": "https://www.youtube.com/shorts/HjpDfmzMr9I",
    "shorts": true,
-   "views": 8281,
-   "likes": 114,
-   "viewsGain": 100,
+   "views": 8395,
+   "likes": 117,
+   "viewsGain": 114,
    "isNew": false,
-   "median": 7017,
-   "multiple": 1.2
+   "median": 5554.0,
+   "multiple": 1.5
   },
   {
    "id": "4JaKSs9YrgA",
@@ -63,12 +128,12 @@
    "published": "2026-12-04T09:00:23+00:00",
    "url": "https://www.youtube.com/shorts/4JaKSs9YrgA",
    "shorts": true,
-   "views": 3371,
+   "views": 3431,
    "likes": 70,
-   "viewsGain": 80,
+   "viewsGain": 60,
    "isNew": false,
-   "median": 7017,
-   "multiple": 0.5
+   "median": 5554.0,
+   "multiple": 0.6
   },
   {
    "id": "xya54J6RFM4",
@@ -76,12 +141,12 @@
    "published": "2026-12-04T09:00:01+00:00",
    "url": "https://www.youtube.com/shorts/xya54J6RFM4",
    "shorts": true,
-   "views": 5074,
+   "views": 5121,
    "likes": 45,
-   "viewsGain": 57,
+   "viewsGain": 47,
    "isNew": false,
-   "median": 7017,
-   "multiple": 0.7
+   "median": 5554.0,
+   "multiple": 0.9
   },
   {
    "id": "O5nvMa97JHQ",
@@ -89,12 +154,12 @@
    "published": "2026-12-03T09:00:37+00:00",
    "url": "https://www.youtube.com/shorts/O5nvMa97JHQ",
    "shorts": true,
-   "views": 564926,
-   "likes": 10143,
-   "viewsGain": 4793,
+   "views": 572622,
+   "likes": 10309,
+   "viewsGain": 7696,
    "isNew": false,
-   "median": 7017,
-   "multiple": 80.5
+   "median": 5554.0,
+   "multiple": 103.1
   },
   {
    "id": "I2ZtatKZ3_c",
@@ -102,12 +167,12 @@
    "published": "2026-12-03T09:00:25+00:00",
    "url": "https://www.youtube.com/shorts/I2ZtatKZ3_c",
    "shorts": true,
-   "views": 9724,
+   "views": 9787,
    "likes": 86,
-   "viewsGain": 21,
+   "viewsGain": 63,
    "isNew": false,
-   "median": 7017,
-   "multiple": 1.4
+   "median": 5554.0,
+   "multiple": 1.8
   },
   {
    "id": "D348PKLc6Tc",
@@ -115,12 +180,12 @@
    "published": "2026-12-03T09:00:16+00:00",
    "url": "https://www.youtube.com/shorts/D348PKLc6Tc",
    "shorts": true,
-   "views": 6711,
+   "views": 6732,
    "likes": 68,
-   "viewsGain": 14,
+   "viewsGain": 21,
    "isNew": false,
-   "median": 7017,
-   "multiple": 1.0
+   "median": 5554.0,
+   "multiple": 1.2
   },
   {
    "id": "mIyu3iXRyi8",
@@ -128,85 +193,20 @@
    "published": "2026-12-02T09:00:34+00:00",
    "url": "https://www.youtube.com/shorts/mIyu3iXRyi8",
    "shorts": true,
-   "views": 3637,
+   "views": 3663,
    "likes": 38,
-   "viewsGain": 8,
+   "viewsGain": 26,
    "isNew": false,
-   "median": 7017,
-   "multiple": 0.5
-  },
-  {
-   "id": "7fseAer6fIk",
-   "title": "당신도 결함 많은 이야기 좋아합니까?",
-   "published": "2026-12-02T09:00:21+00:00",
-   "url": "https://www.youtube.com/shorts/7fseAer6fIk",
-   "shorts": true,
-   "views": 3194,
-   "likes": 25,
-   "viewsGain": 11,
-   "isNew": false,
-   "median": 7017,
-   "multiple": 0.5
-  },
-  {
-   "id": "5l6XwmlV2Lc",
-   "title": "어느 순간 내 자신이 부끄럽더라고요",
-   "published": "2026-12-02T09:00:19+00:00",
-   "url": "https://www.youtube.com/shorts/5l6XwmlV2Lc",
-   "shorts": true,
-   "views": 5945,
-   "likes": 83,
-   "viewsGain": 4,
-   "isNew": false,
-   "median": 7017,
-   "multiple": 0.8
-  },
-  {
-   "id": "Dn7ix-QcruM",
-   "title": "사랑과 존경을 담아 카, 더가든",
-   "published": "2026-12-01T10:14:59+00:00",
-   "url": "https://www.youtube.com/shorts/Dn7ix-QcruM",
-   "shorts": true,
-   "views": 8898,
-   "likes": 58,
-   "viewsGain": 11,
-   "isNew": false,
-   "median": 7017,
-   "multiple": 1.3
-  },
-  {
-   "id": "zt9ctuK2azI",
-   "title": "편지 쓸 거였으면 말로 했을 것 같아요",
-   "published": "2026-12-01T09:35:12+00:00",
-   "url": "https://www.youtube.com/shorts/zt9ctuK2azI",
-   "shorts": true,
-   "views": 11596,
-   "likes": 91,
-   "viewsGain": 19,
-   "isNew": false,
-   "median": 7017,
-   "multiple": 1.7
-  },
-  {
-   "id": "p0un_tc3JOg",
-   "title": "프로포즈는 꼭 근사하지 않아도 된다",
-   "published": "2026-12-01T09:33:17+00:00",
-   "url": "https://www.youtube.com/shorts/p0un_tc3JOg",
-   "shorts": true,
-   "views": 13143,
-   "likes": 235,
-   "viewsGain": 39,
-   "isNew": false,
-   "median": 7017,
-   "multiple": 1.9
+   "median": 5554.0,
+   "multiple": 0.7
   }
  ],
  "viral": [
   {
    "title": "미감 좋은 남자의 센스 있는 선물",
    "url": "https://www.youtube.com/shorts/O5nvMa97JHQ",
-   "views": 564926,
-   "multiple": 80.5,
+   "views": 572622,
+   "multiple": 103.1,
    "shorts": true
   }
  ]

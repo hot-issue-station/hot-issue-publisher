@@ -1,24 +1,26 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-12-08T17:00+09:00",
+ "checkedAt": "2026-12-09T01:23+09:00",
  "subscribers": "239만",
  "videos": [
   {
    "id": "2O_Y-twcLjY",
    "title": "이집트 ver. 인신공양(?) #shorts",
-   "views": 22000,
-   "viewsText": "조회수 2.2만회",
+   "views": 23000,
+   "viewsText": "조회수 2.3만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1000
   },
   {
    "id": "yyC7C4MBdPM",
    "title": "나라마다 환타 맛이 다른 이유 #shorts",
-   "views": 9900,
-   "viewsText": "조회수 9.9천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 100
   },
   {
    "id": "u5gjwRI2hTs",
@@ -26,7 +28,8 @@
    "views": 12000,
    "viewsText": "조회수 1.2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "joq2PuUJyww",
@@ -34,7 +37,8 @@
    "views": 16000,
    "viewsText": "조회수 1.6만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "6RzYtZwzqfI",
@@ -42,7 +46,8 @@
    "views": 21000,
    "viewsText": "조회수 2.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "hXzmW7QJ6O8",
@@ -50,7 +55,8 @@
    "views": 5700,
    "viewsText": "조회수 5.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "hpYeFzB7Weg",
@@ -58,15 +64,17 @@
    "views": 9600,
    "viewsText": "조회수 9.6천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "qCt7ThVG1N0",
    "title": "우주 종말을 피할 수 없는 이유 #shorts",
-   "views": 36000,
-   "viewsText": "조회수 3.6만회",
+   "views": 37000,
+   "viewsText": "조회수 3.7만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 1000
   },
   {
    "id": "UzczY-i4a8g",
@@ -74,7 +82,8 @@
    "views": 6100,
    "viewsText": "조회수 6.1천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "pC8PrVAycNI",
@@ -82,7 +91,8 @@
    "views": 8000,
    "viewsText": "조회수 8천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "7lymCCg10U4",
@@ -90,7 +100,8 @@
    "views": 9700,
    "viewsText": "조회수 9.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "CnZGi2F1T3M",
@@ -98,7 +109,8 @@
    "views": 19000,
    "viewsText": "조회수 1.9만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "NyxPbpN3Uyo",
@@ -106,7 +118,8 @@
    "views": 7600,
    "viewsText": "조회수 7.6천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "VKzh4gQvEIU",
@@ -114,7 +127,8 @@
    "views": 20000,
    "viewsText": "조회수 2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "1SOf5BtCrok",
@@ -122,7 +136,8 @@
    "views": 5000,
    "viewsText": "조회수 5천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "wlN76TIzAEM",
@@ -130,7 +145,8 @@
    "views": 5900,
    "viewsText": "조회수 5.9천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "n13XS1CuP3Q",
@@ -138,7 +154,8 @@
    "views": 7400,
    "viewsText": "조회수 7.4천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "Tr0LbpRFtFk",
@@ -146,7 +163,8 @@
    "views": 41000,
    "viewsText": "조회수 4.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "abobZ7JfTek",
@@ -154,7 +172,8 @@
    "views": 4600,
    "viewsText": "조회수 4.6천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "gRThiyajPxQ",
@@ -162,7 +181,8 @@
    "views": 10000,
    "viewsText": "조회수 1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "t0Zs4V5j-uA",
@@ -170,7 +190,8 @@
    "views": 8500,
    "viewsText": "조회수 8.5천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "CTJ-rsjJdyU",
@@ -178,7 +199,8 @@
    "views": 36000,
    "viewsText": "조회수 3.6만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "Aj_trkh0zaM",
@@ -186,7 +208,8 @@
    "views": 95000,
    "viewsText": "조회수 9.5만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "WgWmSXeb_YA",
@@ -194,7 +217,8 @@
    "views": 8200,
    "viewsText": "조회수 8.2천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "yzQjanfzMkg",
@@ -202,7 +226,8 @@
    "views": 5400,
    "viewsText": "조회수 5.4천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "yJ40uku5fg0",
@@ -210,7 +235,8 @@
    "views": 16000,
    "viewsText": "조회수 1.6만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "OTeGIZUhKjo",
@@ -218,7 +244,8 @@
    "views": 9300,
    "viewsText": "조회수 9.3천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "eJAtWi5dWco",
@@ -226,7 +253,8 @@
    "views": 28000,
    "viewsText": "조회수 2.8만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "raKKyS-VS5k",
@@ -234,7 +262,8 @@
    "views": 7700,
    "viewsText": "조회수 7.7천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "UjJznEbPKrw",
@@ -242,7 +271,8 @@
    "views": 15000,
    "viewsText": "조회수 1.5만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "uq0xvYN3L9I",
@@ -250,7 +280,8 @@
    "views": 320000,
    "viewsText": "조회수 32만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "G63QFaqloJQ",
@@ -258,7 +289,8 @@
    "views": 9200,
    "viewsText": "조회수 9.2천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "peSpC5kd2t0",
@@ -266,7 +298,8 @@
    "views": 10000,
    "viewsText": "조회수 1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "yoyqnf-PE30",
@@ -274,7 +307,8 @@
    "views": 6100,
    "viewsText": "조회수 6.1천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "FV2VNAPmk-o",
@@ -282,7 +316,8 @@
    "views": 12000,
    "viewsText": "조회수 1.2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "M_z0WM3-GO8",
@@ -290,7 +325,8 @@
    "views": 6900,
    "viewsText": "조회수 6.9천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "Icvrlx6HV-Q",
@@ -298,7 +334,8 @@
    "views": 7600,
    "viewsText": "조회수 7.6천회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "zHzHgad2t6c",
@@ -306,7 +343,8 @@
    "views": 13000,
    "viewsText": "조회수 1.3만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "PLPCwDtdmG8",
@@ -314,7 +352,8 @@
    "views": 20000,
    "viewsText": "조회수 2만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "W-siQWRZ2RM",
@@ -322,7 +361,8 @@
    "views": 65000,
    "viewsText": "조회수 6.5만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   }
  ]
 }

@@ -1,14 +1,14 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-08T17:00+09:00",
+ "checkedAt": "2026-12-09T01:23+09:00",
  "subscribers": "248만",
  "videos": [
   {
    "id": "U7ZZYmDRVus",
    "title": "드디어 만난 원이와 피디",
-   "views": 570000,
-   "viewsText": "조회수 57만회",
+   "views": 580000,
+   "viewsText": "조회수 58만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -20,25 +20,25 @@
    "viewsText": "조회수 98만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 1990000,
-   "viewsText": "조회수 199만회",
+   "views": 2010000,
+   "viewsText": "조회수 201만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 20000
   },
   {
    "id": "N3MX2W5_Zfs",
    "title": "디즈니 영화 OST가 된 이유",
-   "views": 1660000,
-   "viewsText": "조회수 166만회",
+   "views": 1670000,
+   "viewsText": "조회수 167만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "kfK-LENbEUo",
@@ -79,11 +79,11 @@
   {
    "id": "xCvbDeMKm3E",
    "title": "두 번째 급습",
-   "views": 6460000,
-   "viewsText": "조회수 646만회",
+   "views": 6470000,
+   "viewsText": "조회수 647만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "GsYq_ouLAMQ",
@@ -92,7 +92,7 @@
    "viewsText": "조회수 562만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "BUeZskDCMpU",
@@ -133,11 +133,11 @@
   {
    "id": "o-B0F16GwL0",
    "title": "[B컷] 의자 안 돌아가요",
-   "views": 14020000,
-   "viewsText": "조회수 1402만회",
+   "views": 14030000,
+   "viewsText": "조회수 1403만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "gNJrbCSN2TM",
@@ -290,7 +290,7 @@
    "viewsText": "조회수 648만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "ORksT1QDf3k",
