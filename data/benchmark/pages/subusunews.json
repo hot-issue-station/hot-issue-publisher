@@ -1,35 +1,43 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-08T08:15+09:00",
+ "checkedAt": "2026-12-08T11:32+09:00",
  "subscribers": "145만",
  "videos": [
   {
+   "id": "P3U6sOwS6DE",
+   "title": "요즘 MZ들은 다 입는 패딩계 1황의 정체 #스파오 #shorts #스브스뉴스",
+   "views": 6,
+   "viewsText": "조회수 6회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "7_NzfXLMzAU",
    "title": "원장도 모른 채 환자에게 투여된 주사액 속 '이것' #의원 #shorts #스브스뉴스",
-   "views": 2400,
-   "viewsText": "조회수 2.4천회",
+   "views": 2800,
+   "viewsText": "조회수 2.8천회",
    "published": "",
    "kind": "short",
-   "gain": 900
+   "gain": 400
   },
   {
    "id": "2xpyRrqGmRs",
    "title": "콜라보 상품만 천만 장 넘게 판 스파오 근황 #스파오콜라보 #shorts #스브스뉴스",
-   "views": 3300,
-   "viewsText": "조회수 3.3천회",
+   "views": 3600,
+   "viewsText": "조회수 3.6천회",
    "published": "",
    "kind": "short",
-   "gain": 900
+   "gain": 300
   },
   {
    "id": "6SPJSUR_SKA",
    "title": "2026 아시안게임이 쏘아 올린 작은 공? #병역특례 #shorts #스브스뉴스",
-   "views": 5300,
-   "viewsText": "조회수 5.3천회",
+   "views": 6100,
+   "viewsText": "조회수 6.1천회",
    "published": "",
    "kind": "short",
-   "gain": 1500
+   "gain": 800
   },
   {
    "id": "D9dqrNPBCRY",
@@ -38,43 +46,43 @@
    "viewsText": "조회수 1.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "lrJ0oRwUYR8",
    "title": "마이크로 매니징? 그러니까 당신이 상사고 내가 부하지",
-   "views": 6600,
-   "viewsText": "조회수 6.6천회",
+   "views": 6700,
+   "viewsText": "조회수 6.7천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "8t3aVNT_GXw",
    "title": "남들 다 자는 새벽에 굳이 굳이 출근하는 이유",
-   "views": 20000,
-   "viewsText": "조회수 2만회",
+   "views": 21000,
+   "viewsText": "조회수 2.1만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 1000
   },
   {
    "id": "rArRRV4OX3k",
    "title": "육아휴직 쓰기 힘든 이유",
-   "views": 9000,
-   "viewsText": "조회수 9천회",
+   "views": 9100,
+   "viewsText": "조회수 9.1천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "Ej3ASbl808M",
    "title": "에어컨 리모컨 숨겨놓는 대표가 실존한다고?",
-   "views": 4400,
-   "viewsText": "조회수 4.4천회",
+   "views": 4500,
+   "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "gq6XWwHtg7w",
@@ -92,7 +100,7 @@
    "viewsText": "조회수 6.9천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "j0gAJUvTvoI",
@@ -191,7 +199,7 @@
    "viewsText": "조회수 8.8천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "e9X3JRT0US8",
@@ -286,11 +294,11 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 9200,
-   "viewsText": "조회수 9.2천회",
+   "views": 9300,
+   "viewsText": "조회수 9.3천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "2GaJDek5jp0",
@@ -351,15 +359,6 @@
    "title": "나도 말 좀 하자",
    "views": 2800,
    "viewsText": "조회수 2.8천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "wEyblYB8_5k",
-   "title": "술자리 시비 걸리는 상황 특",
-   "views": 1900,
-   "viewsText": "조회수 1.9천회",
    "published": "",
    "kind": "short",
    "gain": 0

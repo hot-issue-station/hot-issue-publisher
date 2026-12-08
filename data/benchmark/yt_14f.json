@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-08T08:15+09:00",
+ "checkedAt": "2026-12-08T11:32+09:00",
  "videos": [
   {
    "id": "c-hmSvuPQzM",
@@ -11,11 +11,11 @@
    "published": "2026-12-07T10:34:19+00:00",
    "url": "https://www.youtube.com/watch?v=c-hmSvuPQzM",
    "shorts": false,
-   "views": 53296,
-   "likes": 268,
-   "viewsGain": 9087,
+   "views": 59758,
+   "likes": 297,
+   "viewsGain": 6462,
    "isNew": false,
-   "median": 94705.5,
+   "median": 94975.0,
    "multiple": 0.6
   },
   {
@@ -24,11 +24,11 @@
    "published": "2026-12-07T09:02:55+00:00",
    "url": "https://www.youtube.com/watch?v=7RZnY7OruG0",
    "shorts": false,
-   "views": 46725,
-   "likes": 343,
-   "viewsGain": 7566,
+   "views": 51905,
+   "likes": 381,
+   "viewsGain": 5180,
    "isNew": false,
-   "median": 94705.5,
+   "median": 94975.0,
    "multiple": 0.5
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-04T23:00:15+00:00",
    "url": "https://www.youtube.com/shorts/2O_Y-twcLjY",
    "shorts": true,
-   "views": 22768,
-   "likes": 245,
-   "viewsGain": 224,
+   "views": 22872,
+   "likes": 248,
+   "viewsGain": 104,
    "isNew": false,
-   "median": 16004,
+   "median": 16009,
    "multiple": 1.4
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-04T10:01:52+00:00",
    "url": "https://www.youtube.com/watch?v=LaX9O7-RjdI",
    "shorts": false,
-   "views": 77041,
-   "likes": 443,
-   "viewsGain": 345,
+   "views": 77415,
+   "likes": 446,
+   "viewsGain": 374,
    "isNew": false,
-   "median": 94705.5,
+   "median": 94975.0,
    "multiple": 0.8
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-04T03:00:27+00:00",
    "url": "https://www.youtube.com/shorts/yyC7C4MBdPM",
    "shorts": true,
-   "views": 9695,
+   "views": 9840,
    "likes": 130,
-   "viewsGain": 184,
+   "viewsGain": 145,
    "isNew": false,
-   "median": 16004,
+   "median": 16009,
    "multiple": 0.6
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-03T23:00:30+00:00",
    "url": "https://www.youtube.com/shorts/u5gjwRI2hTs",
    "shorts": true,
-   "views": 12345,
-   "likes": 109,
-   "viewsGain": 225,
+   "views": 12464,
+   "likes": 110,
+   "viewsGain": 119,
    "isNew": false,
-   "median": 16004,
+   "median": 16009,
    "multiple": 0.8
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-03T09:29:26+00:00",
    "url": "https://www.youtube.com/watch?v=jgH83ChkWr8",
    "shorts": false,
-   "views": 252668,
-   "likes": 1203,
-   "viewsGain": 712,
+   "views": 253170,
+   "likes": 1204,
+   "viewsGain": 502,
    "isNew": false,
-   "median": 94705.5,
+   "median": 94975.0,
    "multiple": 2.7
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-02T23:00:39+00:00",
    "url": "https://www.youtube.com/shorts/joq2PuUJyww",
    "shorts": true,
-   "views": 16004,
+   "views": 16009,
    "likes": 211,
-   "viewsGain": 100,
+   "viewsGain": 5,
    "isNew": false,
-   "median": 16004,
+   "median": 16009,
    "multiple": 1.0
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-02T09:53:49+00:00",
    "url": "https://www.youtube.com/watch?v=U8RatOVJ0T8",
    "shorts": false,
-   "views": 70681,
+   "views": 70831,
    "likes": 354,
-   "viewsGain": 256,
+   "viewsGain": 150,
    "isNew": false,
-   "median": 94705.5,
+   "median": 94975.0,
    "multiple": 0.7
   },
   {
@@ -128,12 +128,12 @@
    "published": "2026-12-02T08:30:25+00:00",
    "url": "https://www.youtube.com/watch?v=4KuPOmR7m8o",
    "shorts": false,
-   "views": 278500,
-   "likes": 2011,
-   "viewsGain": 3498,
+   "views": 280480,
+   "likes": 2037,
+   "viewsGain": 1980,
    "isNew": false,
-   "median": 94705.5,
-   "multiple": 2.9
+   "median": 94975.0,
+   "multiple": 3.0
   },
   {
    "id": "6RzYtZwzqfI",
@@ -141,11 +141,11 @@
    "published": "2026-12-02T03:00:00+00:00",
    "url": "https://www.youtube.com/shorts/6RzYtZwzqfI",
    "shorts": true,
-   "views": 21083,
+   "views": 21091,
    "likes": 175,
-   "viewsGain": 82,
+   "viewsGain": 8,
    "isNew": false,
-   "median": 16004,
+   "median": 16009,
    "multiple": 1.3
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-01T09:33:43+00:00",
    "url": "https://www.youtube.com/watch?v=F9hxudqS3C4",
    "shorts": false,
-   "views": 52307,
+   "views": 52347,
    "likes": 233,
-   "viewsGain": 118,
+   "viewsGain": 40,
    "isNew": false,
-   "median": 94705.5,
+   "median": 94975.0,
    "multiple": 0.6
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-01T09:00:08+00:00",
    "url": "https://www.youtube.com/watch?v=ENGwPtIXTWY",
    "shorts": false,
-   "views": 240872,
-   "likes": 1054,
-   "viewsGain": 276,
+   "views": 241076,
+   "likes": 1056,
+   "viewsGain": 204,
    "isNew": false,
-   "median": 94705.5,
+   "median": 94975.0,
    "multiple": 2.5
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-01T08:30:36+00:00",
    "url": "https://www.youtube.com/watch?v=33zcZwOKRwk",
    "shorts": false,
-   "views": 277689,
-   "likes": 1024,
-   "viewsGain": 3477,
+   "views": 279500,
+   "likes": 1029,
+   "viewsGain": 1811,
    "isNew": false,
-   "median": 94705.5,
+   "median": 94975.0,
    "multiple": 2.9
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-11-30T09:45:40+00:00",
    "url": "https://www.youtube.com/watch?v=Q-kqd_6e4-g",
    "shorts": false,
-   "views": 112370,
-   "likes": 360,
-   "viewsGain": 147,
+   "views": 112535,
+   "likes": 362,
+   "viewsGain": 165,
    "isNew": false,
-   "median": 94705.5,
+   "median": 94975.0,
    "multiple": 1.2
   }
  ],
@@ -205,28 +205,28 @@
   {
    "title": "엘살바도르가 아이티에 파병해야만 했던 이유는 '대선'? 부켈레의 속내 / 14F",
    "url": "https://www.youtube.com/watch?v=4KuPOmR7m8o",
-   "views": 278500,
-   "multiple": 2.9,
+   "views": 280480,
+   "multiple": 3.0,
    "shorts": false
   },
   {
    "title": "인신공양부터 스페인의 침략까지… 아즈텍 제국의 모든 것 (곽민수X박정원) ㅣ10분 토론 / 14F",
    "url": "https://www.youtube.com/watch?v=33zcZwOKRwk",
-   "views": 277689,
+   "views": 279500,
    "multiple": 2.9,
    "shorts": false
   },
   {
    "title": "러시아 MZ들이 동묘에?... 순식간에 유행템된 10년 전 ‘블랙야크’ / 14F",
    "url": "https://www.youtube.com/watch?v=jgH83ChkWr8",
-   "views": 252668,
+   "views": 253170,
    "multiple": 2.7,
    "shorts": false
   },
   {
    "title": "엘살바도르 ‘자국민 공격에 제대로 긁혔다’... 아이티 갱단 소탕작전 / 14F",
    "url": "https://www.youtube.com/watch?v=ENGwPtIXTWY",
-   "views": 240872,
+   "views": 241076,
    "multiple": 2.5,
    "shorts": false
   }

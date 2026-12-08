@@ -311,5 +311,157 @@
     "gain": 541
    }
   ]
+ },
+ {
+  "at": "2026-12-08T11:32+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "c-hmSvuPQzM",
+    "title": "이 정도면 웨이팅을 즐기는 걸지도… 요즘 오픈런 필수라는 ‘머랭롤’ / 14F",
+    "views": 59758,
+    "gain": 6462
+   },
+   {
+    "id": "7RZnY7OruG0",
+    "title": "서울 최고의 가성비 맛집은? (w.송원섭 기자)🥄ㅣ돈슐랭 / 14F",
+    "views": 51905,
+    "gain": 5180
+   },
+   {
+    "id": "4KuPOmR7m8o",
+    "title": "엘살바도르가 아이티에 파병해야만 했던 이유는 '대선'? 부켈레의 속내 / 14F",
+    "views": 280480,
+    "gain": 1980
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T11:32+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "O5nvMa97JHQ",
+    "title": "미감 좋은 남자의 센스 있는 선물",
+    "views": 560133,
+    "gain": 2463
+   },
+   {
+    "id": "L78zsB9nfKo",
+    "title": "나랑 밥 먹을래 죽을래",
+    "views": 7179,
+    "gain": 252
+   },
+   {
+    "id": "Ej-G-_InAD4",
+    "title": "우리 모두 의식적으로 둥글어진 게 아닐까",
+    "views": 6774,
+    "gain": 166
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T11:32+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-08T11:32+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "7UYHGVp2ELM",
+    "title": "AI 버블은 아니다",
+    "views": 113983,
+    "gain": 7498
+   },
+   {
+    "id": "UINICihUAnU",
+    "title": "니니 찐친 등장",
+    "views": 338147,
+    "gain": 5545
+   },
+   {
+    "id": "6ubzhbwv0gc",
+    "title": "황동현 '리만가설이 풀렸다 - 비트코인 폭락?'ㅣ니니 '미장이 이제 23시간 돌아간다'ㅣ김태홍 '반도체, 그리고 AI 기업 누가 살아남나?'",
+    "views": 123489,
+    "gain": 4994
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T11:32+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "7DhPBamHgBE",
+   "jaVY5O-3NS4",
+   "RuIHakFvj80",
+   "1kvS-hzBnDI",
+   "zvvCS9tUSLk",
+   "84kjkkBBnjY",
+   "ds4JnuSc2Vw",
+   "Lza8MNTndjk",
+   "U6axoi2gRCc",
+   "ts0mGJZhTk4",
+   "CbmH6CfLWiY",
+   "1AhwBNmQVk0",
+   "C0u8eV4gNDM",
+   "M0FcGtc0pXI"
+  ],
+  "top": [
+   {
+    "id": "QUSzjw9rkZI",
+    "title": "'이례적 겨울비' 이번 주도 계속…수요일 강원 산간 폭설 [YTN 실시간뉴스]",
+    "views": 7778,
+    "gain": 7584
+   },
+   {
+    "id": "RuIHakFvj80",
+    "title": "[속보] '대전 강도살인' 피의자 신상공개…32살 지성오 / YTN",
+    "views": 5558,
+    "gain": null
+   },
+   {
+    "id": "M0FcGtc0pXI",
+    "title": "이번 달은 느낌표 한 개, 다음 달은 두 개...다 소용 없는 짓이었을까? [자막뉴스] / YTN",
+    "views": 3360,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-08T11:32+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "Gp9IEDuEnUA",
+    "title": "손흥민 동상 충격적인 영국 반응 - 토트넘 145년 역사의 첫 문화 유산과 압도적인 여론",
+    "views": 108799,
+    "gain": 15232
+   },
+   {
+    "id": "ilJ3vj6JZ70",
+    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
+    "views": 226824,
+    "gain": 4593
+   },
+   {
+    "id": "3-MLdv2g0NY",
+    "title": "손흥민 반더벤 브로맨스 감동인 이유 - 어린 시절 관중석에서 지켜봤던 토트넘의 슈퍼 스타",
+    "views": 129745,
+    "gain": 352
+   }
+  ]
  }
 ]
