@@ -1,35 +1,35 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-09T06:33+09:00",
+ "checkedAt": "2026-12-09T08:45+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "hB3AAmcm9UE",
    "title": "미국에서 유행 중이라는 한국의 '이것' #군고구마 #shorts #스브스뉴스",
-   "views": 3100,
-   "viewsText": "조회수 3.1천회",
+   "views": 3400,
+   "viewsText": "조회수 3.4천회",
    "published": "",
    "kind": "short",
-   "gain": 1100
+   "gain": 300
   },
   {
    "id": "w_pCPbkONmE",
    "title": "생각보다 흔하게 보인다는 2030 실신 사례 #미주신경성실신 #shorts #스브스뉴스",
-   "views": 4200,
-   "viewsText": "조회수 4.2천회",
+   "views": 4300,
+   "viewsText": "조회수 4.3천회",
    "published": "",
    "kind": "short",
-   "gain": 1300
+   "gain": 100
   },
   {
    "id": "P3U6sOwS6DE",
    "title": "요즘 MZ들은 다 입는 패딩계 1황의 정체 #스파오 #shorts #스브스뉴스",
-   "views": 3200,
-   "viewsText": "조회수 3.2천회",
+   "views": 3300,
+   "viewsText": "조회수 3.3천회",
    "published": "",
    "kind": "short",
-   "gain": 500
+   "gain": 100
   },
   {
    "id": "7_NzfXLMzAU",
@@ -38,7 +38,7 @@
    "viewsText": "조회수 4.2천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "2xpyRrqGmRs",
@@ -47,7 +47,7 @@
    "viewsText": "조회수 4.5천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "6SPJSUR_SKA",
@@ -56,7 +56,7 @@
    "viewsText": "조회수 8.3천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "D9dqrNPBCRY",
@@ -83,7 +83,7 @@
    "viewsText": "조회수 2.2만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "rArRRV4OX3k",
@@ -101,7 +101,7 @@
    "viewsText": "조회수 4.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "gq6XWwHtg7w",
@@ -178,11 +178,11 @@
   {
    "id": "5LjLWS1JN1I",
    "title": "새해마다 감사 인사 쏟아진다는 이 기업의 정체 #shorts / 스브스뉴스",
-   "views": 3600,
-   "viewsText": "조회수 3.6천회",
+   "views": 3700,
+   "viewsText": "조회수 3.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "G1DK5odbU_A",
@@ -317,7 +317,7 @@
    "viewsText": "조회수 9.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "2GaJDek5jp0",

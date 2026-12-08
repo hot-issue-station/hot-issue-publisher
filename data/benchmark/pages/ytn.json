@@ -1,35 +1,43 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-09T06:33+09:00",
+ "checkedAt": "2026-12-09T08:45+09:00",
  "subscribers": "544만",
  "videos": [
   {
+   "id": "UPu10sHXQDE",
+   "title": "'이건 심한 거 아닌가요?' #shorts / YTN",
+   "views": 3,
+   "viewsText": "조회수 3회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "8kvyywxJYkQ",
    "title": "회장실 들어가기 전 '필수 절차' [사건영수증] #shorts / YTN",
-   "views": 9700,
-   "viewsText": "조회수 9.7천회",
+   "views": 10000,
+   "viewsText": "조회수 1만회",
    "published": "",
    "kind": "short",
-   "gain": 1300
+   "gain": 300
   },
   {
    "id": "PXucAUjizt8",
    "title": "엄마 아빠의 러브 스토리…♥ / YTN",
-   "views": 2700,
-   "viewsText": "조회수 2.7천회",
+   "views": 2800,
+   "viewsText": "조회수 2.8천회",
    "published": "",
    "kind": "short",
-   "gain": 400
+   "gain": 100
   },
   {
    "id": "2kjNR1FyjWI",
    "title": "뉴 뉴진스 근황 #shorts / YTN",
-   "views": 31000,
-   "viewsText": "조회수 3.1만회",
+   "views": 32000,
+   "viewsText": "조회수 3.2만회",
    "published": "",
    "kind": "short",
-   "gain": 8000
+   "gain": 1000
   },
   {
    "id": "gU0u5uqBHIY",
@@ -38,16 +46,16 @@
    "viewsText": "조회수 1.6만회",
    "published": "",
    "kind": "short",
-   "gain": 3000
+   "gain": 0
   },
   {
    "id": "_A53VGvikxw",
    "title": "산타가 왜 거기서 나와? #shorts / YTN",
-   "views": 3000,
-   "viewsText": "조회수 3천회",
+   "views": 3100,
+   "viewsText": "조회수 3.1천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 100
   },
   {
    "id": "DCaVz5W8hNQ",
@@ -56,34 +64,34 @@
    "viewsText": "조회수 2.4만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "--Zu6N2HXAU",
    "title": "인생 역전보단 '성실함' #shorts / YTN",
-   "views": 8200,
-   "viewsText": "조회수 8.2천회",
+   "views": 8300,
+   "viewsText": "조회수 8.3천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "ujZf0-I9TqA",
    "title": "수납장 밑에 손 넣었으면... #shorts / YTN",
-   "views": 6300,
-   "viewsText": "조회수 6.3천회",
+   "views": 6100,
+   "viewsText": "조회수 6.1천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": -200
   },
   {
    "id": "xLhOnCQS66Q",
    "title": "DL 회장님 만나는 법 [사건영수증] #shorts / YTN",
-   "views": 9800,
-   "viewsText": "조회수 9.8천회",
+   "views": 9900,
+   "viewsText": "조회수 9.9천회",
    "published": "",
    "kind": "short",
-   "gain": 400
+   "gain": 100
   },
   {
    "id": "DzKnZ3yKykU",
@@ -92,7 +100,7 @@
    "viewsText": "조회수 6.5천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "m--lpi2qQUQ",
@@ -101,7 +109,7 @@
    "viewsText": "조회수 2.7천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "LBhO7egb6i0",
@@ -110,16 +118,16 @@
    "viewsText": "조회수 3.1만회",
    "published": "",
    "kind": "short",
-   "gain": 1000
+   "gain": 0
   },
   {
    "id": "fmcUilZKITk",
    "title": "트럼프식 기념품 챙기기? #shorts / YTN",
-   "views": 7700,
-   "viewsText": "조회수 7.7천회",
+   "views": 7500,
+   "viewsText": "조회수 7.5천회",
    "published": "",
    "kind": "short",
-   "gain": 400
+   "gain": -200
   },
   {
    "id": "owdE7AOq8hU",
@@ -169,11 +177,11 @@
   {
    "id": "ygt9JKBuDoI",
    "title": "쌍둥이 판다의 마지막 송별회 #shorts / YTN",
-   "views": 40000,
-   "viewsText": "조회수 4만회",
+   "views": 42000,
+   "viewsText": "조회수 4.2만회",
    "published": "",
    "kind": "short",
-   "gain": 11000
+   "gain": 2000
   },
   {
    "id": "dUUOkwiJZC4",
@@ -196,11 +204,11 @@
   {
    "id": "ZwljWK50BT4",
    "title": "어디로 갔을까? #shorts / YTN",
-   "views": 76000,
-   "viewsText": "조회수 7.6만회",
+   "views": 77000,
+   "viewsText": "조회수 7.7만회",
    "published": "",
    "kind": "short",
-   "gain": 9000
+   "gain": 1000
   },
   {
    "id": "aNVFuR98b3Q",
@@ -263,7 +271,7 @@
    "viewsText": "조회수 6.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "APTW4aFCbwY",
@@ -272,7 +280,7 @@
    "viewsText": "조회수 8.2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "R1sPvzlv4JE",
@@ -290,7 +298,7 @@
    "viewsText": "조회수 6천회",
    "published": "",
    "kind": "short",
-   "gain": 200
+   "gain": 0
   },
   {
    "id": "rMiAv6iMdOA",
@@ -326,7 +334,7 @@
    "viewsText": "조회수 30만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "YJedy5gp1ag",
@@ -351,15 +359,6 @@
    "title": "하늘에서 구슬이? #shorts / YTN",
    "views": 18000,
    "viewsText": "조회수 1.8만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "GDKQHDLe1Ls",
-   "title": "뭐야 날씨 왜 이래 #shorts / YTN",
-   "views": 15000,
-   "viewsText": "조회수 1.5만회",
    "published": "",
    "kind": "short",
    "gain": 0
