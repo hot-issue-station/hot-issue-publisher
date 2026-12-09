@@ -3,20 +3,59 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-09T08:45+09:00",
+ "checkedAt": "2026-12-10T03:45+09:00",
  "videos": [
+  {
+   "id": "i29nWtN_wIs",
+   "title": "니니는 이거나 해",
+   "published": "2026-12-09T09:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=i29nWtN_wIs",
+   "shorts": false,
+   "views": 137187,
+   "likes": 1100,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 140544,
+   "multiple": 1.0
+  },
+  {
+   "id": "aNhVSJATPvk",
+   "title": "🔴 LIVE [슈카의 시황방송] 12월09일ㅣ한국은행 긴축 기조 유지, 과연 국장엔 어떤 영향을 줄까?",
+   "published": "2026-12-09T06:44:20+00:00",
+   "url": "https://www.youtube.com/watch?v=aNhVSJATPvk",
+   "shorts": false,
+   "views": 112810,
+   "likes": 812,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 140544,
+   "multiple": 0.8
+  },
+  {
+   "id": "l9aAszvJYUo",
+   "title": "사장님 말려줄 사람 어디 없나 가만히 놔두다간 끊임없이 사업이 늘어나",
+   "published": "2026-12-09T03:00:28+00:00",
+   "url": "https://www.youtube.com/shorts/l9aAszvJYUo",
+   "shorts": true,
+   "views": 75703,
+   "likes": 645,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 148799.0,
+   "multiple": 0.5
+  },
   {
    "id": "Sg0VPa-cIi0",
    "title": "여어- 슈사장 식사 많이 잡쉈어?",
    "published": "2026-12-08T09:30:28+00:00",
    "url": "https://www.youtube.com/watch?v=Sg0VPa-cIi0",
    "shorts": false,
-   "views": 195872,
-   "likes": 1377,
-   "viewsGain": 5313,
+   "views": 256715,
+   "likes": 1642,
+   "viewsGain": 60843,
    "isNew": false,
-   "median": 168105.5,
-   "multiple": 1.2
+   "median": 140544,
+   "multiple": 1.8
   },
   {
    "id": "2SliOrhH3dg",
@@ -24,12 +63,12 @@
    "published": "2026-12-08T06:42:12+00:00",
    "url": "https://www.youtube.com/watch?v=2SliOrhH3dg",
    "shorts": false,
-   "views": 119896,
-   "likes": 711,
-   "viewsGain": 508,
+   "views": 124507,
+   "likes": 718,
+   "viewsGain": 4611,
    "isNew": false,
-   "median": 168105.5,
-   "multiple": 0.7
+   "median": 140544,
+   "multiple": 0.9
   },
   {
    "id": "Hsz08DQVLM8",
@@ -37,12 +76,12 @@
    "published": "2026-12-08T03:02:14+00:00",
    "url": "https://www.youtube.com/shorts/Hsz08DQVLM8",
    "shorts": true,
-   "views": 129910,
-   "likes": 723,
-   "viewsGain": 1275,
+   "views": 143755,
+   "likes": 782,
+   "viewsGain": 13845,
    "isNew": false,
-   "median": 151744,
-   "multiple": 0.9
+   "median": 148799.0,
+   "multiple": 1.0
   },
   {
    "id": "6ubzhbwv0gc",
@@ -50,12 +89,12 @@
    "published": "2026-12-07T12:01:54+00:00",
    "url": "https://www.youtube.com/watch?v=6ubzhbwv0gc",
    "shorts": false,
-   "views": 133884,
-   "likes": 730,
-   "viewsGain": -1157,
+   "views": 136990,
+   "likes": 738,
+   "viewsGain": 3106,
    "isNew": false,
-   "median": 168105.5,
-   "multiple": 0.8
+   "median": 140544,
+   "multiple": 1.0
   },
   {
    "id": "7UYHGVp2ELM",
@@ -63,12 +102,12 @@
    "published": "2026-12-07T03:00:05+00:00",
    "url": "https://www.youtube.com/shorts/7UYHGVp2ELM",
    "shorts": true,
-   "views": 128478,
-   "likes": 1044,
-   "viewsGain": 63,
+   "views": 134951,
+   "likes": 1091,
+   "viewsGain": 6473,
    "isNew": false,
-   "median": 151744,
-   "multiple": 0.8
+   "median": 148799.0,
+   "multiple": 0.9
   },
   {
    "id": "XvV_bU6kT3M",
@@ -76,12 +115,12 @@
    "published": "2026-12-05T09:00:31+00:00",
    "url": "https://www.youtube.com/watch?v=XvV_bU6kT3M",
    "shorts": false,
-   "views": 374803,
-   "likes": 3056,
-   "viewsGain": 393,
+   "views": 388330,
+   "likes": 3110,
+   "viewsGain": 13527,
    "isNew": false,
-   "median": 168105.5,
-   "multiple": 2.2
+   "median": 140544,
+   "multiple": 2.8
   },
   {
    "id": "UINICihUAnU",
@@ -89,12 +128,12 @@
    "published": "2026-12-05T08:00:28+00:00",
    "url": "https://www.youtube.com/shorts/UINICihUAnU",
    "shorts": true,
-   "views": 372626,
-   "likes": 3876,
-   "viewsGain": 1569,
+   "views": 403523,
+   "likes": 4174,
+   "viewsGain": 30897,
    "isNew": false,
-   "median": 151744,
-   "multiple": 2.5
+   "median": 148799.0,
+   "multiple": 2.7
   },
   {
    "id": "MxZF8QMDqB4",
@@ -102,12 +141,12 @@
    "published": "2026-12-04T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=MxZF8QMDqB4",
    "shorts": false,
-   "views": 413435,
-   "likes": 1625,
-   "viewsGain": 897,
+   "views": 432387,
+   "likes": 1664,
+   "viewsGain": 18952,
    "isNew": false,
-   "median": 168105.5,
-   "multiple": 2.5
+   "median": 140544,
+   "multiple": 3.1
   },
   {
    "id": "IslNjbjGlsY",
@@ -115,11 +154,11 @@
    "published": "2026-12-04T08:00:11+00:00",
    "url": "https://www.youtube.com/shorts/IslNjbjGlsY",
    "shorts": true,
-   "views": 176750,
-   "likes": 2810,
-   "viewsGain": 254,
+   "views": 182540,
+   "likes": 2876,
+   "viewsGain": 5790,
    "isNew": false,
-   "median": 151744,
+   "median": 148799.0,
    "multiple": 1.2
   },
   {
@@ -128,12 +167,12 @@
    "published": "2026-12-04T06:46:01+00:00",
    "url": "https://www.youtube.com/watch?v=wTEH0Xyk_WA",
    "shorts": false,
-   "views": 140339,
+   "views": 140544,
    "likes": 634,
-   "viewsGain": 0,
+   "viewsGain": 205,
    "isNew": false,
-   "median": 168105.5,
-   "multiple": 0.8
+   "median": 140544,
+   "multiple": 1.0
   },
   {
    "id": "qqWIFhiuDOg",
@@ -141,11 +180,11 @@
    "published": "2026-12-04T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/qqWIFhiuDOg",
    "shorts": true,
-   "views": 151744,
-   "likes": 1445,
-   "viewsGain": 130,
+   "views": 153843,
+   "likes": 1450,
+   "viewsGain": 2099,
    "isNew": false,
-   "median": 151744,
+   "median": 148799.0,
    "multiple": 1.0
   },
   {
@@ -154,74 +193,35 @@
    "published": "2026-12-03T09:00:06+00:00",
    "url": "https://www.youtube.com/watch?v=Vg6NdAUxZsc",
    "shorts": false,
-   "views": 221109,
-   "likes": 1375,
-   "viewsGain": 169,
+   "views": 226184,
+   "likes": 1391,
+   "viewsGain": 5075,
    "isNew": false,
-   "median": 168105.5,
-   "multiple": 1.3
-  },
-  {
-   "id": "XAiMk9R4DGg",
-   "title": "(다소 의역) \"두에빌 안 사\"",
-   "published": "2026-12-03T08:00:14+00:00",
-   "url": "https://www.youtube.com/shorts/XAiMk9R4DGg",
-   "shorts": true,
-   "views": 156701,
-   "likes": 952,
-   "viewsGain": 229,
-   "isNew": false,
-   "median": 151744,
-   "multiple": 1.0
-  },
-  {
-   "id": "eVfRVX3r21o",
-   "title": "🔴 LIVE [슈카의 시황방송] 12월03일ㅣ국장 드디어 올라가는거니?",
-   "published": "2026-12-03T05:34:57+00:00",
-   "url": "https://www.youtube.com/watch?v=eVfRVX3r21o",
-   "shorts": false,
-   "views": 132762,
-   "likes": 887,
-   "viewsGain": 4,
-   "isNew": false,
-   "median": 168105.5,
-   "multiple": 0.8
-  },
-  {
-   "id": "QhXK7ZB0XQE",
-   "title": "어이 아모데이씨 벽돌이나 날라",
-   "published": "2026-12-03T03:00:04+00:00",
-   "url": "https://www.youtube.com/shorts/QhXK7ZB0XQE",
-   "shorts": true,
-   "views": 52166,
-   "likes": 446,
-   "viewsGain": 0,
-   "isNew": false,
-   "median": 151744,
-   "multiple": 0.3
+   "median": 140544,
+   "multiple": 1.6
   }
  ],
  "viral": [
   {
-   "title": "니니 찐친 등장",
-   "url": "https://www.youtube.com/shorts/UINICihUAnU",
-   "views": 372626,
-   "multiple": 2.5,
-   "shorts": true
-  },
-  {
    "title": "주식 고점일 때 난 이런 선택을 해버려",
    "url": "https://www.youtube.com/watch?v=MxZF8QMDqB4",
-   "views": 413435,
-   "multiple": 2.5,
+   "views": 432387,
+   "multiple": 3.1,
    "shorts": false
   },
   {
    "title": "니니 청문회",
    "url": "https://www.youtube.com/watch?v=XvV_bU6kT3M",
-   "views": 374803,
-   "multiple": 2.2,
+   "views": 388330,
+   "multiple": 2.8,
    "shorts": false
+  },
+  {
+   "title": "니니 찐친 등장",
+   "url": "https://www.youtube.com/shorts/UINICihUAnU",
+   "views": 403523,
+   "multiple": 2.7,
+   "shorts": true
   }
  ]
 }

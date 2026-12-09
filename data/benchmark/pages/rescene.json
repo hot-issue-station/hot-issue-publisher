@@ -1,66 +1,76 @@
 {
  "name": "RESCENE 공식",
  "channel": "https://www.youtube.com/@RESCENE_official",
- "checkedAt": "2026-12-09T16:27+09:00",
+ "checkedAt": "2026-12-10T03:45+09:00",
  "subscribers": "147만",
  "videos": [
   {
-   "id": "cX3eRXa0hlU",
-   "title": "잡아먹을지도 몰라요 @plave_official",
-   "views": 18000,
-   "viewsText": "조회수 1.8만회",
+   "id": "A70Yepo5zik",
+   "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #TAEHYUN 선배님@TXT_bighit",
+   "views": 120000,
+   "viewsText": "조회수 12만회",
    "published": "",
    "kind": "short"
+  },
+  {
+   "id": "cX3eRXa0hlU",
+   "title": "잡아먹을지도 몰라요 @plave_official",
+   "views": 210000,
+   "viewsText": "조회수 21만회",
+   "published": "",
+   "kind": "short",
+   "gain": 192000
   },
   {
    "id": "3A3PWhhcskQ",
    "title": "#채령 선배님에게 빠져들지 Do you? @ITZY",
-   "views": 61000,
-   "viewsText": "조회수 6.1만회",
+   "views": 420000,
+   "viewsText": "조회수 42만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 359000
   },
   {
    "id": "KDNx-drjXfs",
    "title": "천송이가 랩을 한다 쏭쏭쏭",
-   "views": 690000,
-   "viewsText": "조회수 69만회",
+   "views": 800000,
+   "viewsText": "조회수 80만회",
    "published": "",
    "kind": "short",
-   "gain": 140000
+   "gain": 110000
   },
   {
    "id": "Kf0VZlp7Mg4",
    "title": "같이 한번 해볼래",
-   "views": 310000,
-   "viewsText": "조회수 31만회",
+   "views": 350000,
+   "viewsText": "조회수 35만회",
    "published": "",
    "kind": "short",
-   "gain": 50000
+   "gain": 40000
   },
   {
    "id": "7fEpAXQTJQU",
    "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ 나니와단시 선배님@naniwadanshi",
-   "views": 91000,
-   "viewsText": "조회수 9.1만회",
+   "views": 100000,
+   "viewsText": "조회수 10만회",
    "published": "",
    "kind": "short",
-   "gain": 8000
+   "gain": 9000
   },
   {
    "id": "G8KE4M_4K1Q",
    "title": "다 죽자 등장",
-   "views": 1670000,
-   "viewsText": "조회수 167만회",
+   "views": 1740000,
+   "viewsText": "조회수 174만회",
    "published": "",
    "kind": "short",
-   "gain": 60000
+   "gain": 70000
   },
   {
    "id": "4dwVI_fg3AM",
    "title": "고양이 귀여워하는 중",
-   "views": 300000,
-   "viewsText": "조회수 30만회",
+   "views": 310000,
+   "viewsText": "조회수 31만회",
    "published": "",
    "kind": "short",
    "gain": 10000
@@ -68,47 +78,47 @@
   {
    "id": "hwnNIMlVd7M",
    "title": "2026 AAA 🏆🖤",
-   "views": 1070000,
-   "viewsText": "조회수 107만회",
+   "views": 1100000,
+   "viewsText": "조회수 110만회",
+   "published": "",
+   "kind": "short",
+   "gain": 30000
+  },
+  {
+   "id": "YocR9Jw20n8",
+   "title": "나만 믿어",
+   "views": 270000,
+   "viewsText": "조회수 27만회",
    "published": "",
    "kind": "short",
    "gain": 10000
   },
   {
-   "id": "YocR9Jw20n8",
-   "title": "나만 믿어",
-   "views": 260000,
-   "viewsText": "조회수 26만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
    "id": "4Ldam_klmr0",
    "title": "냠냠",
-   "views": 330000,
-   "viewsText": "조회수 33만회",
+   "views": 340000,
+   "viewsText": "조회수 34만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "bwwaV0vdYKs",
    "title": "🩶🫶🩶",
-   "views": 410000,
-   "viewsText": "조회수 41만회",
+   "views": 420000,
+   "viewsText": "조회수 42만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "1q7Z_Y1x8hs",
    "title": "😉🫦",
-   "views": 460000,
-   "viewsText": "조회수 46만회",
+   "views": 470000,
+   "viewsText": "조회수 47만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "Yk6qAZnJjMk",
@@ -126,25 +136,25 @@
    "viewsText": "조회수 102만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 0
   },
   {
    "id": "N7hYj8c8XiU",
    "title": "06즈 둘이 ✌️",
-   "views": 570000,
-   "viewsText": "조회수 57만회",
+   "views": 580000,
+   "viewsText": "조회수 58만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "C3CS5PcpJgE",
    "title": "#엄지 선배님에게 빠져들지 Do you? @EHSBUJ.official",
-   "views": 640000,
-   "viewsText": "조회수 64만회",
+   "views": 650000,
+   "viewsText": "조회수 65만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "r7_e9D30BNI",
@@ -158,29 +168,29 @@
   {
    "id": "VDIGT03SjV4",
    "title": "🤍",
-   "views": 1840000,
-   "viewsText": "조회수 184만회",
+   "views": 1890000,
+   "viewsText": "조회수 189만회",
+   "published": "",
+   "kind": "short",
+   "gain": 50000
+  },
+  {
+   "id": "rBzWnqIa4pg",
+   "title": "I LOVE YOU 🎶💓",
+   "views": 620000,
+   "viewsText": "조회수 62만회",
    "published": "",
    "kind": "short",
    "gain": 10000
   },
   {
-   "id": "rBzWnqIa4pg",
-   "title": "I LOVE YOU 🎶💓",
-   "views": 610000,
-   "viewsText": "조회수 61만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
    "id": "AmmKvOae4CE",
    "title": "#LEO, #ANXIN 님에게 빠져들지 Do you? @ALD1.official",
-   "views": 380000,
-   "viewsText": "조회수 38만회",
+   "views": 390000,
+   "viewsText": "조회수 39만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "H2imHSvYzbQ",
@@ -194,11 +204,11 @@
   {
    "id": "J2Z4ygM0naI",
    "title": "#바다 님에게 빠져들지 Do you? @Bada_bebe",
-   "views": 1870000,
-   "viewsText": "조회수 187만회",
+   "views": 1890000,
+   "viewsText": "조회수 189만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 20000
   },
   {
    "id": "TUYyp3RMPGA",
@@ -212,11 +222,11 @@
   {
    "id": "UbWJPh1gEz0",
    "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #산 선배님@ATEEZofficial",
-   "views": 1420000,
-   "viewsText": "조회수 142만회",
+   "views": 1440000,
+   "viewsText": "조회수 144만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 20000
   },
   {
    "id": "LmQgbEkJe_g",
@@ -257,11 +267,11 @@
   {
    "id": "Zjl9BmhdEfE",
    "title": "#루이 #하루 님에게 빠져들지 Do you? @XLOV_official",
-   "views": 1280000,
-   "viewsText": "조회수 128만회",
+   "views": 1290000,
+   "viewsText": "조회수 129만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "qdksE7qutqg",
@@ -275,20 +285,20 @@
   {
    "id": "w9WpX-ZCG4I",
    "title": "#우영 선배님에게 빠져들지 Do you? @ATEEZofficial",
-   "views": 1820000,
-   "viewsText": "조회수 182만회",
+   "views": 1840000,
+   "viewsText": "조회수 184만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 20000
   },
   {
    "id": "9ZncqjlOTZY",
    "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #혜연 선배님",
-   "views": 940000,
-   "viewsText": "조회수 94만회",
+   "views": 950000,
+   "viewsText": "조회수 95만회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 10000
   },
   {
    "id": "wT-7We1qmaQ",
@@ -329,11 +339,11 @@
   {
    "id": "WVYtWUGGZBU",
    "title": "베스트프렌드 이름 대기 🤭💗",
-   "views": 3220000,
-   "viewsText": "조회수 322만회",
+   "views": 3270000,
+   "viewsText": "조회수 327만회",
    "published": "",
    "kind": "short",
-   "gain": 10000
+   "gain": 50000
   },
   {
    "id": "mHGsC6tFG_4",
@@ -347,20 +357,11 @@
   {
    "id": "kJaEoI-5nfE",
    "title": "👯‍♀️",
-   "views": 280000,
-   "viewsText": "조회수 28만회",
+   "views": 290000,
+   "viewsText": "조회수 29만회",
    "published": "",
    "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "aKGrpYghEY4",
-   "title": "❤️💙🤍✨",
-   "views": 240000,
-   "viewsText": "조회수 24만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
+   "gain": 10000
   }
  ]
 }

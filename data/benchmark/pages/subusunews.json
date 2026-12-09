@@ -1,41 +1,81 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-09T16:27+09:00",
+ "checkedAt": "2026-12-10T03:45+09:00",
  "subscribers": "145만",
  "videos": [
   {
+   "id": "1P1Z-M8ZysU",
+   "title": "동양인 여자아이 얼굴에 주먹 날리고 미소 지은 흑인 남성 #폭행 #shorts #스브스뉴스",
+   "views": 2200,
+   "viewsText": "조회수 2.2천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "Qftoz1FuUgE",
+   "title": "“나 13살 촉법인데?ㅎ” 이젠 안 통할까 #촉법소년 #shorts #스브스뉴스",
+   "views": 2200,
+   "viewsText": "조회수 2.2천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "7K0Ba6MBwWA",
+   "title": "티비 보면서 아는 척하는 아빠의 진짜 속마음",
+   "views": 2100,
+   "viewsText": "조회수 2.1천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "ErWd6bd7Lrc",
+   "title": "첫째한테 맞고 자란 둘째 특",
+   "views": 7800,
+   "viewsText": "조회수 7.8천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "2rqoEjarQWI",
+   "title": "부모님은 먹는 것만 봐도 배부른 거 아니야?",
+   "views": 2300,
+   "viewsText": "조회수 2.3천회",
+   "published": "",
+   "kind": "short"
+  },
+  {
    "id": "hB3AAmcm9UE",
    "title": "미국에서 유행 중이라는 한국의 '이것' #군고구마 #shorts #스브스뉴스",
-   "views": 4900,
-   "viewsText": "조회수 4.9천회",
+   "views": 6100,
+   "viewsText": "조회수 6.1천회",
    "published": "",
    "kind": "short",
-   "gain": 1500
+   "gain": 1200
   },
   {
    "id": "w_pCPbkONmE",
    "title": "생각보다 흔하게 보인다는 2030 실신 사례 #미주신경성실신 #shorts #스브스뉴스",
-   "views": 5000,
-   "viewsText": "조회수 5천회",
+   "views": 5600,
+   "viewsText": "조회수 5.6천회",
    "published": "",
    "kind": "short",
-   "gain": 700
+   "gain": 600
   },
   {
    "id": "P3U6sOwS6DE",
    "title": "요즘 MZ들은 다 입는 패딩계 1황의 정체 #스파오 #shorts #스브스뉴스",
-   "views": 4000,
-   "viewsText": "조회수 4천회",
+   "views": 4400,
+   "viewsText": "조회수 4.4천회",
    "published": "",
    "kind": "short",
-   "gain": 700
+   "gain": 400
   },
   {
    "id": "7_NzfXLMzAU",
    "title": "원장도 모른 채 환자에게 투여된 주사액 속 '이것' #의원 #shorts #스브스뉴스",
-   "views": 4300,
-   "viewsText": "조회수 4.3천회",
+   "views": 4400,
+   "viewsText": "조회수 4.4천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -43,17 +83,17 @@
   {
    "id": "2xpyRrqGmRs",
    "title": "콜라보 상품만 천만 장 넘게 판 스파오 근황 #스파오콜라보 #shorts #스브스뉴스",
-   "views": 4500,
-   "viewsText": "조회수 4.5천회",
+   "views": 4600,
+   "viewsText": "조회수 4.6천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "6SPJSUR_SKA",
    "title": "2026 아시안게임이 쏘아 올린 작은 공? #병역특례 #shorts #스브스뉴스",
-   "views": 8500,
-   "viewsText": "조회수 8.5천회",
+   "views": 8700,
+   "viewsText": "조회수 8.7천회",
    "published": "",
    "kind": "short",
    "gain": 200
@@ -61,8 +101,8 @@
   {
    "id": "D9dqrNPBCRY",
    "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 1800,
-   "viewsText": "조회수 1.8천회",
+   "views": 1900,
+   "viewsText": "조회수 1.9천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -70,8 +110,8 @@
   {
    "id": "lrJ0oRwUYR8",
    "title": "마이크로 매니징? 그러니까 당신이 상사고 내가 부하지",
-   "views": 7000,
-   "viewsText": "조회수 7천회",
+   "views": 7100,
+   "viewsText": "조회수 7.1천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -88,8 +128,8 @@
   {
    "id": "rArRRV4OX3k",
    "title": "육아휴직 쓰기 힘든 이유",
-   "views": 9400,
-   "viewsText": "조회수 9.4천회",
+   "views": 9500,
+   "viewsText": "조회수 9.5천회",
    "published": "",
    "kind": "short",
    "gain": 100
@@ -115,11 +155,11 @@
   {
    "id": "-YNroJc8apw",
    "title": "직장에서는 그냥 다들 조용히 하세요 #스브스뉴스",
-   "views": 7100,
-   "viewsText": "조회수 7.1천회",
+   "views": 7200,
+   "viewsText": "조회수 7.2천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "j0gAJUvTvoI",
@@ -178,20 +218,20 @@
   {
    "id": "5LjLWS1JN1I",
    "title": "새해마다 감사 인사 쏟아진다는 이 기업의 정체 #shorts / 스브스뉴스",
-   "views": 3600,
-   "viewsText": "조회수 3.6천회",
+   "views": 3700,
+   "viewsText": "조회수 3.7천회",
    "published": "",
    "kind": "short",
-   "gain": -100
+   "gain": 100
   },
   {
    "id": "G1DK5odbU_A",
    "title": "사주로 팀 짜는 회사 어떰?",
-   "views": 3600,
-   "viewsText": "조회수 3.6천회",
+   "views": 3700,
+   "viewsText": "조회수 3.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "s0AXLKbhyGs",
@@ -214,11 +254,11 @@
   {
    "id": "fhUUXHFUiWQ",
    "title": "내부 직원들 폭로 줄줄이 터지고 있다는 DL그룹 갑질 의혹 근황 #폭로 #shorts #스브스뉴스",
-   "views": 9000,
-   "viewsText": "조회수 9천회",
+   "views": 9100,
+   "viewsText": "조회수 9.1천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "e9X3JRT0US8",
@@ -313,56 +353,11 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 9700,
-   "viewsText": "조회수 9.7천회",
+   "views": 9800,
+   "viewsText": "조회수 9.8천회",
    "published": "",
    "kind": "short",
    "gain": 100
-  },
-  {
-   "id": "2GaJDek5jp0",
-   "title": "Z세대가 술 안 마시는 진짜 이유",
-   "views": 320000,
-   "viewsText": "조회수 32만회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "vGobpdPJ7rc",
-   "title": "너 그때 전 남친한테 연락 온 거 어떻게 됐어?",
-   "views": 2400,
-   "viewsText": "조회수 2.4천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "EZu61uKmqc0",
-   "title": "한 입만 마셔봐 제발~ 안 마신다고 했잖아!",
-   "views": 3600,
-   "viewsText": "조회수 3.6천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "j3LgR6hsgPk",
-   "title": "병권 씨 7만 원 보내셨죠",
-   "views": 3000,
-   "viewsText": "조회수 3천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
-  },
-  {
-   "id": "H0oMRvG24ME",
-   "title": "꼰대 vs 조언",
-   "views": 2000,
-   "viewsText": "조회수 2천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
   }
  ]
 }

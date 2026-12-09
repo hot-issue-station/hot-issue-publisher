@@ -1,16 +1,17 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2026-12-09T16:27+09:00",
+ "checkedAt": "2026-12-10T03:45+09:00",
  "subscribers": "239만",
  "videos": [
   {
    "id": "L8M3NmXCEBM",
    "title": "곰탕과 설렁탕의 차이 #shorts",
-   "views": 15000,
-   "viewsText": "조회수 1.5만회",
+   "views": 35000,
+   "viewsText": "조회수 3.5만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 20000
   },
   {
    "id": "2O_Y-twcLjY",
@@ -91,7 +92,7 @@
    "viewsText": "조회수 6.2천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": 0
   },
   {
    "id": "pC8PrVAycNI",
