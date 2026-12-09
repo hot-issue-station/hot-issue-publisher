@@ -1,56 +1,78 @@
 {
  "name": "RESCENE 공식",
  "channel": "https://www.youtube.com/@RESCENE_official",
- "checkedAt": "2026-12-09T08:45+09:00",
+ "checkedAt": "2026-12-09T16:27+09:00",
  "subscribers": "147만",
  "videos": [
   {
-   "id": "KDNx-drjXfs",
-   "title": "천송이가 랩을 한다 쏭쏭쏭",
-   "views": 550000,
-   "viewsText": "조회수 55만회",
+   "id": "cX3eRXa0hlU",
+   "title": "잡아먹을지도 몰라요 @plave_official",
+   "views": 18000,
+   "viewsText": "조회수 1.8만회",
    "published": "",
    "kind": "short"
+  },
+  {
+   "id": "3A3PWhhcskQ",
+   "title": "#채령 선배님에게 빠져들지 Do you? @ITZY",
+   "views": 61000,
+   "viewsText": "조회수 6.1만회",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "KDNx-drjXfs",
+   "title": "천송이가 랩을 한다 쏭쏭쏭",
+   "views": 690000,
+   "viewsText": "조회수 69만회",
+   "published": "",
+   "kind": "short",
+   "gain": 140000
   },
   {
    "id": "Kf0VZlp7Mg4",
    "title": "같이 한번 해볼래",
-   "views": 260000,
-   "viewsText": "조회수 26만회",
+   "views": 310000,
+   "viewsText": "조회수 31만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 50000
   },
   {
    "id": "7fEpAXQTJQU",
    "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ 나니와단시 선배님@naniwadanshi",
-   "views": 83000,
-   "viewsText": "조회수 8.3만회",
+   "views": 91000,
+   "viewsText": "조회수 9.1만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 8000
   },
   {
    "id": "G8KE4M_4K1Q",
    "title": "다 죽자 등장",
-   "views": 1610000,
-   "viewsText": "조회수 161만회",
+   "views": 1670000,
+   "viewsText": "조회수 167만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 60000
   },
   {
    "id": "4dwVI_fg3AM",
    "title": "고양이 귀여워하는 중",
-   "views": 290000,
-   "viewsText": "조회수 29만회",
+   "views": 300000,
+   "viewsText": "조회수 30만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "hwnNIMlVd7M",
    "title": "2026 AAA 🏆🖤",
-   "views": 1060000,
-   "viewsText": "조회수 106만회",
+   "views": 1070000,
+   "viewsText": "조회수 107만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "YocR9Jw20n8",
@@ -58,7 +80,8 @@
    "views": 260000,
    "viewsText": "조회수 26만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "4Ldam_klmr0",
@@ -66,7 +89,8 @@
    "views": 330000,
    "viewsText": "조회수 33만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "bwwaV0vdYKs",
@@ -74,7 +98,8 @@
    "views": 410000,
    "viewsText": "조회수 41만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "1q7Z_Y1x8hs",
@@ -82,7 +107,8 @@
    "views": 460000,
    "viewsText": "조회수 46만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "Yk6qAZnJjMk",
@@ -90,15 +116,17 @@
    "views": 590000,
    "viewsText": "조회수 59만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "ckEm_y-72ew",
    "title": "10대 마지막 생일 🎂💜",
-   "views": 1010000,
-   "viewsText": "조회수 101만회",
+   "views": 1020000,
+   "viewsText": "조회수 102만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "N7hYj8c8XiU",
@@ -106,7 +134,8 @@
    "views": 570000,
    "viewsText": "조회수 57만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "C3CS5PcpJgE",
@@ -114,7 +143,8 @@
    "views": 640000,
    "viewsText": "조회수 64만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "r7_e9D30BNI",
@@ -122,15 +152,17 @@
    "views": 580000,
    "viewsText": "조회수 58만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "VDIGT03SjV4",
    "title": "🤍",
-   "views": 1830000,
-   "viewsText": "조회수 183만회",
+   "views": 1840000,
+   "viewsText": "조회수 184만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "rBzWnqIa4pg",
@@ -138,7 +170,8 @@
    "views": 610000,
    "viewsText": "조회수 61만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "AmmKvOae4CE",
@@ -146,7 +179,8 @@
    "views": 380000,
    "viewsText": "조회수 38만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "H2imHSvYzbQ",
@@ -154,7 +188,8 @@
    "views": 940000,
    "viewsText": "조회수 94만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "J2Z4ygM0naI",
@@ -162,7 +197,8 @@
    "views": 1870000,
    "viewsText": "조회수 187만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "TUYyp3RMPGA",
@@ -170,15 +206,17 @@
    "views": 33360000,
    "viewsText": "조회수 3336만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "UbWJPh1gEz0",
    "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #산 선배님@ATEEZofficial",
-   "views": 1410000,
-   "viewsText": "조회수 141만회",
+   "views": 1420000,
+   "viewsText": "조회수 142만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "LmQgbEkJe_g",
@@ -186,7 +224,8 @@
    "views": 650000,
    "viewsText": "조회수 65만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "FwgX5NirbZc",
@@ -194,7 +233,8 @@
    "views": 300000,
    "viewsText": "조회수 30만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "cN0Rm_p0Lcs",
@@ -202,7 +242,8 @@
    "views": 570000,
    "viewsText": "조회수 57만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "DNup-qPMO58",
@@ -210,7 +251,8 @@
    "views": 750000,
    "viewsText": "조회수 75만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "Zjl9BmhdEfE",
@@ -218,7 +260,8 @@
    "views": 1280000,
    "viewsText": "조회수 128만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "qdksE7qutqg",
@@ -226,7 +269,8 @@
    "views": 350000,
    "viewsText": "조회수 35만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "w9WpX-ZCG4I",
@@ -234,7 +278,8 @@
    "views": 1820000,
    "viewsText": "조회수 182만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "9ZncqjlOTZY",
@@ -242,7 +287,8 @@
    "views": 940000,
    "viewsText": "조회수 94만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "wT-7We1qmaQ",
@@ -250,7 +296,8 @@
    "views": 320000,
    "viewsText": "조회수 32만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "vIP7mUzD-wU",
@@ -258,7 +305,8 @@
    "views": 310000,
    "viewsText": "조회수 31만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "SHkvZbsZiN8",
@@ -266,7 +314,8 @@
    "views": 400000,
    "viewsText": "조회수 40만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "1BtPuLvMxz4",
@@ -274,15 +323,17 @@
    "views": 910000,
    "viewsText": "조회수 91만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "WVYtWUGGZBU",
    "title": "베스트프렌드 이름 대기 🤭💗",
-   "views": 3210000,
-   "viewsText": "조회수 321만회",
+   "views": 3220000,
+   "viewsText": "조회수 322만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 10000
   },
   {
    "id": "mHGsC6tFG_4",
@@ -290,7 +341,8 @@
    "views": 240000,
    "viewsText": "조회수 24만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "kJaEoI-5nfE",
@@ -298,7 +350,8 @@
    "views": 280000,
    "viewsText": "조회수 28만회",
    "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   },
   {
    "id": "aKGrpYghEY4",
@@ -306,23 +359,8 @@
    "views": 240000,
    "viewsText": "조회수 24만회",
    "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "WgFMNPr9-C4",
-   "title": "빠져들지 Do you?",
-   "views": 2310000,
-   "viewsText": "조회수 231만회",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "R6FaDmyBCK8",
-   "title": "나를 부르는 echo🔊 ꒰ 𝐖𝐢𝐭𝐡 ꒱ #한유진 님@AND2BLE",
-   "views": 320000,
-   "viewsText": "조회수 32만회",
-   "published": "",
-   "kind": "short"
+   "kind": "short",
+   "gain": 0
   }
  ]
 }

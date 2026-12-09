@@ -1,44 +1,44 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-09T08:45+09:00",
+ "checkedAt": "2026-12-09T16:27+09:00",
  "subscribers": "145만",
  "videos": [
   {
    "id": "hB3AAmcm9UE",
    "title": "미국에서 유행 중이라는 한국의 '이것' #군고구마 #shorts #스브스뉴스",
-   "views": 3400,
-   "viewsText": "조회수 3.4천회",
+   "views": 4900,
+   "viewsText": "조회수 4.9천회",
    "published": "",
    "kind": "short",
-   "gain": 300
+   "gain": 1500
   },
   {
    "id": "w_pCPbkONmE",
    "title": "생각보다 흔하게 보인다는 2030 실신 사례 #미주신경성실신 #shorts #스브스뉴스",
+   "views": 5000,
+   "viewsText": "조회수 5천회",
+   "published": "",
+   "kind": "short",
+   "gain": 700
+  },
+  {
+   "id": "P3U6sOwS6DE",
+   "title": "요즘 MZ들은 다 입는 패딩계 1황의 정체 #스파오 #shorts #스브스뉴스",
+   "views": 4000,
+   "viewsText": "조회수 4천회",
+   "published": "",
+   "kind": "short",
+   "gain": 700
+  },
+  {
+   "id": "7_NzfXLMzAU",
+   "title": "원장도 모른 채 환자에게 투여된 주사액 속 '이것' #의원 #shorts #스브스뉴스",
    "views": 4300,
    "viewsText": "조회수 4.3천회",
    "published": "",
    "kind": "short",
    "gain": 100
-  },
-  {
-   "id": "P3U6sOwS6DE",
-   "title": "요즘 MZ들은 다 입는 패딩계 1황의 정체 #스파오 #shorts #스브스뉴스",
-   "views": 3300,
-   "viewsText": "조회수 3.3천회",
-   "published": "",
-   "kind": "short",
-   "gain": 100
-  },
-  {
-   "id": "7_NzfXLMzAU",
-   "title": "원장도 모른 채 환자에게 투여된 주사액 속 '이것' #의원 #shorts #스브스뉴스",
-   "views": 4200,
-   "viewsText": "조회수 4.2천회",
-   "published": "",
-   "kind": "short",
-   "gain": 0
   },
   {
    "id": "2xpyRrqGmRs",
@@ -52,29 +52,29 @@
   {
    "id": "6SPJSUR_SKA",
    "title": "2026 아시안게임이 쏘아 올린 작은 공? #병역특례 #shorts #스브스뉴스",
-   "views": 8300,
-   "viewsText": "조회수 8.3천회",
+   "views": 8500,
+   "viewsText": "조회수 8.5천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 200
   },
   {
    "id": "D9dqrNPBCRY",
    "title": "빨리빨리의 나라 한국, 최근 이거로 세계 최정상 찍었다고? #shorts /스브스뉴스",
-   "views": 1700,
-   "viewsText": "조회수 1.7천회",
+   "views": 1800,
+   "viewsText": "조회수 1.8천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "lrJ0oRwUYR8",
    "title": "마이크로 매니징? 그러니까 당신이 상사고 내가 부하지",
-   "views": 6900,
-   "viewsText": "조회수 6.9천회",
+   "views": 7000,
+   "viewsText": "조회수 7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "8t3aVNT_GXw",
@@ -88,11 +88,11 @@
   {
    "id": "rArRRV4OX3k",
    "title": "육아휴직 쓰기 힘든 이유",
-   "views": 9300,
-   "viewsText": "조회수 9.3천회",
+   "views": 9400,
+   "viewsText": "조회수 9.4천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "Ej3ASbl808M",
@@ -178,11 +178,11 @@
   {
    "id": "5LjLWS1JN1I",
    "title": "새해마다 감사 인사 쏟아진다는 이 기업의 정체 #shorts / 스브스뉴스",
-   "views": 3700,
-   "viewsText": "조회수 3.7천회",
+   "views": 3600,
+   "viewsText": "조회수 3.6천회",
    "published": "",
    "kind": "short",
-   "gain": 100
+   "gain": -100
   },
   {
    "id": "G1DK5odbU_A",
@@ -313,11 +313,11 @@
   {
    "id": "lTzJNu5qVzo",
    "title": "해외 OTT 강자들 사이 한국 OTT의 영리한 생존법 #티빙 #웨이브 #스브스뉴스",
-   "views": 9600,
-   "viewsText": "조회수 9.6천회",
+   "views": 9700,
+   "viewsText": "조회수 9.7천회",
    "published": "",
    "kind": "short",
-   "gain": 0
+   "gain": 100
   },
   {
    "id": "2GaJDek5jp0",
