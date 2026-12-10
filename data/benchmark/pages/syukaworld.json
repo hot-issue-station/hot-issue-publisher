@@ -1,9 +1,17 @@
 {
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
- "checkedAt": "2026-12-10T20:02+09:00",
+ "checkedAt": "2026-12-11T05:40+09:00",
  "subscribers": "375만",
  "videos": [
+  {
+   "id": "tX2guu7odzA",
+   "title": "삼성전자 248만주 발견",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "cTzSq-nwixM",
    "title": "이삭토스트 화제로 인해 관련주 등장?",
@@ -311,14 +319,6 @@
   {
    "id": "RciVevkUhXc",
    "title": "저는 물리지 않았습니다.",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "KW_b_oO43E8",
-   "title": "주식 차트 볼 때 착각하면 안되는 것",
    "views": null,
    "viewsText": "",
    "published": "",

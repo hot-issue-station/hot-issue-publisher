@@ -1,9 +1,17 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-10T20:02+09:00",
+ "checkedAt": "2026-12-11T05:40+09:00",
  "subscribers": "544만",
  "videos": [
+  {
+   "id": "nPXQrSzESaQ",
+   "title": "김치 싸대기를 낋여오거라 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "mlbZrgBvCI4",
    "title": "직원들한텐 희생 강요하더니 #shorts / YTN",
@@ -311,14 +319,6 @@
   {
    "id": "PqCGO7llr7o",
    "title": "아직 시작도 아니다 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "S21blbgfoWE",
-   "title": "내일 연차 낼까...? #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",
