@@ -3,20 +3,46 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-10T12:35+09:00",
+ "checkedAt": "2026-12-10T20:02+09:00",
  "videos": [
+  {
+   "id": "LqkjeddwtMQ",
+   "title": "AI 번역에 ‘가짜 번역가’까지… 결국 공개 사과한 출판사 / 14F",
+   "published": "2026-12-10T09:50:37+00:00",
+   "url": "https://www.youtube.com/watch?v=LqkjeddwtMQ",
+   "shorts": false,
+   "views": 1557,
+   "likes": 76,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 83939,
+   "multiple": 0.0
+  },
+  {
+   "id": "T1RZQmjKL44",
+   "title": "유럽 감성 크리스마스 마켓을 실내에서! 2천 평 규모 역대급 빈티지 셀러 총출동 | 선발대 / 14F",
+   "published": "2026-12-10T09:00:19+00:00",
+   "url": "https://www.youtube.com/watch?v=T1RZQmjKL44",
+   "shorts": false,
+   "views": 2366,
+   "likes": 73,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 83939,
+   "multiple": 0.0
+  },
   {
    "id": "Hha9eZ4D64E",
    "title": "고대부터 시작된 식인의 이유 #shorts",
    "published": "2026-12-09T23:00:25+00:00",
    "url": "https://www.youtube.com/shorts/Hha9eZ4D64E",
    "shorts": true,
-   "views": 2383,
-   "likes": 42,
-   "viewsGain": 1512,
+   "views": 5505,
+   "likes": 66,
+   "viewsGain": 3122,
    "isNew": false,
-   "median": 14384.5,
-   "multiple": 0.2
+   "median": 14400.5,
+   "multiple": 0.4
   },
   {
    "id": "RjXVD9AWjpI",
@@ -24,11 +50,11 @@
    "published": "2026-12-09T09:00:50+00:00",
    "url": "https://www.youtube.com/watch?v=RjXVD9AWjpI",
    "shorts": false,
-   "views": 21785,
-   "likes": 108,
-   "viewsGain": 1613,
+   "views": 24550,
+   "likes": 121,
+   "viewsGain": 2765,
    "isNew": false,
-   "median": 82703,
+   "median": 83939,
    "multiple": 0.3
   },
   {
@@ -37,12 +63,12 @@
    "published": "2026-12-09T08:30:08+00:00",
    "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
    "shorts": false,
-   "views": 229208,
-   "likes": 891,
-   "viewsGain": 30522,
+   "views": 289184,
+   "likes": 1103,
+   "viewsGain": 59976,
    "isNew": false,
-   "median": 82703,
-   "multiple": 2.8
+   "median": 83939,
+   "multiple": 3.4
   },
   {
    "id": "L8M3NmXCEBM",
@@ -50,12 +76,12 @@
    "published": "2026-12-09T03:00:37+00:00",
    "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
    "shorts": true,
-   "views": 38199,
+   "views": 39733,
    "likes": 147,
-   "viewsGain": 1185,
+   "viewsGain": 1534,
    "isNew": false,
-   "median": 14384.5,
-   "multiple": 2.7
+   "median": 14400.5,
+   "multiple": 2.8
   },
   {
    "id": "pqf71c_8Jjw",
@@ -63,11 +89,11 @@
    "published": "2026-12-08T10:09:32+00:00",
    "url": "https://www.youtube.com/watch?v=pqf71c_8Jjw",
    "shorts": false,
-   "views": 81139,
-   "likes": 343,
-   "viewsGain": 1300,
+   "views": 83939,
+   "likes": 350,
+   "viewsGain": 2800,
    "isNew": false,
-   "median": 82703,
+   "median": 83939,
    "multiple": 1.0
   },
   {
@@ -76,11 +102,11 @@
    "published": "2026-12-08T08:30:30+00:00",
    "url": "https://www.youtube.com/watch?v=BaZttnC11cs",
    "shorts": false,
-   "views": 148997,
-   "likes": 729,
-   "viewsGain": 2502,
+   "views": 154718,
+   "likes": 745,
+   "viewsGain": 5721,
    "isNew": false,
-   "median": 82703,
+   "median": 83939,
    "multiple": 1.8
   },
   {
@@ -89,11 +115,11 @@
    "published": "2026-12-07T09:02:55+00:00",
    "url": "https://www.youtube.com/watch?v=7RZnY7OruG0",
    "shorts": false,
-   "views": 82703,
-   "likes": 578,
-   "viewsGain": 562,
+   "views": 84087,
+   "likes": 587,
+   "viewsGain": 1384,
    "isNew": false,
-   "median": 82703,
+   "median": 83939,
    "multiple": 1.0
   },
   {
@@ -102,11 +128,11 @@
    "published": "2026-12-04T23:00:15+00:00",
    "url": "https://www.youtube.com/shorts/2O_Y-twcLjY",
    "shorts": true,
-   "views": 23884,
+   "views": 23925,
    "likes": 254,
-   "viewsGain": 37,
+   "viewsGain": 41,
    "isNew": false,
-   "median": 14384.5,
+   "median": 14400.5,
    "multiple": 1.7
   },
   {
@@ -115,11 +141,11 @@
    "published": "2026-12-04T10:01:52+00:00",
    "url": "https://www.youtube.com/watch?v=LaX9O7-RjdI",
    "shorts": false,
-   "views": 80632,
-   "likes": 456,
-   "viewsGain": 134,
+   "views": 81153,
+   "likes": 458,
+   "viewsGain": 521,
    "isNew": false,
-   "median": 82703,
+   "median": 83939,
    "multiple": 1.0
   },
   {
@@ -128,11 +154,11 @@
    "published": "2026-12-04T03:00:27+00:00",
    "url": "https://www.youtube.com/shorts/yyC7C4MBdPM",
    "shorts": true,
-   "views": 10233,
+   "views": 10273,
    "likes": 133,
-   "viewsGain": 1,
+   "viewsGain": 40,
    "isNew": false,
-   "median": 14384.5,
+   "median": 14400.5,
    "multiple": 0.7
   },
   {
@@ -141,11 +167,11 @@
    "published": "2026-12-03T23:00:30+00:00",
    "url": "https://www.youtube.com/shorts/u5gjwRI2hTs",
    "shorts": true,
-   "views": 12662,
+   "views": 12677,
    "likes": 112,
-   "viewsGain": -31,
+   "viewsGain": 15,
    "isNew": false,
-   "median": 14384.5,
+   "median": 14400.5,
    "multiple": 0.9
   },
   {
@@ -154,11 +180,11 @@
    "published": "2026-12-03T09:29:26+00:00",
    "url": "https://www.youtube.com/watch?v=jgH83ChkWr8",
    "shorts": false,
-   "views": 257850,
-   "likes": 1221,
-   "viewsGain": 123,
+   "views": 258254,
+   "likes": 1222,
+   "viewsGain": 404,
    "isNew": false,
-   "median": 82703,
+   "median": 83939,
    "multiple": 3.1
   },
   {
@@ -167,67 +193,34 @@
    "published": "2026-12-02T23:00:39+00:00",
    "url": "https://www.youtube.com/shorts/joq2PuUJyww",
    "shorts": true,
-   "views": 16107,
+   "views": 16124,
    "likes": 211,
-   "viewsGain": 5,
+   "viewsGain": 17,
    "isNew": false,
-   "median": 14384.5,
+   "median": 14400.5,
    "multiple": 1.1
-  },
-  {
-   "id": "U8RatOVJ0T8",
-   "title": "여기 명동 맞아?... 화려함의 극치라는 백화점의 연말 ‘초대형 스크린’ / 14F",
-   "published": "2026-12-02T09:53:49+00:00",
-   "url": "https://www.youtube.com/watch?v=U8RatOVJ0T8",
-   "shorts": false,
-   "views": 72887,
-   "likes": 361,
-   "viewsGain": 46,
-   "isNew": false,
-   "median": 82703,
-   "multiple": 0.9
-  },
-  {
-   "id": "4KuPOmR7m8o",
-   "title": "엘살바도르가 아이티에 파병해야만 했던 이유는 '대선'? 부켈레의 속내 / 14F",
-   "published": "2026-12-02T08:30:25+00:00",
-   "url": "https://www.youtube.com/watch?v=4KuPOmR7m8o",
-   "shorts": false,
-   "views": 301736,
-   "likes": 2316,
-   "viewsGain": 946,
-   "isNew": false,
-   "median": 82703,
-   "multiple": 3.6
   }
  ],
  "viral": [
   {
-   "title": "엘살바도르가 아이티에 파병해야만 했던 이유는 '대선'? 부켈레의 속내 / 14F",
-   "url": "https://www.youtube.com/watch?v=4KuPOmR7m8o",
-   "views": 301736,
-   "multiple": 3.6,
+   "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
+   "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
+   "views": 289184,
+   "multiple": 3.4,
    "shorts": false
   },
   {
    "title": "러시아 MZ들이 동묘에?... 순식간에 유행템된 10년 전 ‘블랙야크’ / 14F",
    "url": "https://www.youtube.com/watch?v=jgH83ChkWr8",
-   "views": 257850,
+   "views": 258254,
    "multiple": 3.1,
-   "shorts": false
-  },
-  {
-   "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
-   "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
-   "views": 229208,
-   "multiple": 2.8,
    "shorts": false
   },
   {
    "title": "곰탕과 설렁탕의 차이 #shorts",
    "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
-   "views": 38199,
-   "multiple": 2.7,
+   "views": 39733,
+   "multiple": 2.8,
    "shorts": true
   }
  ]

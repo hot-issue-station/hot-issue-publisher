@@ -3,20 +3,33 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-10T12:35+09:00",
+ "checkedAt": "2026-12-10T20:02+09:00",
  "videos": [
+  {
+   "id": "wWTTcelKkE0",
+   "title": "손흥민이 부러워했다는 친구 에릭센의 은퇴 - 토트넘 데스크 시대가 남긴 아름다운 추억",
+   "published": "2026-12-10T09:29:41+00:00",
+   "url": "https://www.youtube.com/watch?v=wWTTcelKkE0",
+   "shorts": false,
+   "views": 1121,
+   "likes": 245,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 64963,
+   "multiple": 0.0
+  },
   {
    "id": "NlUufh7DJPs",
    "title": "손흥민 이번에도 뜨거운 거취설 - 계약 종료 1년을 남기면 어김없이 찾아오는 연례 행사",
    "published": "2026-12-09T10:18:33+00:00",
    "url": "https://www.youtube.com/watch?v=NlUufh7DJPs",
    "shorts": false,
-   "views": 36716,
-   "likes": 873,
-   "viewsGain": 1588,
+   "views": 38534,
+   "likes": 900,
+   "viewsGain": 1818,
    "isNew": false,
-   "median": 68007,
-   "multiple": 0.5
+   "median": 64963,
+   "multiple": 0.6
   },
   {
    "id": "V-I7neqKHo8",
@@ -24,12 +37,12 @@
    "published": "2026-12-08T10:19:15+00:00",
    "url": "https://www.youtube.com/watch?v=V-I7neqKHo8",
    "shorts": false,
-   "views": 64120,
-   "likes": 991,
-   "viewsGain": 371,
+   "views": 64963,
+   "likes": 996,
+   "viewsGain": 843,
    "isNew": false,
-   "median": 68007,
-   "multiple": 0.9
+   "median": 64963,
+   "multiple": 1.0
   },
   {
    "id": "Gp9IEDuEnUA",
@@ -37,12 +50,12 @@
    "published": "2026-12-07T09:40:07+00:00",
    "url": "https://www.youtube.com/watch?v=Gp9IEDuEnUA",
    "shorts": false,
-   "views": 173443,
-   "likes": 2292,
-   "viewsGain": 745,
+   "views": 175256,
+   "likes": 2301,
+   "viewsGain": 1813,
    "isNew": false,
-   "median": 68007,
-   "multiple": 2.6
+   "median": 64963,
+   "multiple": 2.7
   },
   {
    "id": "6duQQdOjAmA",
@@ -50,11 +63,11 @@
    "published": "2026-12-06T10:20:08+00:00",
    "url": "https://www.youtube.com/watch?v=6duQQdOjAmA",
    "shorts": false,
-   "views": 19570,
-   "likes": 609,
-   "viewsGain": 18,
+   "views": 19591,
+   "likes": 610,
+   "viewsGain": 21,
    "isNew": false,
-   "median": 68007,
+   "median": 64963,
    "multiple": 0.3
   },
   {
@@ -63,12 +76,12 @@
    "published": "2026-12-05T09:16:33+00:00",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
    "shorts": false,
-   "views": 263073,
-   "likes": 2522,
-   "viewsGain": 908,
+   "views": 265335,
+   "likes": 2531,
+   "viewsGain": 2262,
    "isNew": false,
-   "median": 68007,
-   "multiple": 3.9
+   "median": 64963,
+   "multiple": 4.1
   },
   {
    "id": "gCmVqh7CKiQ",
@@ -76,12 +89,12 @@
    "published": "2026-12-04T10:09:01+00:00",
    "url": "https://www.youtube.com/watch?v=gCmVqh7CKiQ",
    "shorts": false,
-   "views": 30147,
+   "views": 30241,
    "likes": 456,
-   "viewsGain": 18,
+   "viewsGain": 94,
    "isNew": false,
-   "median": 68007,
-   "multiple": 0.4
+   "median": 64963,
+   "multiple": 0.5
   },
   {
    "id": "2_BcBBZ4r7w",
@@ -89,11 +102,11 @@
    "published": "2026-12-03T09:28:02+00:00",
    "url": "https://www.youtube.com/watch?v=2_BcBBZ4r7w",
    "shorts": false,
-   "views": 68007,
+   "views": 68048,
    "likes": 1306,
-   "viewsGain": 10,
+   "viewsGain": 41,
    "isNew": false,
-   "median": 68007,
+   "median": 64963,
    "multiple": 1.0
   },
   {
@@ -102,11 +115,11 @@
    "published": "2026-12-02T10:06:41+00:00",
    "url": "https://www.youtube.com/watch?v=QZnpPqDpqA8",
    "shorts": false,
-   "views": 46392,
+   "views": 46470,
    "likes": 1019,
-   "viewsGain": 42,
+   "viewsGain": 78,
    "isNew": false,
-   "median": 68007,
+   "median": 64963,
    "multiple": 0.7
   },
   {
@@ -115,12 +128,12 @@
    "published": "2026-12-01T09:29:33+00:00",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
    "shorts": false,
-   "views": 240799,
-   "likes": 2305,
-   "viewsGain": 226,
+   "views": 241819,
+   "likes": 2311,
+   "viewsGain": 1020,
    "isNew": false,
-   "median": 68007,
-   "multiple": 3.5
+   "median": 64963,
+   "multiple": 3.7
   },
   {
    "id": "oVpwMiBdbbk",
@@ -128,11 +141,11 @@
    "published": "2026-11-30T09:14:43+00:00",
    "url": "https://www.youtube.com/watch?v=oVpwMiBdbbk",
    "shorts": false,
-   "views": 74506,
+   "views": 74514,
    "likes": 1478,
-   "viewsGain": 3,
+   "viewsGain": 8,
    "isNew": false,
-   "median": 68007,
+   "median": 64963,
    "multiple": 1.1
   },
   {
@@ -141,12 +154,12 @@
    "published": "2026-11-29T09:58:50+00:00",
    "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
    "shorts": false,
-   "views": 222675,
+   "views": 222681,
    "likes": 2749,
    "viewsGain": 6,
    "isNew": false,
-   "median": 68007,
-   "multiple": 3.3
+   "median": 64963,
+   "multiple": 3.4
   },
   {
    "id": "vBgScOMtZXM",
@@ -154,11 +167,11 @@
    "published": "2026-11-28T09:37:17+00:00",
    "url": "https://www.youtube.com/watch?v=vBgScOMtZXM",
    "shorts": false,
-   "views": 44727,
+   "views": 44751,
    "likes": 746,
-   "viewsGain": 1,
+   "viewsGain": 24,
    "isNew": false,
-   "median": 68007,
+   "median": 64963,
    "multiple": 0.7
   },
   {
@@ -167,12 +180,12 @@
    "published": "2026-11-27T09:43:20+00:00",
    "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY",
    "shorts": false,
-   "views": 135334,
-   "likes": 1624,
-   "viewsGain": 138,
+   "views": 135508,
+   "likes": 1625,
+   "viewsGain": 174,
    "isNew": false,
-   "median": 68007,
-   "multiple": 2.0
+   "median": 64963,
+   "multiple": 2.1
   },
   {
    "id": "wLMdJBOHlVs",
@@ -184,57 +197,44 @@
    "likes": 588,
    "viewsGain": 0,
    "isNew": false,
-   "median": 68007,
+   "median": 64963,
    "multiple": 0.4
-  },
-  {
-   "id": "-Z4rN_Otbwg",
-   "title": "한국 전체 1위 직행 U17 월드컵 과연 어떤 대회? - 역사적인 축구스타들의 등용문",
-   "published": "2026-11-25T08:17:32+00:00",
-   "url": "https://www.youtube.com/watch?v=-Z4rN_Otbwg",
-   "shorts": false,
-   "views": 69437,
-   "likes": 651,
-   "viewsGain": 1,
-   "isNew": false,
-   "median": 68007,
-   "multiple": 1.0
   }
  ],
  "viral": [
   {
    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
-   "views": 263073,
-   "multiple": 3.9,
+   "views": 265335,
+   "multiple": 4.1,
    "shorts": false
   },
   {
    "title": "손흥민 절친 모우라 은퇴의 기로에서 - 득점왕 만들어준 고마운 친구의 안타까운 근황",
    "url": "https://www.youtube.com/watch?v=g1YNBQxQ6bg",
-   "views": 240799,
-   "multiple": 3.5,
+   "views": 241819,
+   "multiple": 3.7,
    "shorts": false
   },
   {
    "title": "손흥민 멀티골 기술보다 투혼이 감동인 이유 - LAFC 벼랑 끝에서 살린 플레이오프 대승",
    "url": "https://www.youtube.com/watch?v=HrVb_fvtVEo",
-   "views": 222675,
-   "multiple": 3.3,
+   "views": 222681,
+   "multiple": 3.4,
    "shorts": false
   },
   {
    "title": "손흥민 동상 충격적인 영국 반응 - 토트넘 145년 역사의 첫 문화 유산과 압도적인 여론",
    "url": "https://www.youtube.com/watch?v=Gp9IEDuEnUA",
-   "views": 173443,
-   "multiple": 2.6,
+   "views": 175256,
+   "multiple": 2.7,
    "shorts": false
   },
   {
    "title": "손흥민 반더벤 브로맨스 감동인 이유 - 어린 시절 관중석에서 지켜봤던 토트넘의 슈퍼 스타",
    "url": "https://www.youtube.com/watch?v=3-MLdv2g0NY",
-   "views": 135334,
-   "multiple": 2.0,
+   "views": 135508,
+   "multiple": 2.1,
    "shorts": false
   }
  ]

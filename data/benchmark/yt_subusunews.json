@@ -3,20 +3,59 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-10T12:35+09:00",
+ "checkedAt": "2026-12-10T20:02+09:00",
  "videos": [
+  {
+   "id": "Z7ebBZ38Vus",
+   "title": "생일날 선우정아가 눈물을 흘린 이유",
+   "published": "2026-12-10T09:00:24+00:00",
+   "url": "https://www.youtube.com/shorts/Z7ebBZ38Vus",
+   "shorts": true,
+   "views": 932,
+   "likes": 24,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5235.5,
+   "multiple": 0.2
+  },
+  {
+   "id": "PrIzx_gFaaA",
+   "title": "누구나 한 번쯤 겪어 보는 감정",
+   "published": "2026-12-10T09:00:04+00:00",
+   "url": "https://www.youtube.com/shorts/PrIzx_gFaaA",
+   "shorts": true,
+   "views": 675,
+   "likes": 14,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5235.5,
+   "multiple": 0.1
+  },
+  {
+   "id": "S9b4KUvSRtY",
+   "title": "난 네가 행복해하며 밥을 먹을 때 가장 행복해",
+   "published": "2026-12-10T09:00:03+00:00",
+   "url": "https://www.youtube.com/shorts/S9b4KUvSRtY",
+   "shorts": true,
+   "views": 1047,
+   "likes": 14,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5235.5,
+   "multiple": 0.2
+  },
   {
    "id": "5-2vGWXALkI",
    "title": "악기 연주를 하는 친구들 중에서 없는 비주얼이었어요",
    "published": "2026-12-09T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/5-2vGWXALkI",
    "shorts": true,
-   "views": 3496,
-   "likes": 28,
-   "viewsGain": 311,
+   "views": 4038,
+   "likes": 34,
+   "viewsGain": 542,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 0.5
+   "median": 5235.5,
+   "multiple": 0.8
   },
   {
    "id": "fruItdoLtp0",
@@ -24,12 +63,12 @@
    "published": "2026-12-09T09:00:20+00:00",
    "url": "https://www.youtube.com/shorts/fruItdoLtp0",
    "shorts": true,
-   "views": 2617,
-   "likes": 18,
-   "viewsGain": 342,
+   "views": 2947,
+   "likes": 22,
+   "viewsGain": 330,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 0.4
+   "median": 5235.5,
+   "multiple": 0.6
   },
   {
    "id": "e6bm2Ptvpe0",
@@ -37,12 +76,12 @@
    "published": "2026-12-09T09:00:02+00:00",
    "url": "https://www.youtube.com/shorts/e6bm2Ptvpe0",
    "shorts": true,
-   "views": 3043,
-   "likes": 29,
-   "viewsGain": 299,
+   "views": 3414,
+   "likes": 35,
+   "viewsGain": 371,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 0.4
+   "median": 5235.5,
+   "multiple": 0.7
   },
   {
    "id": "-5OgflPSy1A",
@@ -50,12 +89,12 @@
    "published": "2026-12-08T11:14:39+00:00",
    "url": "https://www.youtube.com/shorts/-5OgflPSy1A",
    "shorts": true,
-   "views": 2446,
-   "likes": 41,
-   "viewsGain": 26,
+   "views": 2553,
+   "likes": 43,
+   "viewsGain": 107,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 0.3
+   "median": 5235.5,
+   "multiple": 0.5
   },
   {
    "id": "AQXqF4X2WpQ",
@@ -63,12 +102,12 @@
    "published": "2026-12-08T10:46:50+00:00",
    "url": "https://www.youtube.com/shorts/AQXqF4X2WpQ",
    "shorts": true,
-   "views": 9104,
-   "likes": 86,
-   "viewsGain": 203,
+   "views": 9725,
+   "likes": 90,
+   "viewsGain": 621,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 1.3
+   "median": 5235.5,
+   "multiple": 1.9
   },
   {
    "id": "viGt7oslDuw",
@@ -76,12 +115,12 @@
    "published": "2026-12-08T10:44:05+00:00",
    "url": "https://www.youtube.com/shorts/viGt7oslDuw",
    "shorts": true,
-   "views": 16238,
-   "likes": 275,
-   "viewsGain": 332,
+   "views": 16838,
+   "likes": 281,
+   "viewsGain": 600,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 2.3
+   "median": 5235.5,
+   "multiple": 3.2
   },
   {
    "id": "PWP4agEq1Zc",
@@ -89,12 +128,12 @@
    "published": "2026-12-08T10:41:58+00:00",
    "url": "https://www.youtube.com/shorts/PWP4agEq1Zc",
    "shorts": true,
-   "views": 10022,
+   "views": 10214,
    "likes": 64,
-   "viewsGain": 43,
+   "viewsGain": 192,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 1.4
+   "median": 5235.5,
+   "multiple": 2.0
   },
   {
    "id": "q_0OVZipOHE",
@@ -102,9 +141,9 @@
    "published": "2026-12-08T09:00:03+00:00",
    "url": "https://www.youtube.com/watch?v=q_0OVZipOHE",
    "shorts": false,
-   "views": 72590,
-   "likes": 882,
-   "viewsGain": 5236,
+   "views": 89754,
+   "likes": 1007,
+   "viewsGain": 17164,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -115,12 +154,12 @@
    "published": "2026-12-05T09:00:30+00:00",
    "url": "https://www.youtube.com/shorts/Ej-G-_InAD4",
    "shorts": true,
-   "views": 7820,
+   "views": 7852,
    "likes": 95,
-   "viewsGain": 7,
+   "viewsGain": 32,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 1.1
+   "median": 5235.5,
+   "multiple": 1.5
   },
   {
    "id": "51OpwhIdZt8",
@@ -128,12 +167,12 @@
    "published": "2026-12-05T09:00:09+00:00",
    "url": "https://www.youtube.com/shorts/51OpwhIdZt8",
    "shorts": true,
-   "views": 6425,
+   "views": 6433,
    "likes": 132,
-   "viewsGain": -4,
+   "viewsGain": 8,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 0.9
+   "median": 5235.5,
+   "multiple": 1.2
   },
   {
    "id": "L78zsB9nfKo",
@@ -141,12 +180,12 @@
    "published": "2026-12-05T09:00:03+00:00",
    "url": "https://www.youtube.com/shorts/L78zsB9nfKo",
    "shorts": true,
-   "views": 9036,
-   "likes": 107,
-   "viewsGain": 2,
+   "views": 9120,
+   "likes": 108,
+   "viewsGain": 84,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 1.3
+   "median": 5235.5,
+   "multiple": 1.7
   },
   {
    "id": "HjpDfmzMr9I",
@@ -154,66 +193,27 @@
    "published": "2026-12-04T09:00:35+00:00",
    "url": "https://www.youtube.com/shorts/HjpDfmzMr9I",
    "shorts": true,
-   "views": 8705,
+   "views": 8785,
    "likes": 120,
-   "viewsGain": 21,
+   "viewsGain": 80,
    "isNew": false,
-   "median": 7122.5,
-   "multiple": 1.2
-  },
-  {
-   "id": "4JaKSs9YrgA",
-   "title": "그렇게 명작이 시작되었다",
-   "published": "2026-12-04T09:00:23+00:00",
-   "url": "https://www.youtube.com/shorts/4JaKSs9YrgA",
-   "shorts": true,
-   "views": 3487,
-   "likes": 71,
-   "viewsGain": 1,
-   "isNew": false,
-   "median": 7122.5,
-   "multiple": 0.5
-  },
-  {
-   "id": "xya54J6RFM4",
-   "title": "전국의 오피스 팬들 주목해 주세요",
-   "published": "2026-12-04T09:00:01+00:00",
-   "url": "https://www.youtube.com/shorts/xya54J6RFM4",
-   "shorts": true,
-   "views": 5240,
-   "likes": 48,
-   "viewsGain": 4,
-   "isNew": false,
-   "median": 7122.5,
-   "multiple": 0.7
-  },
-  {
-   "id": "O5nvMa97JHQ",
-   "title": "미감 좋은 남자의 센스 있는 선물",
-   "published": "2026-12-03T09:00:37+00:00",
-   "url": "https://www.youtube.com/shorts/O5nvMa97JHQ",
-   "shorts": true,
-   "views": 584546,
-   "likes": 10556,
-   "viewsGain": 748,
-   "isNew": false,
-   "median": 7122.5,
-   "multiple": 82.1
+   "median": 5235.5,
+   "multiple": 1.7
   }
  ],
  "viral": [
   {
-   "title": "미감 좋은 남자의 센스 있는 선물",
-   "url": "https://www.youtube.com/shorts/O5nvMa97JHQ",
-   "views": 584546,
-   "multiple": 82.1,
+   "title": "지금 그 사람이 대나무 숲에서 듣고 있어",
+   "url": "https://www.youtube.com/shorts/viGt7oslDuw",
+   "views": 16838,
+   "multiple": 3.2,
    "shorts": true
   },
   {
-   "title": "지금 그 사람이 대나무 숲에서 듣고 있어",
-   "url": "https://www.youtube.com/shorts/viGt7oslDuw",
-   "views": 16238,
-   "multiple": 2.3,
+   "title": "유부녀로서 동거 많이 추천합니다",
+   "url": "https://www.youtube.com/shorts/PWP4agEq1Zc",
+   "views": 10214,
+   "multiple": 2.0,
    "shorts": true
   }
  ]
