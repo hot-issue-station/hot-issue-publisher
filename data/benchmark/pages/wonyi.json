@@ -1,368 +1,328 @@
 {
  "name": "안원잘부",
  "channel": "https://www.youtube.com/@helloiamwoninicetomeetyou",
- "checkedAt": "2026-12-10T03:45+09:00",
+ "checkedAt": "2026-12-10T09:20+09:00",
  "subscribers": "248만",
  "videos": [
   {
    "id": "U7ZZYmDRVus",
    "title": "드디어 만난 원이와 피디",
-   "views": 600000,
-   "viewsText": "조회수 60만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 10000
+   "kind": "short"
   },
   {
    "id": "iNK0cemCZA8",
    "title": "게임에서 원이 만나기",
-   "views": 990000,
-   "viewsText": "조회수 99만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "26K4DYPHBYY",
    "title": "[B컷] 아니 안 궁금하다고요!!!",
-   "views": 2030000,
-   "viewsText": "조회수 203만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 10000
+   "kind": "short"
   },
   {
    "id": "N3MX2W5_Zfs",
    "title": "디즈니 영화 OST가 된 이유",
-   "views": 1670000,
-   "viewsText": "조회수 167만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "kfK-LENbEUo",
    "title": "정작가의 컴백을 축하합니다",
-   "views": 2090000,
-   "viewsText": "조회수 209만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "DKDmFgXzxs8",
    "title": "안원잘부 명장면 이모티콘2 출시!",
-   "views": 2900000,
-   "viewsText": "조회수 290만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 10000
+   "kind": "short"
   },
   {
    "id": "zxNoW_LtVLE",
    "title": "치명적인 실수",
-   "views": 2950000,
-   "viewsText": "조회수 295만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 10000
+   "kind": "short"
   },
   {
    "id": "mFM2hP5LEhM",
    "title": "스팸 원이 에디션(?)",
-   "views": 3320000,
-   "viewsText": "조회수 332만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "xCvbDeMKm3E",
    "title": "두 번째 급습",
-   "views": 6470000,
-   "viewsText": "조회수 647만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "GsYq_ouLAMQ",
    "title": "[B컷] 시그니엘 망고 빙수",
-   "views": 5620000,
-   "viewsText": "조회수 562만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "BUeZskDCMpU",
    "title": "[B컷] 와인 처음 따는 원이",
-   "views": 3020000,
-   "viewsText": "조회수 302만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "7Q_myxhlcwE",
    "title": "안원잘부 명장면 이모티콘 출시!",
-   "views": 1850000,
-   "viewsText": "조회수 185만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "COnZ3rYrAXc",
    "title": "리마인이 된 리센느",
-   "views": 1710000,
-   "viewsText": "조회수 171만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "8aZYgM9GeL0",
    "title": "드라켄의 진실",
-   "views": 3410000,
-   "viewsText": "조회수 341만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "o-B0F16GwL0",
    "title": "[B컷] 의자 안 돌아가요",
-   "views": 14050000,
-   "viewsText": "조회수 1405만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 10000
+   "kind": "short"
   },
   {
    "id": "gNJrbCSN2TM",
    "title": "백제자객과 프리티걸",
-   "views": 4740000,
-   "viewsText": "조회수 474만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "F5CbMShscuk",
    "title": "Endless Rain",
-   "views": 1650000,
-   "viewsText": "조회수 165만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "VUufd3Hd_2Q",
    "title": "오빻",
-   "views": 1680000,
-   "viewsText": "조회수 168만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "qzhjmlxNl8s",
    "title": "거제 불주먹 양키",
-   "views": 1660000,
-   "viewsText": "조회수 166만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "jilQNKreZBM",
    "title": "원이의 꿈",
-   "views": 950000,
-   "viewsText": "조회수 95만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "FxbR-V8GOjE",
    "title": "새로운 등교 친구",
-   "views": 5810000,
-   "viewsText": "조회수 581만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "tDs3mcabrFM",
    "title": "좋지 않아?",
-   "views": 1410000,
-   "viewsText": "조회수 141만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "5qmyo1nR3no",
    "title": "서예하는 미나미",
-   "views": 2480000,
-   "viewsText": "조회수 248만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "GUHzPMtxAqY",
    "title": "고멘네!",
-   "views": 2590000,
-   "viewsText": "조회수 259만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "y2TOOxHF35E",
    "title": "장롱에 누군가 있다",
-   "views": 1230000,
-   "viewsText": "조회수 123만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 10000
+   "kind": "short"
   },
   {
    "id": "beKjAiS8n44",
    "title": "쪽팔려게임",
-   "views": 2600000,
-   "viewsText": "조회수 260만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "Gnf3QzdopbM",
    "title": "첫TVCF입니다잘부탁드립니다",
-   "views": 2320000,
-   "viewsText": "조회수 232만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "YDCgJIvro-4",
    "title": "혹시 한국인이세요?",
-   "views": 4930000,
-   "viewsText": "조회수 493만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "LVr2R5_TFME",
    "title": "갸루 팩트체크",
-   "views": 5330000,
-   "viewsText": "조회수 533만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 10000
+   "kind": "short"
   },
   {
    "id": "cDDORzB-2Q0",
    "title": "일본에서 먹히는 발음",
-   "views": 4630000,
-   "viewsText": "조회수 463만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 10000
+   "kind": "short"
   },
   {
    "id": "5zg26mxu4_w",
    "title": "리센느의 월드컵 응원법",
-   "views": 4360000,
-   "viewsText": "조회수 436만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "P5GHz5HW9Uk",
    "title": "우리도 리센느야",
-   "views": 6480000,
-   "viewsText": "조회수 648만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "ORksT1QDf3k",
    "title": "화난 갸루",
-   "views": 7600000,
-   "viewsText": "조회수 760만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "6cPEEeEAKiM",
    "title": "갸루 귀신",
-   "views": 1090000,
-   "viewsText": "조회수 109만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "OmjUI2EQiPw",
    "title": "학창시절 인기",
-   "views": 1350000,
-   "viewsText": "조회수 135만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "XJQMnwcMvcw",
    "title": "백룸에 갇힌 미나미",
-   "views": 2400000,
-   "viewsText": "조회수 240만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "510hBsWhh0A",
    "title": "미나미의 볼터치교실 (Feat. 미숫갸루)",
-   "views": 2490000,
-   "viewsText": "조회수 249만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "nHY4EK0kVH0",
    "title": "저한테 왜 그러시는 거예요",
-   "views": 7010000,
-   "viewsText": "조회수 701만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "hrFWuCyHXpY",
    "title": "내리온나!!!",
-   "views": 1660000,
-   "viewsText": "조회수 166만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   },
   {
    "id": "gRESmZMqlFA",
    "title": "고윤정이 2명",
-   "views": 5520000,
-   "viewsText": "조회수 552만회",
+   "views": null,
+   "viewsText": "",
    "published": "",
-   "kind": "short",
-   "gain": 0
+   "kind": "short"
   }
  ]
 }
