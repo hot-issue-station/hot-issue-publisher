@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-11T20:54+09:00",
+ "checkedAt": "2026-12-12T06:47+09:00",
  "videos": [
   {
    "id": "GAle6q0ikg0",
@@ -11,12 +11,12 @@
    "published": "2026-12-11T08:55:59+00:00",
    "url": "https://www.youtube.com/watch?v=GAle6q0ikg0",
    "shorts": false,
-   "views": 15431,
-   "likes": 138,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 65814.5,
-   "multiple": 0.2
+   "views": 42015,
+   "likes": 211,
+   "viewsGain": 26584,
+   "isNew": false,
+   "median": 69449.0,
+   "multiple": 0.6
   },
   {
    "id": "1aj-Zqs29SA",
@@ -24,12 +24,12 @@
    "published": "2026-12-11T07:00:12+00:00",
    "url": "https://www.youtube.com/watch?v=1aj-Zqs29SA",
    "shorts": false,
-   "views": 8776,
-   "likes": 64,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 65814.5,
-   "multiple": 0.1
+   "views": 14131,
+   "likes": 83,
+   "viewsGain": 5355,
+   "isNew": false,
+   "median": 69449.0,
+   "multiple": 0.2
   },
   {
    "id": "AJK1V-8UlHM",
@@ -37,11 +37,11 @@
    "published": "2026-12-11T04:00:00+00:00",
    "url": "https://www.youtube.com/shorts/AJK1V-8UlHM",
    "shorts": true,
-   "views": 2243,
-   "likes": 13,
-   "viewsGain": 1254,
+   "views": 3212,
+   "likes": 19,
+   "viewsGain": 969,
    "isNew": false,
-   "median": 8725,
+   "median": 9343,
    "multiple": 0.3
   },
   {
@@ -50,12 +50,12 @@
    "published": "2026-12-10T23:00:17+00:00",
    "url": "https://www.youtube.com/shorts/D2fot4NoOeg",
    "shorts": true,
-   "views": 4712,
-   "likes": 57,
-   "viewsGain": 1228,
+   "views": 6146,
+   "likes": 72,
+   "viewsGain": 1434,
    "isNew": false,
-   "median": 8725,
-   "multiple": 0.5
+   "median": 9343,
+   "multiple": 0.7
   },
   {
    "id": "LqkjeddwtMQ",
@@ -63,11 +63,11 @@
    "published": "2026-12-10T09:50:37+00:00",
    "url": "https://www.youtube.com/watch?v=LqkjeddwtMQ",
    "shorts": false,
-   "views": 49818,
-   "likes": 245,
-   "viewsGain": 8250,
+   "views": 56883,
+   "likes": 277,
+   "viewsGain": 7065,
    "isNew": false,
-   "median": 65814.5,
+   "median": 69449.0,
    "multiple": 0.8
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-10T09:00:19+00:00",
    "url": "https://www.youtube.com/watch?v=T1RZQmjKL44",
    "shorts": false,
-   "views": 31923,
-   "likes": 182,
-   "viewsGain": 4683,
+   "views": 35435,
+   "likes": 196,
+   "viewsGain": 3512,
    "isNew": false,
-   "median": 65814.5,
+   "median": 69449.0,
    "multiple": 0.5
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-09T23:00:25+00:00",
    "url": "https://www.youtube.com/shorts/Hha9eZ4D64E",
    "shorts": true,
-   "views": 8725,
-   "likes": 94,
-   "viewsGain": 266,
+   "views": 9343,
+   "likes": 98,
+   "viewsGain": 618,
    "isNew": false,
-   "median": 8725,
+   "median": 9343,
    "multiple": 1.0
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-09T09:00:50+00:00",
    "url": "https://www.youtube.com/watch?v=RjXVD9AWjpI",
    "shorts": false,
-   "views": 28299,
-   "likes": 133,
-   "viewsGain": 757,
+   "views": 29128,
+   "likes": 136,
+   "viewsGain": 829,
    "isNew": false,
-   "median": 65814.5,
+   "median": 69449.0,
    "multiple": 0.4
   },
   {
@@ -115,12 +115,12 @@
    "published": "2026-12-09T08:30:08+00:00",
    "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
    "shorts": false,
-   "views": 405578,
-   "likes": 1468,
-   "viewsGain": 18100,
+   "views": 426692,
+   "likes": 1553,
+   "viewsGain": 21114,
    "isNew": false,
-   "median": 65814.5,
-   "multiple": 6.2
+   "median": 69449.0,
+   "multiple": 6.1
   },
   {
    "id": "L8M3NmXCEBM",
@@ -128,12 +128,12 @@
    "published": "2026-12-09T03:00:37+00:00",
    "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
    "shorts": true,
-   "views": 42000,
+   "views": 42769,
    "likes": 165,
-   "viewsGain": 259,
+   "viewsGain": 769,
    "isNew": false,
-   "median": 8725,
-   "multiple": 4.8
+   "median": 9343,
+   "multiple": 4.6
   },
   {
    "id": "pqf71c_8Jjw",
@@ -141,12 +141,12 @@
    "published": "2026-12-08T10:09:32+00:00",
    "url": "https://www.youtube.com/watch?v=pqf71c_8Jjw",
    "shorts": false,
-   "views": 89708,
-   "likes": 363,
-   "viewsGain": 954,
+   "views": 90208,
+   "likes": 365,
+   "viewsGain": 500,
    "isNew": false,
-   "median": 65814.5,
-   "multiple": 1.4
+   "median": 69449.0,
+   "multiple": 1.3
   },
   {
    "id": "BaZttnC11cs",
@@ -154,12 +154,12 @@
    "published": "2026-12-08T08:30:30+00:00",
    "url": "https://www.youtube.com/watch?v=BaZttnC11cs",
    "shorts": false,
-   "views": 170210,
-   "likes": 788,
-   "viewsGain": 2458,
+   "views": 174251,
+   "likes": 796,
+   "viewsGain": 4041,
    "isNew": false,
-   "median": 65814.5,
-   "multiple": 2.6
+   "median": 69449.0,
+   "multiple": 2.5
   },
   {
    "id": "7RZnY7OruG0",
@@ -167,11 +167,11 @@
    "published": "2026-12-07T09:02:55+00:00",
    "url": "https://www.youtube.com/watch?v=7RZnY7OruG0",
    "shorts": false,
-   "views": 86880,
+   "views": 87631,
    "likes": 595,
-   "viewsGain": 678,
+   "viewsGain": 751,
    "isNew": false,
-   "median": 65814.5,
+   "median": 69449.0,
    "multiple": 1.3
   },
   {
@@ -180,12 +180,12 @@
    "published": "2026-12-04T23:00:15+00:00",
    "url": "https://www.youtube.com/shorts/2O_Y-twcLjY",
    "shorts": true,
-   "views": 24036,
+   "views": 24075,
    "likes": 255,
-   "viewsGain": 18,
+   "viewsGain": 39,
    "isNew": false,
-   "median": 8725,
-   "multiple": 2.8
+   "median": 9343,
+   "multiple": 2.6
   },
   {
    "id": "LaX9O7-RjdI",
@@ -193,11 +193,11 @@
    "published": "2026-12-04T10:01:52+00:00",
    "url": "https://www.youtube.com/watch?v=LaX9O7-RjdI",
    "shorts": false,
-   "views": 81811,
+   "views": 82015,
    "likes": 461,
-   "viewsGain": 240,
+   "viewsGain": 204,
    "isNew": false,
-   "median": 65814.5,
+   "median": 69449.0,
    "multiple": 1.2
   }
  ],
@@ -205,29 +205,29 @@
   {
    "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
    "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
-   "views": 405578,
-   "multiple": 6.2,
+   "views": 426692,
+   "multiple": 6.1,
    "shorts": false
   },
   {
    "title": "곰탕과 설렁탕의 차이 #shorts",
    "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
-   "views": 42000,
-   "multiple": 4.8,
+   "views": 42769,
+   "multiple": 4.6,
    "shorts": true
   },
   {
    "title": "이집트 ver. 인신공양(?) #shorts",
    "url": "https://www.youtube.com/shorts/2O_Y-twcLjY",
-   "views": 24036,
-   "multiple": 2.8,
+   "views": 24075,
+   "multiple": 2.6,
    "shorts": true
   },
   {
    "title": "최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론 / 14F",
    "url": "https://www.youtube.com/watch?v=BaZttnC11cs",
-   "views": 170210,
-   "multiple": 2.6,
+   "views": 174251,
+   "multiple": 2.5,
    "shorts": false
   }
  ]
