@@ -1,9 +1,17 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-11T05:40+09:00",
+ "checkedAt": "2026-12-11T11:52+09:00",
  "subscribers": "145만",
  "videos": [
+  {
+   "id": "UQNF5lcu4EA",
+   "title": "패키지여행 가기 전 필수 시청 #패키지여행 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "CXH8WUm29iQ",
    "title": "나도 살찌고 참새도 살찌고... #겨울참새 #shorts #스브스뉴스",
@@ -311,14 +319,6 @@
   {
    "id": "CfqpVESNfkg",
    "title": "직장에서 제일 꼴 보기 싫은 ‘이 행동'",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "MCjV8t2Ec88",
-   "title": "법카로 밥 사주는 썸남 이해 가능?",
    "views": null,
    "viewsText": "",
    "published": "",

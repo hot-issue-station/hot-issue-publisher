@@ -3,19 +3,32 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-11T05:40+09:00",
+ "checkedAt": "2026-12-11T11:52+09:00",
  "videos": [
+  {
+   "id": "D2fot4NoOeg",
+   "title": "네안데르탈인은 왜 멸종했을까? #shorts",
+   "published": "2026-12-10T23:00:17+00:00",
+   "url": "https://www.youtube.com/shorts/D2fot4NoOeg",
+   "shorts": true,
+   "views": 2029,
+   "likes": 37,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 11525.5,
+   "multiple": 0.2
+  },
   {
    "id": "LqkjeddwtMQ",
    "title": "AI 번역에 ‘가짜 번역가’까지… 결국 공개 사과한 출판사 / 14F",
    "published": "2026-12-10T09:50:37+00:00",
    "url": "https://www.youtube.com/watch?v=LqkjeddwtMQ",
    "shorts": false,
-   "views": 30472,
-   "likes": 172,
-   "viewsGain": 28915,
+   "views": 36548,
+   "likes": 195,
+   "viewsGain": 6076,
    "isNew": false,
-   "median": 85508,
+   "median": 85919,
    "multiple": 0.4
   },
   {
@@ -24,11 +37,11 @@
    "published": "2026-12-10T09:00:19+00:00",
    "url": "https://www.youtube.com/watch?v=T1RZQmjKL44",
    "shorts": false,
-   "views": 22180,
-   "likes": 135,
-   "viewsGain": 19814,
+   "views": 25144,
+   "likes": 148,
+   "viewsGain": 2964,
    "isNew": false,
-   "median": 85508,
+   "median": 85919,
    "multiple": 0.3
   },
   {
@@ -37,12 +50,12 @@
    "published": "2026-12-09T23:00:25+00:00",
    "url": "https://www.youtube.com/shorts/Hha9eZ4D64E",
    "shorts": true,
-   "views": 7583,
-   "likes": 77,
-   "viewsGain": 2078,
+   "views": 8158,
+   "likes": 85,
+   "viewsGain": 575,
    "isNew": false,
-   "median": 14433.5,
-   "multiple": 0.5
+   "median": 11525.5,
+   "multiple": 0.7
   },
   {
    "id": "RjXVD9AWjpI",
@@ -50,11 +63,11 @@
    "published": "2026-12-09T09:00:50+00:00",
    "url": "https://www.youtube.com/watch?v=RjXVD9AWjpI",
    "shorts": false,
-   "views": 26480,
-   "likes": 125,
-   "viewsGain": 1930,
+   "views": 27120,
+   "likes": 127,
+   "viewsGain": 640,
    "isNew": false,
-   "median": 85508,
+   "median": 85919,
    "multiple": 0.3
   },
   {
@@ -63,12 +76,12 @@
    "published": "2026-12-09T08:30:08+00:00",
    "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
    "shorts": false,
-   "views": 357338,
-   "likes": 1251,
-   "viewsGain": 68154,
+   "views": 377197,
+   "likes": 1334,
+   "viewsGain": 19859,
    "isNew": false,
-   "median": 85508,
-   "multiple": 4.2
+   "median": 85919,
+   "multiple": 4.4
   },
   {
    "id": "L8M3NmXCEBM",
@@ -76,12 +89,12 @@
    "published": "2026-12-09T03:00:37+00:00",
    "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
    "shorts": true,
-   "views": 41031,
-   "likes": 159,
-   "viewsGain": 1298,
+   "views": 41479,
+   "likes": 160,
+   "viewsGain": 448,
    "isNew": false,
-   "median": 14433.5,
-   "multiple": 2.8
+   "median": 11525.5,
+   "multiple": 3.6
   },
   {
    "id": "pqf71c_8Jjw",
@@ -89,11 +102,11 @@
    "published": "2026-12-08T10:09:32+00:00",
    "url": "https://www.youtube.com/watch?v=pqf71c_8Jjw",
    "shorts": false,
-   "views": 87015,
+   "views": 88099,
    "likes": 357,
-   "viewsGain": 3076,
+   "viewsGain": 1084,
    "isNew": false,
-   "median": 85508,
+   "median": 85919,
    "multiple": 1.0
   },
   {
@@ -102,11 +115,11 @@
    "published": "2026-12-08T08:30:30+00:00",
    "url": "https://www.youtube.com/watch?v=BaZttnC11cs",
    "shorts": false,
-   "views": 162979,
-   "likes": 759,
-   "viewsGain": 8261,
+   "views": 166203,
+   "likes": 768,
+   "viewsGain": 3224,
    "isNew": false,
-   "median": 85508,
+   "median": 85919,
    "multiple": 1.9
   },
   {
@@ -115,11 +128,11 @@
    "published": "2026-12-07T09:02:55+00:00",
    "url": "https://www.youtube.com/watch?v=7RZnY7OruG0",
    "shorts": false,
-   "views": 85508,
-   "likes": 588,
-   "viewsGain": 1421,
+   "views": 85919,
+   "likes": 591,
+   "viewsGain": 411,
    "isNew": false,
-   "median": 85508,
+   "median": 85919,
    "multiple": 1.0
   },
   {
@@ -128,12 +141,12 @@
    "published": "2026-12-04T23:00:15+00:00",
    "url": "https://www.youtube.com/shorts/2O_Y-twcLjY",
    "shorts": true,
-   "views": 23988,
+   "views": 24000,
    "likes": 255,
-   "viewsGain": 63,
+   "viewsGain": 12,
    "isNew": false,
-   "median": 14433.5,
-   "multiple": 1.7
+   "median": 11525.5,
+   "multiple": 2.1
   },
   {
    "id": "LaX9O7-RjdI",
@@ -141,12 +154,12 @@
    "published": "2026-12-04T10:01:52+00:00",
    "url": "https://www.youtube.com/watch?v=LaX9O7-RjdI",
    "shorts": false,
-   "views": 81381,
+   "views": 81480,
    "likes": 460,
-   "viewsGain": 228,
+   "viewsGain": 99,
    "isNew": false,
-   "median": 85508,
-   "multiple": 1.0
+   "median": 85919,
+   "multiple": 0.9
   },
   {
    "id": "yyC7C4MBdPM",
@@ -154,12 +167,12 @@
    "published": "2026-12-04T03:00:27+00:00",
    "url": "https://www.youtube.com/shorts/yyC7C4MBdPM",
    "shorts": true,
-   "views": 10305,
+   "views": 10319,
    "likes": 133,
-   "viewsGain": 32,
+   "viewsGain": 14,
    "isNew": false,
-   "median": 14433.5,
-   "multiple": 0.7
+   "median": 11525.5,
+   "multiple": 0.9
   },
   {
    "id": "u5gjwRI2hTs",
@@ -167,12 +180,12 @@
    "published": "2026-12-03T23:00:30+00:00",
    "url": "https://www.youtube.com/shorts/u5gjwRI2hTs",
    "shorts": true,
-   "views": 12712,
+   "views": 12732,
    "likes": 112,
-   "viewsGain": 35,
+   "viewsGain": 20,
    "isNew": false,
-   "median": 14433.5,
-   "multiple": 0.9
+   "median": 11525.5,
+   "multiple": 1.1
   },
   {
    "id": "jgH83ChkWr8",
@@ -180,47 +193,41 @@
    "published": "2026-12-03T09:29:26+00:00",
    "url": "https://www.youtube.com/watch?v=jgH83ChkWr8",
    "shorts": false,
-   "views": 258854,
-   "likes": 1227,
-   "viewsGain": 600,
+   "views": 259031,
+   "likes": 1228,
+   "viewsGain": 177,
    "isNew": false,
-   "median": 85508,
+   "median": 85919,
    "multiple": 3.0
-  },
-  {
-   "id": "joq2PuUJyww",
-   "title": "인간을 사냥한 아즈텍 제국? #shorts",
-   "published": "2026-12-02T23:00:39+00:00",
-   "url": "https://www.youtube.com/shorts/joq2PuUJyww",
-   "shorts": true,
-   "views": 16155,
-   "likes": 211,
-   "viewsGain": 31,
-   "isNew": false,
-   "median": 14433.5,
-   "multiple": 1.1
   }
  ],
  "viral": [
   {
    "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
    "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
-   "views": 357338,
-   "multiple": 4.2,
-   "shorts": false
-  },
-  {
-   "title": "러시아 MZ들이 동묘에?... 순식간에 유행템된 10년 전 ‘블랙야크’ / 14F",
-   "url": "https://www.youtube.com/watch?v=jgH83ChkWr8",
-   "views": 258854,
-   "multiple": 3.0,
+   "views": 377197,
+   "multiple": 4.4,
    "shorts": false
   },
   {
    "title": "곰탕과 설렁탕의 차이 #shorts",
    "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
-   "views": 41031,
-   "multiple": 2.8,
+   "views": 41479,
+   "multiple": 3.6,
+   "shorts": true
+  },
+  {
+   "title": "러시아 MZ들이 동묘에?... 순식간에 유행템된 10년 전 ‘블랙야크’ / 14F",
+   "url": "https://www.youtube.com/watch?v=jgH83ChkWr8",
+   "views": 259031,
+   "multiple": 3.0,
+   "shorts": false
+  },
+  {
+   "title": "이집트 ver. 인신공양(?) #shorts",
+   "url": "https://www.youtube.com/shorts/2O_Y-twcLjY",
+   "views": 24000,
+   "multiple": 2.1,
    "shorts": true
   }
  ]
