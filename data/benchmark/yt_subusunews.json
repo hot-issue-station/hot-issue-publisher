@@ -3,20 +3,59 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-11T15:08+09:00",
+ "checkedAt": "2026-12-11T20:54+09:00",
  "videos": [
+  {
+   "id": "w_E5d_L_sM4",
+   "title": "지금 남편은 밀랍 인형이에요",
+   "published": "2026-12-11T09:00:33+00:00",
+   "url": "https://www.youtube.com/shorts/w_E5d_L_sM4",
+   "shorts": true,
+   "views": 1030,
+   "likes": 12,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 4631.0,
+   "multiple": 0.2
+  },
+  {
+   "id": "bvfG86kGV9U",
+   "title": "아유 그렇게나 괴로웠냐",
+   "published": "2026-12-11T09:00:27+00:00",
+   "url": "https://www.youtube.com/shorts/bvfG86kGV9U",
+   "shorts": true,
+   "views": 1182,
+   "likes": 6,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 4631.0,
+   "multiple": 0.3
+  },
+  {
+   "id": "IeMP0e7rWV8",
+   "title": "어느 20대의 초라한 사랑 이야기",
+   "published": "2026-12-11T09:00:15+00:00",
+   "url": "https://www.youtube.com/shorts/IeMP0e7rWV8",
+   "shorts": true,
+   "views": 521,
+   "likes": 13,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 4631.0,
+   "multiple": 0.1
+  },
   {
    "id": "Z7ebBZ38Vus",
    "title": "생일날 선우정아가 눈물을 흘린 이유",
    "published": "2026-12-10T09:00:24+00:00",
    "url": "https://www.youtube.com/shorts/Z7ebBZ38Vus",
    "shorts": true,
-   "views": 4226,
-   "likes": 80,
-   "viewsGain": 306,
+   "views": 4650,
+   "likes": 92,
+   "viewsGain": 424,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 0.7
+   "median": 4631.0,
+   "multiple": 1.0
   },
   {
    "id": "PrIzx_gFaaA",
@@ -24,12 +63,12 @@
    "published": "2026-12-10T09:00:04+00:00",
    "url": "https://www.youtube.com/shorts/PrIzx_gFaaA",
    "shorts": true,
-   "views": 4414,
-   "likes": 89,
-   "viewsGain": 425,
+   "views": 5013,
+   "likes": 104,
+   "viewsGain": 599,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 0.8
+   "median": 4631.0,
+   "multiple": 1.1
   },
   {
    "id": "S9b4KUvSRtY",
@@ -37,12 +76,12 @@
    "published": "2026-12-10T09:00:03+00:00",
    "url": "https://www.youtube.com/shorts/S9b4KUvSRtY",
    "shorts": true,
-   "views": 4918,
-   "likes": 33,
-   "viewsGain": 388,
+   "views": 5613,
+   "likes": 43,
+   "viewsGain": 695,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 0.9
+   "median": 4631.0,
+   "multiple": 1.2
   },
   {
    "id": "5-2vGWXALkI",
@@ -50,12 +89,12 @@
    "published": "2026-12-09T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/5-2vGWXALkI",
    "shorts": true,
-   "views": 4476,
-   "likes": 37,
-   "viewsGain": 104,
+   "views": 4612,
+   "likes": 38,
+   "viewsGain": 136,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 0.8
+   "median": 4631.0,
+   "multiple": 1.0
   },
   {
    "id": "fruItdoLtp0",
@@ -63,12 +102,12 @@
    "published": "2026-12-09T09:00:20+00:00",
    "url": "https://www.youtube.com/shorts/fruItdoLtp0",
    "shorts": true,
-   "views": 3399,
-   "likes": 26,
-   "viewsGain": 1,
+   "views": 3557,
+   "likes": 29,
+   "viewsGain": 158,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 0.6
+   "median": 4631.0,
+   "multiple": 0.8
   },
   {
    "id": "e6bm2Ptvpe0",
@@ -76,12 +115,12 @@
    "published": "2026-12-09T09:00:02+00:00",
    "url": "https://www.youtube.com/shorts/e6bm2Ptvpe0",
    "shorts": true,
-   "views": 4221,
-   "likes": 45,
-   "viewsGain": 37,
+   "views": 4438,
+   "likes": 48,
+   "viewsGain": 217,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 0.7
+   "median": 4631.0,
+   "multiple": 1.0
   },
   {
    "id": "-5OgflPSy1A",
@@ -89,12 +128,12 @@
    "published": "2026-12-08T11:14:39+00:00",
    "url": "https://www.youtube.com/shorts/-5OgflPSy1A",
    "shorts": true,
-   "views": 2746,
+   "views": 2790,
    "likes": 45,
-   "viewsGain": 32,
+   "viewsGain": 44,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 0.5
+   "median": 4631.0,
+   "multiple": 0.6
   },
   {
    "id": "AQXqF4X2WpQ",
@@ -102,12 +141,12 @@
    "published": "2026-12-08T10:46:50+00:00",
    "url": "https://www.youtube.com/shorts/AQXqF4X2WpQ",
    "shorts": true,
-   "views": 11067,
-   "likes": 97,
-   "viewsGain": 123,
+   "views": 11205,
+   "likes": 98,
+   "viewsGain": 138,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 1.9
+   "median": 4631.0,
+   "multiple": 2.4
   },
   {
    "id": "viGt7oslDuw",
@@ -115,12 +154,12 @@
    "published": "2026-12-08T10:44:05+00:00",
    "url": "https://www.youtube.com/shorts/viGt7oslDuw",
    "shorts": true,
-   "views": 17389,
-   "likes": 287,
-   "viewsGain": 61,
+   "views": 17485,
+   "likes": 288,
+   "viewsGain": 96,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 3.1
+   "median": 4631.0,
+   "multiple": 3.8
   },
   {
    "id": "PWP4agEq1Zc",
@@ -128,12 +167,12 @@
    "published": "2026-12-08T10:41:58+00:00",
    "url": "https://www.youtube.com/shorts/PWP4agEq1Zc",
    "shorts": true,
-   "views": 10557,
+   "views": 10629,
    "likes": 67,
-   "viewsGain": 57,
+   "viewsGain": 72,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 1.9
+   "median": 4631.0,
+   "multiple": 2.3
   },
   {
    "id": "q_0OVZipOHE",
@@ -141,9 +180,9 @@
    "published": "2026-12-08T09:00:03+00:00",
    "url": "https://www.youtube.com/watch?v=q_0OVZipOHE",
    "shorts": false,
-   "views": 125380,
-   "likes": 1162,
-   "viewsGain": 7169,
+   "views": 133493,
+   "likes": 1189,
+   "viewsGain": 8113,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -154,59 +193,34 @@
    "published": "2026-12-05T09:00:30+00:00",
    "url": "https://www.youtube.com/shorts/Ej-G-_InAD4",
    "shorts": true,
-   "views": 7950,
+   "views": 7963,
    "likes": 97,
-   "viewsGain": 5,
+   "viewsGain": 13,
    "isNew": false,
-   "median": 5686.5,
-   "multiple": 1.4
-  },
-  {
-   "id": "51OpwhIdZt8",
-   "title": "성공한 사람들 누구나 무명 시절이 있었다",
-   "published": "2026-12-05T09:00:09+00:00",
-   "url": "https://www.youtube.com/shorts/51OpwhIdZt8",
-   "shorts": true,
-   "views": 6455,
-   "likes": 132,
-   "viewsGain": 3,
-   "isNew": false,
-   "median": 5686.5,
-   "multiple": 1.1
-  },
-  {
-   "id": "L78zsB9nfKo",
-   "title": "나랑 밥 먹을래 죽을래",
-   "published": "2026-12-05T09:00:03+00:00",
-   "url": "https://www.youtube.com/shorts/L78zsB9nfKo",
-   "shorts": true,
-   "views": 9297,
-   "likes": 108,
-   "viewsGain": 26,
-   "isNew": false,
-   "median": 5686.5,
-   "multiple": 1.6
-  },
-  {
-   "id": "HjpDfmzMr9I",
-   "title": "이렇게 사람이 망가지는 것 같아요",
-   "published": "2026-12-04T09:00:35+00:00",
-   "url": "https://www.youtube.com/shorts/HjpDfmzMr9I",
-   "shorts": true,
-   "views": 8903,
-   "likes": 120,
-   "viewsGain": 22,
-   "isNew": false,
-   "median": 5686.5,
-   "multiple": 1.6
+   "median": 4631.0,
+   "multiple": 1.7
   }
  ],
  "viral": [
   {
    "title": "지금 그 사람이 대나무 숲에서 듣고 있어",
    "url": "https://www.youtube.com/shorts/viGt7oslDuw",
-   "views": 17389,
-   "multiple": 3.1,
+   "views": 17485,
+   "multiple": 3.8,
+   "shorts": true
+  },
+  {
+   "title": "사회 초년생 커플의 현실적인 고민",
+   "url": "https://www.youtube.com/shorts/AQXqF4X2WpQ",
+   "views": 11205,
+   "multiple": 2.4,
+   "shorts": true
+  },
+  {
+   "title": "유부녀로서 동거 많이 추천합니다",
+   "url": "https://www.youtube.com/shorts/PWP4agEq1Zc",
+   "views": 10629,
+   "multiple": 2.3,
    "shorts": true
   }
  ]
