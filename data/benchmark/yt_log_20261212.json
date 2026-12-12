@@ -306,5 +306,41 @@
     "gain": 507
    }
   ]
+ },
+ {
+  "at": "2026-12-12T15:07+09:00",
+  "key": "14f",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-12T15:07+09:00",
+  "key": "subusunews",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-12T15:07+09:00",
+  "key": "vstudio",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-12T15:07+09:00",
+  "key": "syukaworld",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-12T15:07+09:00",
+  "key": "ytn",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-12T15:07+09:00",
+  "key": "storyk",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  }
 ]
