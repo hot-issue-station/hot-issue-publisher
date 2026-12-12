@@ -342,5 +342,164 @@
   "key": "storyk",
   "ok": false,
   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-12T21:07+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [
+   "ubuKo-FIGME"
+  ],
+  "top": [
+   {
+    "id": "sWygtuxswwQ",
+    "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
+    "views": 449089,
+    "gain": 14145
+   },
+   {
+    "id": "GAle6q0ikg0",
+    "title": "‘치이카와’ 뜨자 맥도날드 마비… 콜라보 상품 출시와 동시에 품절 행렬 / 14F",
+    "views": 59153,
+    "gain": 12501
+   },
+   {
+    "id": "LqkjeddwtMQ",
+    "title": "AI 번역에 ‘가짜 번역가’까지… 결국 공개 사과한 출판사 / 14F",
+    "views": 61506,
+    "gain": 3233
+   }
+  ]
+ },
+ {
+  "at": "2026-12-12T21:07+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "q_0OVZipOHE",
+    "title": "결혼 14년 차 선우정아가 말하는 결혼해서 잘 사는 부부 특징ㅣ우리 사이엔 편지가 있다2 EP.15 선우정아",
+    "views": 156225,
+    "gain": 8033
+   },
+   {
+    "id": "Z7ebBZ38Vus",
+    "title": "생일날 선우정아가 눈물을 흘린 이유",
+    "views": 7903,
+    "gain": 1302
+   },
+   {
+    "id": "bvfG86kGV9U",
+    "title": "아유 그렇게나 괴로웠냐",
+    "views": 4331,
+    "gain": 1147
+   }
+  ]
+ },
+ {
+  "at": "2026-12-12T21:07+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-12T21:07+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [
+   "IFvr6qy9Hng"
+  ],
+  "top": [
+   {
+    "id": "LtmK6yGbmPg",
+    "title": "꿈꾸던 평단이 되었나요?",
+    "views": 243916,
+    "gain": 54379
+   },
+   {
+    "id": "2jrTZqS9zw4",
+    "title": "요즘 나 빼고 다 결혼하는듯? | 무두절 EP.2",
+    "views": 278614,
+    "gain": 20228
+   },
+   {
+    "id": "EqdfAdLcDbk",
+    "title": "책 홍보해달라고",
+    "views": 167674,
+    "gain": 14993
+   }
+  ]
+ },
+ {
+  "at": "2026-12-12T21:07+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "KUQ6zRyE1rU",
+   "jmh8M6KWXCk",
+   "HGnuBuFue9k",
+   "1M5x5u9tCSw",
+   "AXVpjNjf2kU",
+   "H-ivBpP1gOo",
+   "zpJ9NqckmXM",
+   "Qf4M88c8Vas",
+   "XIBKKGI2U28",
+   "9hQrFElNt5M",
+   "_YzX7kBpRys",
+   "B7hgW7eB74s",
+   "IuUbi1kK1kU",
+   "85-18YdDRqw",
+   "4BcPzu9iuK0"
+  ],
+  "top": [
+   {
+    "id": "AXVpjNjf2kU",
+    "title": "\"경제 대공황 상태\" 이란 또 '셧다운'…미국, 사실상 '승리 선언' [에디터픽] / YTN",
+    "views": 247715,
+    "gain": null
+   },
+   {
+    "id": "zpJ9NqckmXM",
+    "title": "미국 핵우산 못 믿는다...기어이 60년 지킨 원칙까지 깬 일본 [에디터픽] / YTN",
+    "views": 85767,
+    "gain": null
+   },
+   {
+    "id": "IuUbi1kK1kU",
+    "title": "흙바닥 슬로프에 30cm 눈...스키장마다 희비 엇갈려 / YTN",
+    "views": 21283,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-12T21:07+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [
+   "Gn-mchT84Bk"
+  ],
+  "top": [
+   {
+    "id": "ilJ3vj6JZ70",
+    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
+    "views": 274025,
+    "gain": 2239
+   },
+   {
+    "id": "WqdTGW0xN0U",
+    "title": "양현준 유로파리그 득점 미친 반응 - 벼랑 끝 탈출 셀틱 3대2 승리 AC밀란과 승점 동률",
+    "views": 18489,
+    "gain": 1973
+   },
+   {
+    "id": "g1YNBQxQ6bg",
+    "title": "손흥민 절친 모우라 은퇴의 기로에서 - 득점왕 만들어준 고마운 친구의 안타까운 근황",
+    "views": 249377,
+    "gain": 1880
+   }
+  ]
  }
 ]
