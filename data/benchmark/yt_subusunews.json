@@ -3,7 +3,7 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-13T13:53+09:00",
+ "checkedAt": "2026-12-13T18:53+09:00",
  "videos": [
   {
    "id": "w_E5d_L_sM4",
@@ -11,11 +11,11 @@
    "published": "2026-12-11T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/w_E5d_L_sM4",
    "shorts": true,
-   "views": 4879,
-   "likes": 40,
-   "viewsGain": 259,
+   "views": 5053,
+   "likes": 42,
+   "viewsGain": 174,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 0.8
   },
   {
@@ -24,11 +24,11 @@
    "published": "2026-12-11T09:00:27+00:00",
    "url": "https://www.youtube.com/shorts/bvfG86kGV9U",
    "shorts": true,
-   "views": 5396,
-   "likes": 40,
-   "viewsGain": 292,
+   "views": 5756,
+   "likes": 44,
+   "viewsGain": 360,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 0.9
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-11T09:00:15+00:00",
    "url": "https://www.youtube.com/shorts/IeMP0e7rWV8",
    "shorts": true,
-   "views": 4104,
-   "likes": 85,
-   "viewsGain": 151,
+   "views": 4204,
+   "likes": 87,
+   "viewsGain": 100,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 0.7
   },
   {
@@ -50,12 +50,12 @@
    "published": "2026-12-10T09:00:24+00:00",
    "url": "https://www.youtube.com/shorts/Z7ebBZ38Vus",
    "shorts": true,
-   "views": 9277,
-   "likes": 232,
-   "viewsGain": 311,
+   "views": 9800,
+   "likes": 244,
+   "viewsGain": 523,
    "isNew": false,
-   "median": 6030.5,
-   "multiple": 1.5
+   "median": 6215.0,
+   "multiple": 1.6
   },
   {
    "id": "PrIzx_gFaaA",
@@ -63,11 +63,11 @@
    "published": "2026-12-10T09:00:04+00:00",
    "url": "https://www.youtube.com/shorts/PrIzx_gFaaA",
    "shorts": true,
-   "views": 6492,
-   "likes": 146,
-   "viewsGain": 142,
+   "views": 6674,
+   "likes": 149,
+   "viewsGain": 182,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 1.1
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-10T09:00:03+00:00",
    "url": "https://www.youtube.com/shorts/S9b4KUvSRtY",
    "shorts": true,
-   "views": 7653,
+   "views": 7895,
    "likes": 61,
-   "viewsGain": 170,
+   "viewsGain": 242,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 1.3
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-09T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/5-2vGWXALkI",
    "shorts": true,
-   "views": 5569,
-   "likes": 53,
-   "viewsGain": 51,
+   "views": 5615,
+   "likes": 54,
+   "viewsGain": 46,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 0.9
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-09T09:00:20+00:00",
    "url": "https://www.youtube.com/shorts/fruItdoLtp0",
    "shorts": true,
-   "views": 3913,
-   "likes": 33,
-   "viewsGain": 12,
+   "views": 3946,
+   "likes": 34,
+   "viewsGain": 33,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 0.6
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-09T09:00:02+00:00",
    "url": "https://www.youtube.com/shorts/e6bm2Ptvpe0",
    "shorts": true,
-   "views": 5084,
+   "views": 5097,
    "likes": 53,
-   "viewsGain": 24,
+   "viewsGain": 13,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 0.8
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-08T11:14:39+00:00",
    "url": "https://www.youtube.com/shorts/-5OgflPSy1A",
    "shorts": true,
-   "views": 2921,
-   "likes": 46,
-   "viewsGain": 2,
+   "views": 2939,
+   "likes": 47,
+   "viewsGain": 18,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 0.5
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-08T10:46:50+00:00",
    "url": "https://www.youtube.com/shorts/AQXqF4X2WpQ",
    "shorts": true,
-   "views": 12117,
-   "likes": 99,
-   "viewsGain": 31,
+   "views": 12208,
+   "likes": 100,
+   "viewsGain": 91,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 2.0
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-08T10:44:05+00:00",
    "url": "https://www.youtube.com/shorts/viGt7oslDuw",
    "shorts": true,
-   "views": 18233,
-   "likes": 296,
-   "viewsGain": 58,
+   "views": 18337,
+   "likes": 297,
+   "viewsGain": 104,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 3.0
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-08T10:41:58+00:00",
    "url": "https://www.youtube.com/shorts/PWP4agEq1Zc",
    "shorts": true,
-   "views": 10945,
+   "views": 10968,
    "likes": 69,
-   "viewsGain": 6,
+   "viewsGain": 23,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 1.8
   },
   {
@@ -180,9 +180,9 @@
    "published": "2026-12-08T09:00:03+00:00",
    "url": "https://www.youtube.com/watch?v=q_0OVZipOHE",
    "shorts": false,
-   "views": 180970,
-   "likes": 1297,
-   "viewsGain": 5580,
+   "views": 185475,
+   "likes": 1312,
+   "viewsGain": 4505,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -193,11 +193,11 @@
    "published": "2026-12-05T09:00:30+00:00",
    "url": "https://www.youtube.com/shorts/Ej-G-_InAD4",
    "shorts": true,
-   "views": 8045,
+   "views": 8049,
    "likes": 98,
-   "viewsGain": 7,
+   "viewsGain": 4,
    "isNew": false,
-   "median": 6030.5,
+   "median": 6215.0,
    "multiple": 1.3
   }
  ],
@@ -205,14 +205,14 @@
   {
    "title": "지금 그 사람이 대나무 숲에서 듣고 있어",
    "url": "https://www.youtube.com/shorts/viGt7oslDuw",
-   "views": 18233,
+   "views": 18337,
    "multiple": 3.0,
    "shorts": true
   },
   {
    "title": "사회 초년생 커플의 현실적인 고민",
    "url": "https://www.youtube.com/shorts/AQXqF4X2WpQ",
-   "views": 12117,
+   "views": 12208,
    "multiple": 2.0,
    "shorts": true
   }

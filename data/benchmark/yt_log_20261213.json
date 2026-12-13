@@ -457,5 +457,160 @@
     "gain": 449
    }
   ]
+ },
+ {
+  "at": "2026-12-13T18:53+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "sWygtuxswwQ",
+    "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
+    "views": 477119,
+    "gain": 7690
+   },
+   {
+    "id": "GAle6q0ikg0",
+    "title": "‘치이카와’ 뜨자 맥도날드 마비… 콜라보 상품 출시와 동시에 품절 행렬 / 14F",
+    "views": 72759,
+    "gain": 3462
+   },
+   {
+    "id": "1aj-Zqs29SA",
+    "title": "디지털 세상이 익숙한 요즘 10대들… 인문의 힘을 키우는 캠프에 가봤습니다 (W. 정형석)  / 14F",
+    "views": 31814,
+    "gain": 3115
+   }
+  ]
+ },
+ {
+  "at": "2026-12-13T18:53+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "q_0OVZipOHE",
+    "title": "결혼 14년 차 선우정아가 말하는 결혼해서 잘 사는 부부 특징ㅣ우리 사이엔 편지가 있다2 EP.15 선우정아",
+    "views": 185475,
+    "gain": 4505
+   },
+   {
+    "id": "Z7ebBZ38Vus",
+    "title": "생일날 선우정아가 눈물을 흘린 이유",
+    "views": 9800,
+    "gain": 523
+   },
+   {
+    "id": "bvfG86kGV9U",
+    "title": "아유 그렇게나 괴로웠냐",
+    "views": 5756,
+    "gain": 360
+   }
+  ]
+ },
+ {
+  "at": "2026-12-13T18:53+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-13T18:53+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "IFvr6qy9Hng",
+    "title": "그 많은 종목을 공부해서 알아서 투자하겠다고?",
+    "views": 333650,
+    "gain": 59315
+   },
+   {
+    "id": "LtmK6yGbmPg",
+    "title": "꿈꾸던 평단이 되었나요?",
+    "views": 292608,
+    "gain": 14261
+   },
+   {
+    "id": "2jrTZqS9zw4",
+    "title": "요즘 나 빼고 다 결혼하는듯? | 무두절 EP.2",
+    "views": 304887,
+    "gain": 9612
+   }
+  ]
+ },
+ {
+  "at": "2026-12-13T18:53+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "xWelHScrLAw",
+   "lUZ9zz7W-9c",
+   "PPjS0NfD2jc",
+   "-RlWrtso0zk",
+   "nMYOrc0vHeg",
+   "fVX9mIgZu-k",
+   "yzCaY5e7_FU",
+   "BvQfNdnWg-I",
+   "xOXNjaqfrEY",
+   "DVnHjC7cGYU",
+   "8QYAQ_rN1W4",
+   "xQOyIJTEjN0",
+   "fWgBts9IRo0",
+   "W9rUt3zy2Zw",
+   "M3zgxNwCWd4"
+  ],
+  "top": [
+   {
+    "id": "M3zgxNwCWd4",
+    "title": "사퇴 압박 받는 한준호...민주, 내일 보고서 채택 추진 / YTN",
+    "views": 7914,
+    "gain": null
+   },
+   {
+    "id": "PPjS0NfD2jc",
+    "title": "160년 난제도 몇 시간 만에…AI 잇단 증명에 수학계 '충격' [지금이뉴스] / YTN",
+    "views": 3872,
+    "gain": null
+   },
+   {
+    "id": "xQOyIJTEjN0",
+    "title": "\"남 60%·여 50% 결혼해야\"...\"범죄가 불안\" 인식 ↑ / YTN",
+    "views": 2248,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-13T18:53+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [
+   "VK-F2COVjoQ"
+  ],
+  "top": [
+   {
+    "id": "Gn-mchT84Bk",
+    "title": "손흥민 전 세계가 말하는 놀라운 인성 - 한국팬 만나자 90도 인사 해버린 슈퍼 스타",
+    "views": 47625,
+    "gain": 4068
+   },
+   {
+    "id": "ilJ3vj6JZ70",
+    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
+    "views": 278654,
+    "gain": 1360
+   },
+   {
+    "id": "g1YNBQxQ6bg",
+    "title": "손흥민 절친 모우라 은퇴의 기로에서 - 득점왕 만들어준 고마운 친구의 안타까운 근황",
+    "views": 252291,
+    "gain": 545
+   }
+  ]
  }
 ]
