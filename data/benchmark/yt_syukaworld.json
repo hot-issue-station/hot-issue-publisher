@@ -3,20 +3,20 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-14T19:27+09:00",
+ "checkedAt": "2026-12-15T07:06+09:00",
  "videos": [
   {
    "id": "3uHO1Kah18E",
-   "title": "황동현 '코스피 Top 10, 1년간 어떻게 바뀌었나?'ㅣ니니 '이삭토스트 알바생의 브이로그가 국장을 뒤흔들었다'ㅣ곽상준 '역대급 변동성 26년, 27년은 어떻게 대응할까'",
-   "published": "2026-12-14T09:08:06+00:00",
+   "title": "황동현 '코스피 Top 10, 1년간 어떻게 바뀌었나?'ㅣ곽상준 '역대급 변동성 26년, 27년은 어떻게 대응할까'",
+   "published": "2026-12-14T12:10:49+00:00",
    "url": "https://www.youtube.com/watch?v=3uHO1Kah18E",
    "shorts": false,
-   "views": 7376,
-   "likes": 252,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 284107,
-   "multiple": 0.0
+   "views": 119112,
+   "likes": 1046,
+   "viewsGain": 111736,
+   "isNew": false,
+   "median": 287709,
+   "multiple": 0.4
   },
   {
    "id": "A82xrcHZq2Y",
@@ -24,12 +24,12 @@
    "published": "2026-12-14T03:06:45+00:00",
    "url": "https://www.youtube.com/shorts/A82xrcHZq2Y",
    "shorts": true,
-   "views": 32646,
-   "likes": 287,
-   "viewsGain": 28009,
+   "views": 74115,
+   "likes": 461,
+   "viewsGain": 41469,
    "isNew": false,
-   "median": 109298.5,
-   "multiple": 0.3
+   "median": 110286.0,
+   "multiple": 0.7
   },
   {
    "id": "IFvr6qy9Hng",
@@ -37,11 +37,11 @@
    "published": "2026-12-12T09:00:36+00:00",
    "url": "https://www.youtube.com/watch?v=IFvr6qy9Hng",
    "shorts": false,
-   "views": 428726,
-   "likes": 1535,
-   "viewsGain": 17830,
+   "views": 441735,
+   "likes": 1561,
+   "viewsGain": 13009,
    "isNew": false,
-   "median": 284107,
+   "median": 287709,
    "multiple": 1.5
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-11T09:00:33+00:00",
    "url": "https://www.youtube.com/watch?v=LtmK6yGbmPg",
    "shorts": false,
-   "views": 336262,
-   "likes": 1691,
-   "viewsGain": 11705,
+   "views": 344953,
+   "likes": 1732,
+   "viewsGain": 8691,
    "isNew": false,
-   "median": 284107,
+   "median": 287709,
    "multiple": 1.2
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-11T08:00:22+00:00",
    "url": "https://www.youtube.com/shorts/EqdfAdLcDbk",
    "shorts": true,
-   "views": 182448,
-   "likes": 3611,
-   "viewsGain": 2206,
+   "views": 185141,
+   "likes": 3645,
+   "viewsGain": 2693,
    "isNew": false,
-   "median": 109298.5,
+   "median": 110286.0,
    "multiple": 1.7
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-11T07:36:49+00:00",
    "url": "https://www.youtube.com/watch?v=CN4OvvWnQzs",
    "shorts": false,
-   "views": 117990,
-   "likes": 507,
-   "viewsGain": 704,
+   "views": 118605,
+   "likes": 508,
+   "viewsGain": 615,
    "isNew": false,
-   "median": 284107,
+   "median": 287709,
    "multiple": 0.4
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-10T09:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=2jrTZqS9zw4",
    "shorts": false,
-   "views": 329359,
-   "likes": 1984,
-   "viewsGain": 7311,
+   "views": 337580,
+   "likes": 2011,
+   "viewsGain": 8221,
    "isNew": false,
-   "median": 284107,
+   "median": 287709,
    "multiple": 1.2
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-10T08:30:18+00:00",
    "url": "https://www.youtube.com/shorts/2Xqg3TywxOc",
    "shorts": true,
-   "views": 120912,
-   "likes": 791,
-   "viewsGain": 1468,
+   "views": 123622,
+   "likes": 804,
+   "viewsGain": 2710,
    "isNew": false,
-   "median": 109298.5,
+   "median": 110286.0,
    "multiple": 1.1
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-10T08:00:01+00:00",
    "url": "https://www.youtube.com/shorts/N7nXMJST95Y",
    "shorts": true,
-   "views": 86473,
-   "likes": 488,
-   "viewsGain": 1140,
+   "views": 87845,
+   "likes": 493,
+   "viewsGain": 1372,
    "isNew": false,
-   "median": 109298.5,
+   "median": 110286.0,
    "multiple": 0.8
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-10T06:40:45+00:00",
    "url": "https://www.youtube.com/watch?v=SWx3noBx2kE",
    "shorts": false,
-   "views": 120534,
-   "likes": 767,
-   "viewsGain": 175,
+   "views": 120839,
+   "likes": 768,
+   "viewsGain": 305,
    "isNew": false,
-   "median": 284107,
+   "median": 287709,
    "multiple": 0.4
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-10T02:36:08+00:00",
    "url": "https://www.youtube.com/shorts/Uw7qzaVCvRU",
    "shorts": true,
-   "views": 109092,
-   "likes": 618,
-   "viewsGain": 987,
+   "views": 110439,
+   "likes": 622,
+   "viewsGain": 1347,
    "isNew": false,
-   "median": 109298.5,
+   "median": 110286.0,
    "multiple": 1.0
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-09T09:00:00+00:00",
    "url": "https://www.youtube.com/watch?v=i29nWtN_wIs",
    "shorts": false,
-   "views": 284107,
-   "likes": 1716,
-   "viewsGain": 3932,
+   "views": 287709,
+   "likes": 1723,
+   "viewsGain": 3602,
    "isNew": false,
-   "median": 284107,
+   "median": 287709,
    "multiple": 1.0
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-09T06:44:20+00:00",
    "url": "https://www.youtube.com/watch?v=aNhVSJATPvk",
    "shorts": false,
-   "views": 122642,
-   "likes": 832,
-   "viewsGain": 191,
+   "views": 122897,
+   "likes": 831,
+   "viewsGain": 255,
    "isNew": false,
-   "median": 284107,
+   "median": 287709,
    "multiple": 0.4
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-09T03:00:28+00:00",
    "url": "https://www.youtube.com/shorts/l9aAszvJYUo",
    "shorts": true,
-   "views": 109505,
-   "likes": 892,
-   "viewsGain": 413,
+   "views": 110133,
+   "likes": 894,
+   "viewsGain": 628,
    "isNew": false,
-   "median": 109298.5,
+   "median": 110286.0,
    "multiple": 1.0
   },
   {
@@ -193,12 +193,12 @@
    "published": "2026-12-08T09:30:28+00:00",
    "url": "https://www.youtube.com/watch?v=Sg0VPa-cIi0",
    "shorts": false,
-   "views": 299843,
-   "likes": 1836,
-   "viewsGain": 1535,
+   "views": 300959,
+   "likes": 1839,
+   "viewsGain": 1116,
    "isNew": false,
-   "median": 284107,
-   "multiple": 1.1
+   "median": 287709,
+   "multiple": 1.0
   }
  ],
  "viral": []

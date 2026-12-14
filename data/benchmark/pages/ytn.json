@@ -1,9 +1,17 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-14T19:27+09:00",
+ "checkedAt": "2026-12-15T07:06+09:00",
  "subscribers": "544만",
  "videos": [
+  {
+   "id": "7l1op1eX0fg",
+   "title": "변호사가 AI에 사건 자료 200개를 넣어봤더니 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "7Vt23FCEmAQ",
    "title": "아빠 나 유엔 대사 하기 싫어 #shorts / YTN",
@@ -311,14 +319,6 @@
   {
    "id": "rcVRbAEtro4",
    "title": "프랑스 할머니 : 이거지 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "rrkCF9fEN50",
-   "title": "시리얼 아닙니다 #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",

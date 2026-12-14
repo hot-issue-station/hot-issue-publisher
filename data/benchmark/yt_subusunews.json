@@ -3,20 +3,46 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-14T19:27+09:00",
+ "checkedAt": "2026-12-15T07:06+09:00",
  "videos": [
+  {
+   "id": "T-CzAI56gqA",
+   "title": "2026 연말 파티는 스포티파이 Wrapped 파티로",
+   "published": "2026-12-14T10:47:59+00:00",
+   "url": "https://www.youtube.com/shorts/T-CzAI56gqA",
+   "shorts": true,
+   "views": 1182,
+   "likes": 3,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 6345,
+   "multiple": 0.2
+  },
+  {
+   "id": "5U_8dA3BYGg",
+   "title": "선우정아가 뮤지션들의 뮤지션인 이유",
+   "published": "2026-12-14T10:44:49+00:00",
+   "url": "https://www.youtube.com/shorts/5U_8dA3BYGg",
+   "shorts": true,
+   "views": 1404,
+   "likes": 7,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 6345,
+   "multiple": 0.2
+  },
   {
    "id": "w_E5d_L_sM4",
    "title": "지금 남편은 밀랍 인형이에요",
    "published": "2026-12-11T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/w_E5d_L_sM4",
    "shorts": true,
-   "views": 6059,
-   "likes": 54,
-   "viewsGain": 291,
+   "views": 6345,
+   "likes": 56,
+   "viewsGain": 286,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 0.8
+   "median": 6345,
+   "multiple": 1.0
   },
   {
    "id": "bvfG86kGV9U",
@@ -24,12 +50,12 @@
    "published": "2026-12-11T09:00:27+00:00",
    "url": "https://www.youtube.com/shorts/bvfG86kGV9U",
    "shorts": true,
-   "views": 7081,
-   "likes": 55,
-   "viewsGain": 181,
+   "views": 7390,
+   "likes": 58,
+   "viewsGain": 309,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 1.0
+   "median": 6345,
+   "multiple": 1.2
   },
   {
    "id": "IeMP0e7rWV8",
@@ -37,12 +63,12 @@
    "published": "2026-12-11T09:00:15+00:00",
    "url": "https://www.youtube.com/shorts/IeMP0e7rWV8",
    "shorts": true,
-   "views": 5229,
-   "likes": 104,
-   "viewsGain": 135,
+   "views": 5355,
+   "likes": 107,
+   "viewsGain": 126,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 0.7
+   "median": 6345,
+   "multiple": 0.8
   },
   {
    "id": "Z7ebBZ38Vus",
@@ -50,12 +76,12 @@
    "published": "2026-12-10T09:00:24+00:00",
    "url": "https://www.youtube.com/shorts/Z7ebBZ38Vus",
    "shorts": true,
-   "views": 11641,
-   "likes": 281,
-   "viewsGain": 331,
+   "views": 11848,
+   "likes": 284,
+   "viewsGain": 207,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 1.6
+   "median": 6345,
+   "multiple": 1.9
   },
   {
    "id": "PrIzx_gFaaA",
@@ -63,12 +89,12 @@
    "published": "2026-12-10T09:00:04+00:00",
    "url": "https://www.youtube.com/shorts/PrIzx_gFaaA",
    "shorts": true,
-   "views": 7259,
+   "views": 7303,
    "likes": 165,
-   "viewsGain": 117,
+   "viewsGain": 44,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 1.0
+   "median": 6345,
+   "multiple": 1.2
   },
   {
    "id": "S9b4KUvSRtY",
@@ -76,12 +102,12 @@
    "published": "2026-12-10T09:00:03+00:00",
    "url": "https://www.youtube.com/shorts/S9b4KUvSRtY",
    "shorts": true,
-   "views": 8646,
+   "views": 8703,
    "likes": 69,
-   "viewsGain": 126,
+   "viewsGain": 57,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 1.2
+   "median": 6345,
+   "multiple": 1.4
   },
   {
    "id": "5-2vGWXALkI",
@@ -89,24 +115,24 @@
    "published": "2026-12-09T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/5-2vGWXALkI",
    "shorts": true,
-   "views": 5682,
+   "views": 5705,
    "likes": 55,
-   "viewsGain": 9,
+   "viewsGain": 23,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 0.8
+   "median": 6345,
+   "multiple": 0.9
   },
   {
    "id": "fruItdoLtp0",
-   "title": "우리는 서로한테 가장 가까운 영혼이니까",
+   "title": "선우정아 '동거' 작곡 비하인드",
    "published": "2026-12-09T09:00:20+00:00",
    "url": "https://www.youtube.com/shorts/fruItdoLtp0",
    "shorts": true,
-   "views": 4006,
+   "views": 4033,
    "likes": 36,
-   "viewsGain": 11,
+   "viewsGain": 27,
    "isNew": false,
-   "median": 7170.0,
+   "median": 6345,
    "multiple": 0.6
   },
   {
@@ -115,12 +141,12 @@
    "published": "2026-12-09T09:00:02+00:00",
    "url": "https://www.youtube.com/shorts/e6bm2Ptvpe0",
    "shorts": true,
-   "views": 5146,
+   "views": 5152,
    "likes": 54,
-   "viewsGain": 7,
+   "viewsGain": 6,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 0.7
+   "median": 6345,
+   "multiple": 0.8
   },
   {
    "id": "-5OgflPSy1A",
@@ -128,12 +154,12 @@
    "published": "2026-12-08T11:14:39+00:00",
    "url": "https://www.youtube.com/shorts/-5OgflPSy1A",
    "shorts": true,
-   "views": 2995,
+   "views": 3030,
    "likes": 48,
-   "viewsGain": 7,
+   "viewsGain": 35,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 0.4
+   "median": 6345,
+   "multiple": 0.5
   },
   {
    "id": "AQXqF4X2WpQ",
@@ -141,12 +167,12 @@
    "published": "2026-12-08T10:46:50+00:00",
    "url": "https://www.youtube.com/shorts/AQXqF4X2WpQ",
    "shorts": true,
-   "views": 13404,
-   "likes": 104,
-   "viewsGain": 298,
+   "views": 13759,
+   "likes": 106,
+   "viewsGain": 355,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 1.9
+   "median": 6345,
+   "multiple": 2.2
   },
   {
    "id": "viGt7oslDuw",
@@ -154,12 +180,12 @@
    "published": "2026-12-08T10:44:05+00:00",
    "url": "https://www.youtube.com/shorts/viGt7oslDuw",
    "shorts": true,
-   "views": 18760,
-   "likes": 303,
-   "viewsGain": 90,
+   "views": 18854,
+   "likes": 305,
+   "viewsGain": 94,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 2.6
+   "median": 6345,
+   "multiple": 3.0
   },
   {
    "id": "PWP4agEq1Zc",
@@ -167,46 +193,27 @@
    "published": "2026-12-08T10:41:58+00:00",
    "url": "https://www.youtube.com/shorts/PWP4agEq1Zc",
    "shorts": true,
-   "views": 11196,
+   "views": 11294,
    "likes": 71,
-   "viewsGain": 57,
+   "viewsGain": 98,
    "isNew": false,
-   "median": 7170.0,
-   "multiple": 1.6
-  },
-  {
-   "id": "q_0OVZipOHE",
-   "title": "결혼 14년 차 선우정아가 말하는 결혼해서 잘 사는 부부 특징ㅣ우리 사이엔 편지가 있다2 EP.15 선우정아",
-   "published": "2026-12-08T09:00:03+00:00",
-   "url": "https://www.youtube.com/watch?v=q_0OVZipOHE",
-   "shorts": false,
-   "views": 215556,
-   "likes": 1367,
-   "viewsGain": 5683,
-   "isNew": false,
-   "median": null,
-   "multiple": null
-  },
-  {
-   "id": "Ej-G-_InAD4",
-   "title": "우리 모두 의식적으로 둥글어진 게 아닐까",
-   "published": "2026-12-05T09:00:30+00:00",
-   "url": "https://www.youtube.com/shorts/Ej-G-_InAD4",
-   "shorts": true,
-   "views": 8111,
-   "likes": 98,
-   "viewsGain": 4,
-   "isNew": false,
-   "median": 7170.0,
-   "multiple": 1.1
+   "median": 6345,
+   "multiple": 1.8
   }
  ],
  "viral": [
   {
    "title": "지금 그 사람이 대나무 숲에서 듣고 있어",
    "url": "https://www.youtube.com/shorts/viGt7oslDuw",
-   "views": 18760,
-   "multiple": 2.6,
+   "views": 18854,
+   "multiple": 3.0,
+   "shorts": true
+  },
+  {
+   "title": "사회 초년생 커플의 현실적인 고민",
+   "url": "https://www.youtube.com/shorts/AQXqF4X2WpQ",
+   "views": 13759,
+   "multiple": 2.2,
    "shorts": true
   }
  ]
