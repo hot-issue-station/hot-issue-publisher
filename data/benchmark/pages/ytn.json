@@ -1,9 +1,17 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-15T19:18+09:00",
+ "checkedAt": "2026-12-16T01:24+09:00",
  "subscribers": "544만",
  "videos": [
+  {
+   "id": "e227seyBqBM",
+   "title": "쉿, 출근하는 거 비밀이에요 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "-POGeQX2drA",
    "title": "'스시자로' 결국 제동? #shorts / YTN",
@@ -311,14 +319,6 @@
   {
    "id": "96mOR-uSwxg",
    "title": "딸은 구글 아빠는 그냥 회장 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "WpsFkrmuV0Y",
-   "title": "'하늘을 나는 집' #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",
