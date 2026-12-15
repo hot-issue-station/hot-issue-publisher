@@ -154,5 +154,61 @@
     "gain": 2441
    }
   ]
+ },
+ {
+  "at": "2026-12-15T16:01+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "-nwKqT3_hkI",
+    "title": "미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
+    "views": 159129,
+    "gain": 31826
+   },
+   {
+    "id": "qPTVB_Jzqug",
+    "title": "잘 지내는 줄 알았는데… 16개월 만에 세상 떠난 아기 원숭이 ‘펀치’ / 14F",
+    "views": 41451,
+    "gain": 5601
+   },
+   {
+    "id": "sWygtuxswwQ",
+    "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
+    "views": 518343,
+    "gain": 5346
+   }
+  ]
+ },
+ {
+  "at": "2026-12-15T16:01+09:00",
+  "key": "subusunews",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-15T16:01+09:00",
+  "key": "vstudio",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-15T16:01+09:00",
+  "key": "syukaworld",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-15T16:01+09:00",
+  "key": "ytn",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-15T16:01+09:00",
+  "key": "storyk",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  }
 ]

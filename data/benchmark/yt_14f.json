@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-15T07:06+09:00",
+ "checkedAt": "2026-12-15T16:01+09:00",
  "videos": [
   {
    "id": "qPTVB_Jzqug",
@@ -11,12 +11,12 @@
    "published": "2026-12-14T09:29:47+00:00",
    "url": "https://www.youtube.com/watch?v=qPTVB_Jzqug",
    "shorts": false,
-   "views": 35850,
-   "likes": 181,
-   "viewsGain": 35113,
+   "views": 41451,
+   "likes": 207,
+   "viewsGain": 5601,
    "isNew": false,
-   "median": 72136,
-   "multiple": 0.5
+   "median": 74008,
+   "multiple": 0.6
   },
   {
    "id": "-nwKqT3_hkI",
@@ -24,12 +24,12 @@
    "published": "2026-12-14T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
    "shorts": false,
-   "views": 127303,
-   "likes": 685,
-   "viewsGain": 121268,
+   "views": 159129,
+   "likes": 835,
+   "viewsGain": 31826,
    "isNew": false,
-   "median": 72136,
-   "multiple": 1.8
+   "median": 74008,
+   "multiple": 2.2
   },
   {
    "id": "ubuKo-FIGME",
@@ -37,12 +37,12 @@
    "published": "2026-12-12T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/ubuKo-FIGME",
    "shorts": true,
-   "views": 4019,
+   "views": 4075,
    "likes": 22,
-   "viewsGain": 204,
+   "viewsGain": 56,
    "isNew": false,
-   "median": 11321.0,
-   "multiple": 0.4
+   "median": 11731.0,
+   "multiple": 0.3
   },
   {
    "id": "EcOdWU4zhDg",
@@ -50,11 +50,11 @@
    "published": "2026-12-11T23:00:38+00:00",
    "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
    "shorts": true,
-   "views": 11076,
-   "likes": 143,
-   "viewsGain": 937,
+   "views": 11872,
+   "likes": 147,
+   "viewsGain": 796,
    "isNew": false,
-   "median": 11321.0,
+   "median": 11731.0,
    "multiple": 1.0
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-11T08:55:59+00:00",
    "url": "https://www.youtube.com/watch?v=GAle6q0ikg0",
    "shorts": false,
-   "views": 84889,
-   "likes": 355,
-   "viewsGain": 3292,
+   "views": 86216,
+   "likes": 360,
+   "viewsGain": 1327,
    "isNew": false,
-   "median": 72136,
+   "median": 74008,
    "multiple": 1.2
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-11T07:00:12+00:00",
    "url": "https://www.youtube.com/watch?v=1aj-Zqs29SA",
    "shorts": false,
-   "views": 69973,
-   "likes": 131,
-   "viewsGain": 21395,
+   "views": 74008,
+   "likes": 136,
+   "viewsGain": 4035,
    "isNew": false,
-   "median": 72136,
+   "median": 74008,
    "multiple": 1.0
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-11T04:00:00+00:00",
    "url": "https://www.youtube.com/shorts/AJK1V-8UlHM",
    "shorts": true,
-   "views": 4987,
+   "views": 5028,
    "likes": 29,
-   "viewsGain": 107,
+   "viewsGain": 41,
    "isNew": false,
-   "median": 11321.0,
+   "median": 11731.0,
    "multiple": 0.4
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-10T23:00:17+00:00",
    "url": "https://www.youtube.com/shorts/D2fot4NoOeg",
    "shorts": true,
-   "views": 11848,
+   "views": 12133,
    "likes": 104,
-   "viewsGain": 522,
+   "viewsGain": 285,
    "isNew": false,
-   "median": 11321.0,
+   "median": 11731.0,
    "multiple": 1.0
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-10T09:50:37+00:00",
    "url": "https://www.youtube.com/watch?v=LqkjeddwtMQ",
    "shorts": false,
-   "views": 72136,
-   "likes": 328,
-   "viewsGain": 1367,
+   "views": 72763,
+   "likes": 332,
+   "viewsGain": 627,
    "isNew": false,
-   "median": 72136,
+   "median": 74008,
    "multiple": 1.0
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-10T09:00:19+00:00",
    "url": "https://www.youtube.com/watch?v=T1RZQmjKL44",
    "shorts": false,
-   "views": 45147,
-   "likes": 235,
-   "viewsGain": 686,
+   "views": 45592,
+   "likes": 238,
+   "viewsGain": 445,
    "isNew": false,
-   "median": 72136,
+   "median": 74008,
    "multiple": 0.6
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-09T23:00:25+00:00",
    "url": "https://www.youtube.com/shorts/Hha9eZ4D64E",
    "shorts": true,
-   "views": 11566,
+   "views": 11590,
    "likes": 102,
-   "viewsGain": 109,
+   "viewsGain": 24,
    "isNew": false,
-   "median": 11321.0,
+   "median": 11731.0,
    "multiple": 1.0
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-09T09:00:50+00:00",
    "url": "https://www.youtube.com/watch?v=RjXVD9AWjpI",
    "shorts": false,
-   "views": 31747,
-   "likes": 138,
-   "viewsGain": 221,
+   "views": 31814,
+   "likes": 139,
+   "viewsGain": 67,
    "isNew": false,
-   "median": 72136,
+   "median": 74008,
    "multiple": 0.4
   },
   {
@@ -167,12 +167,12 @@
    "published": "2026-12-09T08:30:08+00:00",
    "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
    "shorts": false,
-   "views": 512997,
-   "likes": 2212,
-   "viewsGain": 9487,
+   "views": 518343,
+   "likes": 2265,
+   "viewsGain": 5346,
    "isNew": false,
-   "median": 72136,
-   "multiple": 7.1
+   "median": 74008,
+   "multiple": 7.0
   },
   {
    "id": "L8M3NmXCEBM",
@@ -180,12 +180,12 @@
    "published": "2026-12-09T03:00:37+00:00",
    "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
    "shorts": true,
-   "views": 44636,
+   "views": 44704,
    "likes": 166,
-   "viewsGain": 122,
+   "viewsGain": 68,
    "isNew": false,
-   "median": 11321.0,
-   "multiple": 3.9
+   "median": 11731.0,
+   "multiple": 3.8
   },
   {
    "id": "pqf71c_8Jjw",
@@ -193,11 +193,11 @@
    "published": "2026-12-08T10:09:32+00:00",
    "url": "https://www.youtube.com/watch?v=pqf71c_8Jjw",
    "shorts": false,
-   "views": 92635,
+   "views": 92766,
    "likes": 378,
-   "viewsGain": 224,
+   "viewsGain": 131,
    "isNew": false,
-   "median": 72136,
+   "median": 74008,
    "multiple": 1.3
   }
  ],
@@ -205,16 +205,23 @@
   {
    "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
    "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
-   "views": 512997,
-   "multiple": 7.1,
+   "views": 518343,
+   "multiple": 7.0,
    "shorts": false
   },
   {
    "title": "곰탕과 설렁탕의 차이 #shorts",
    "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
-   "views": 44636,
-   "multiple": 3.9,
+   "views": 44704,
+   "multiple": 3.8,
    "shorts": true
+  },
+  {
+   "title": "미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
+   "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
+   "views": 159129,
+   "multiple": 2.2,
+   "shorts": false
   }
  ]
 }
