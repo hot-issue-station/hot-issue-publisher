@@ -3,20 +3,46 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-15T16:01+09:00",
+ "checkedAt": "2026-12-15T19:18+09:00",
  "videos": [
+  {
+   "id": "NHR6VORM5Wk",
+   "title": "허벅지까지 쌓인 눈과 정면대결… 폭설 후 ‘설악산’ 통행로 뚫는 직장인들 / 14F",
+   "published": "2026-12-15T09:34:25+00:00",
+   "url": "https://www.youtube.com/watch?v=NHR6VORM5Wk",
+   "shorts": false,
+   "views": 2250,
+   "likes": 101,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 59320.5,
+   "multiple": 0.0
+  },
+  {
+   "id": "0PCgKPzvJX8",
+   "title": "진주만 공습부터 원자폭탄까지… 태평양 전쟁에서 일본이 질 수밖에 없었던 이유 (윤영휘X샤를세환) ㅣ10분 토론 / 14F",
+   "published": "2026-12-15T08:30:31+00:00",
+   "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
+   "shorts": false,
+   "views": 4242,
+   "likes": 233,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 59320.5,
+   "multiple": 0.1
+  },
   {
    "id": "qPTVB_Jzqug",
    "title": "잘 지내는 줄 알았는데… 16개월 만에 세상 떠난 아기 원숭이 ‘펀치’ / 14F",
    "published": "2026-12-14T09:29:47+00:00",
    "url": "https://www.youtube.com/watch?v=qPTVB_Jzqug",
    "shorts": false,
-   "views": 41451,
-   "likes": 207,
-   "viewsGain": 5601,
+   "views": 43101,
+   "likes": 219,
+   "viewsGain": 1650,
    "isNew": false,
-   "median": 74008,
-   "multiple": 0.6
+   "median": 59320.5,
+   "multiple": 0.7
   },
   {
    "id": "-nwKqT3_hkI",
@@ -24,12 +50,12 @@
    "published": "2026-12-14T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
    "shorts": false,
-   "views": 159129,
-   "likes": 835,
-   "viewsGain": 31826,
+   "views": 168010,
+   "likes": 894,
+   "viewsGain": 8881,
    "isNew": false,
-   "median": 74008,
-   "multiple": 2.2
+   "median": 59320.5,
+   "multiple": 2.8
   },
   {
    "id": "ubuKo-FIGME",
@@ -37,12 +63,12 @@
    "published": "2026-12-12T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/ubuKo-FIGME",
    "shorts": true,
-   "views": 4075,
+   "views": 4097,
    "likes": 22,
-   "viewsGain": 56,
+   "viewsGain": 22,
    "isNew": false,
-   "median": 11731.0,
-   "multiple": 0.3
+   "median": 11603,
+   "multiple": 0.4
   },
   {
    "id": "EcOdWU4zhDg",
@@ -50,11 +76,11 @@
    "published": "2026-12-11T23:00:38+00:00",
    "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
    "shorts": true,
-   "views": 11872,
-   "likes": 147,
-   "viewsGain": 796,
+   "views": 12031,
+   "likes": 148,
+   "viewsGain": 159,
    "isNew": false,
-   "median": 11731.0,
+   "median": 11603,
    "multiple": 1.0
   },
   {
@@ -63,12 +89,12 @@
    "published": "2026-12-11T08:55:59+00:00",
    "url": "https://www.youtube.com/watch?v=GAle6q0ikg0",
    "shorts": false,
-   "views": 86216,
-   "likes": 360,
-   "viewsGain": 1327,
+   "views": 86763,
+   "likes": 361,
+   "viewsGain": 547,
    "isNew": false,
-   "median": 74008,
-   "multiple": 1.2
+   "median": 59320.5,
+   "multiple": 1.5
   },
   {
    "id": "1aj-Zqs29SA",
@@ -76,12 +102,12 @@
    "published": "2026-12-11T07:00:12+00:00",
    "url": "https://www.youtube.com/watch?v=1aj-Zqs29SA",
    "shorts": false,
-   "views": 74008,
-   "likes": 136,
-   "viewsGain": 4035,
+   "views": 76592,
+   "likes": 137,
+   "viewsGain": 2584,
    "isNew": false,
-   "median": 74008,
-   "multiple": 1.0
+   "median": 59320.5,
+   "multiple": 1.3
   },
   {
    "id": "AJK1V-8UlHM",
@@ -89,11 +115,11 @@
    "published": "2026-12-11T04:00:00+00:00",
    "url": "https://www.youtube.com/shorts/AJK1V-8UlHM",
    "shorts": true,
-   "views": 5028,
+   "views": 5042,
    "likes": 29,
-   "viewsGain": 41,
+   "viewsGain": 14,
    "isNew": false,
-   "median": 11731.0,
+   "median": 11603,
    "multiple": 0.4
   },
   {
@@ -102,11 +128,11 @@
    "published": "2026-12-10T23:00:17+00:00",
    "url": "https://www.youtube.com/shorts/D2fot4NoOeg",
    "shorts": true,
-   "views": 12133,
+   "views": 12166,
    "likes": 104,
-   "viewsGain": 285,
+   "viewsGain": 33,
    "isNew": false,
-   "median": 11731.0,
+   "median": 11603,
    "multiple": 1.0
   },
   {
@@ -115,12 +141,12 @@
    "published": "2026-12-10T09:50:37+00:00",
    "url": "https://www.youtube.com/watch?v=LqkjeddwtMQ",
    "shorts": false,
-   "views": 72763,
-   "likes": 332,
-   "viewsGain": 627,
+   "views": 73009,
+   "likes": 334,
+   "viewsGain": 246,
    "isNew": false,
-   "median": 74008,
-   "multiple": 1.0
+   "median": 59320.5,
+   "multiple": 1.2
   },
   {
    "id": "T1RZQmjKL44",
@@ -128,12 +154,12 @@
    "published": "2026-12-10T09:00:19+00:00",
    "url": "https://www.youtube.com/watch?v=T1RZQmjKL44",
    "shorts": false,
-   "views": 45592,
+   "views": 45632,
    "likes": 238,
-   "viewsGain": 445,
+   "viewsGain": 40,
    "isNew": false,
-   "median": 74008,
-   "multiple": 0.6
+   "median": 59320.5,
+   "multiple": 0.8
   },
   {
    "id": "Hha9eZ4D64E",
@@ -141,11 +167,11 @@
    "published": "2026-12-09T23:00:25+00:00",
    "url": "https://www.youtube.com/shorts/Hha9eZ4D64E",
    "shorts": true,
-   "views": 11590,
+   "views": 11603,
    "likes": 102,
-   "viewsGain": 24,
+   "viewsGain": 13,
    "isNew": false,
-   "median": 11731.0,
+   "median": 11603,
    "multiple": 1.0
   },
   {
@@ -154,12 +180,12 @@
    "published": "2026-12-09T09:00:50+00:00",
    "url": "https://www.youtube.com/watch?v=RjXVD9AWjpI",
    "shorts": false,
-   "views": 31814,
+   "views": 31867,
    "likes": 139,
-   "viewsGain": 67,
+   "viewsGain": 53,
    "isNew": false,
-   "median": 74008,
-   "multiple": 0.4
+   "median": 59320.5,
+   "multiple": 0.5
   },
   {
    "id": "sWygtuxswwQ",
@@ -167,60 +193,27 @@
    "published": "2026-12-09T08:30:08+00:00",
    "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
    "shorts": false,
-   "views": 518343,
-   "likes": 2265,
-   "viewsGain": 5346,
+   "views": 520467,
+   "likes": 2283,
+   "viewsGain": 2124,
    "isNew": false,
-   "median": 74008,
-   "multiple": 7.0
-  },
-  {
-   "id": "L8M3NmXCEBM",
-   "title": "곰탕과 설렁탕의 차이 #shorts",
-   "published": "2026-12-09T03:00:37+00:00",
-   "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
-   "shorts": true,
-   "views": 44704,
-   "likes": 166,
-   "viewsGain": 68,
-   "isNew": false,
-   "median": 11731.0,
-   "multiple": 3.8
-  },
-  {
-   "id": "pqf71c_8Jjw",
-   "title": "606만 부도 모자란다… ‘은행 달력’은 왜 매년 부족할까?  / 14F",
-   "published": "2026-12-08T10:09:32+00:00",
-   "url": "https://www.youtube.com/watch?v=pqf71c_8Jjw",
-   "shorts": false,
-   "views": 92766,
-   "likes": 378,
-   "viewsGain": 131,
-   "isNew": false,
-   "median": 74008,
-   "multiple": 1.3
+   "median": 59320.5,
+   "multiple": 8.8
   }
  ],
  "viral": [
   {
    "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
    "url": "https://www.youtube.com/watch?v=sWygtuxswwQ",
-   "views": 518343,
-   "multiple": 7.0,
+   "views": 520467,
+   "multiple": 8.8,
    "shorts": false
-  },
-  {
-   "title": "곰탕과 설렁탕의 차이 #shorts",
-   "url": "https://www.youtube.com/shorts/L8M3NmXCEBM",
-   "views": 44704,
-   "multiple": 3.8,
-   "shorts": true
   },
   {
    "title": "미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
-   "views": 159129,
-   "multiple": 2.2,
+   "views": 168010,
+   "multiple": 2.8,
    "shorts": false
   }
  ]

@@ -210,5 +210,167 @@
   "key": "storyk",
   "ok": false,
   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-15T19:18+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [
+   "NHR6VORM5Wk",
+   "0PCgKPzvJX8"
+  ],
+  "top": [
+   {
+    "id": "-nwKqT3_hkI",
+    "title": "미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
+    "views": 168010,
+    "gain": 8881
+   },
+   {
+    "id": "1aj-Zqs29SA",
+    "title": "디지털 세상이 익숙한 요즘 10대들… 인문의 힘을 키우는 캠프에 가봤습니다 (W. 정형석)  / 14F",
+    "views": 76592,
+    "gain": 2584
+   },
+   {
+    "id": "sWygtuxswwQ",
+    "title": "아세안 1위 경제 대국, 인도네시아는 왜 흔들리나 / 14F",
+    "views": 520467,
+    "gain": 2124
+   }
+  ]
+ },
+ {
+  "at": "2026-12-15T19:18+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [
+   "HVumFeDz9iQ"
+  ],
+  "top": [
+   {
+    "id": "w_E5d_L_sM4",
+    "title": "지금 남편은 밀랍 인형이에요",
+    "views": 6689,
+    "gain": 344
+   },
+   {
+    "id": "bvfG86kGV9U",
+    "title": "아유 그렇게나 괴로웠냐",
+    "views": 7699,
+    "gain": 309
+   },
+   {
+    "id": "5U_8dA3BYGg",
+    "title": "선우정아가 뮤지션들의 뮤지션인 이유",
+    "views": 1679,
+    "gain": 275
+   }
+  ]
+ },
+ {
+  "at": "2026-12-15T19:18+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-15T19:18+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [
+   "6fOBESWz47E",
+   "uW2qwRtSoUw",
+   "Eg3ufDf4A94"
+  ],
+  "top": [
+   {
+    "id": "A82xrcHZq2Y",
+    "title": "삼전 바닥은 어딜까",
+    "views": 101007,
+    "gain": 26892
+   },
+   {
+    "id": "3uHO1Kah18E",
+    "title": "황동현 '코스피 Top 10, 1년간 어떻게 바뀌었나?'ㅣ곽상준 '역대급 변동성 26년, 27년은 어떻게 대응할까'",
+    "views": 136884,
+    "gain": 17772
+   },
+   {
+    "id": "2jrTZqS9zw4",
+    "title": "요즘 나 빼고 다 결혼하는듯? | 무두절 EP.2",
+    "views": 352199,
+    "gain": 14619
+   }
+  ]
+ },
+ {
+  "at": "2026-12-15T19:18+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "h_G7kYKRRqY",
+   "1IrhBi-gh2U",
+   "8di1P_bV7l8",
+   "d0zH6acLlNg",
+   "nl9s4Bdw7Z0",
+   "IAYpNaANH0g",
+   "31EAAauWKg8",
+   "c5Mm3TmJqIU",
+   "qvpqPY-IOd0",
+   "xTOkADrxMmw",
+   "Bw1CmrlS2Kc",
+   "BrH0Uv9W-7Y",
+   "hXmlkHjxKas",
+   "mitC-h98PQk",
+   "_cVjE0ZN4-I"
+  ],
+  "top": [
+   {
+    "id": "BrH0Uv9W-7Y",
+    "title": "겨울 장마에 폭설까지 날씨 뒤집어 놓더니…한반도에 닥친 또 다른 복병 [에디터픽] / YTN",
+    "views": 28962,
+    "gain": null
+   },
+   {
+    "id": "1IrhBi-gh2U",
+    "title": "트럼프 \"이게 말이 되냐?\"...미국 전역으로 번진 분노 [에디터픽] / YTN",
+    "views": 24634,
+    "gain": null
+   },
+   {
+    "id": "8di1P_bV7l8",
+    "title": "'모두의 AI' 출시 첫날부터 차질...품질 한계 드러나 / YTN",
+    "views": 1134,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-15T19:18+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "OR4X2I57MQs",
+    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
+    "views": 176501,
+    "gain": 41393
+   },
+   {
+    "id": "ilJ3vj6JZ70",
+    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
+    "views": 288405,
+    "gain": 1946
+   },
+   {
+    "id": "VK-F2COVjoQ",
+    "title": "손흥민 보고 자란 무어 멀티골과 찰칵 이유 - 토트넘 레전드 꿈 꾼 소년 잉글랜드의 날개로",
+    "views": 47677,
+    "gain": 1657
+   }
+  ]
  }
 ]
