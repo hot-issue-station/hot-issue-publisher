@@ -347,5 +347,163 @@
   "key": "storyk",
   "ok": false,
   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-16T15:06+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [
+   "Wygow1phu0s"
+  ],
+  "top": [
+   {
+    "id": "0PCgKPzvJX8",
+    "title": "진주만 공습부터 원자폭탄까지… 태평양 전쟁에서 일본이 질 수밖에 없었던 이유 (윤영휘X샤를세환) ㅣ10분 토론 / 14F",
+    "views": 220998,
+    "gain": 38382
+   },
+   {
+    "id": "-nwKqT3_hkI",
+    "title": "미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
+    "views": 208689,
+    "gain": 7891
+   },
+   {
+    "id": "NHR6VORM5Wk",
+    "title": "허벅지까지 쌓인 눈과 정면대결… 폭설 후 ‘설악산’ 통행로 뚫는 직장인들 / 14F",
+    "views": 31545,
+    "gain": 2674
+   }
+  ]
+ },
+ {
+  "at": "2026-12-16T15:06+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "HVumFeDz9iQ",
+    "title": "[시즌2 마지막 화] 친누나가 유명 작가면 생기는 일ㅣ우리 사이엔 편지가 있다2 EP.16 이찬희",
+    "views": 25254,
+    "gain": 5637
+   },
+   {
+    "id": "N5ptUQgT1Xs",
+    "title": "할아버지가 손주에게 주는 조건 없는 사랑",
+    "views": 6504,
+    "gain": 1191
+   },
+   {
+    "id": "wgIX_9HLIV0",
+    "title": "80대 특: 매일 훈련함",
+    "views": 2984,
+    "gain": 461
+   }
+  ]
+ },
+ {
+  "at": "2026-12-16T15:06+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-16T15:06+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [
+   "FKLnAiVpDt0",
+   "h8ZSa_-IYoA"
+  ],
+  "top": [
+   {
+    "id": "6fOBESWz47E",
+    "title": "숫자로 이야기하시라고요",
+    "views": 229181,
+    "gain": 47635
+   },
+   {
+    "id": "Eg3ufDf4A94",
+    "title": "30년간 -27% 찍은 지수",
+    "views": 130809,
+    "gain": 7479
+   },
+   {
+    "id": "2jrTZqS9zw4",
+    "title": "요즘 나 빼고 다 결혼하는듯? | 무두절 EP.2",
+    "views": 366947,
+    "gain": 4431
+   }
+  ]
+ },
+ {
+  "at": "2026-12-16T15:06+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "5GYzPVXEoRQ",
+   "vOpQm0Rx4_8",
+   "g-3S2kIna-0",
+   "xJWQyXTDvvE",
+   "o4G8s4JQN3M",
+   "T3e7WXCfv-c",
+   "sGETSXQgmf0",
+   "8pmIiN0bsas",
+   "K_uRNcjF3VU",
+   "SAaeuopTVh0",
+   "MrI29gQiD3Q",
+   "ehGqQVq1lNo",
+   "EgkQjgxfOBM",
+   "FfUz25GSV_8",
+   "m8lBDq7bYHs"
+  ],
+  "top": [
+   {
+    "id": "5GYzPVXEoRQ",
+    "title": "중국과 일본 정상은 챙겼는데…이 대통령 건너뛴 트럼프 '돌발 선언' [에디터픽] / YTN",
+    "views": 6435,
+    "gain": null
+   },
+   {
+    "id": "m8lBDq7bYHs",
+    "title": "경찰 내부망을 이렇게 쓰다니...어처구니없는 사건 발생 [자막뉴스] / YTN",
+    "views": 5389,
+    "gain": null
+   },
+   {
+    "id": "ehGqQVq1lNo",
+    "title": "'까르띠에 맛' 낸 김혜경 여사...알고보니 13만 원짜리 [앵커리포트] / YTN",
+    "views": 3913,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-16T15:06+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "OR4X2I57MQs",
+    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
+    "views": 223733,
+    "gain": 9537
+   },
+   {
+    "id": "dxtaTI46H0w",
+    "title": "김민수 우승보다 감동적인 숨은 사연 - 레인저스의 괴물 20살 처절하게 뛰어다니는 이유",
+    "views": 58931,
+    "gain": 8005
+   },
+   {
+    "id": "Gn-mchT84Bk",
+    "title": "손흥민 전 세계가 말하는 놀라운 인성 - 한국팬 만나자 90도 인사 해버린 슈퍼 스타",
+    "views": 64728,
+    "gain": 608
+   }
+  ]
  }
 ]

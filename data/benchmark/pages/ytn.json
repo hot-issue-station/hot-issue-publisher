@@ -1,9 +1,33 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-16T13:31+09:00",
+ "checkedAt": "2026-12-16T15:06+09:00",
  "subscribers": "544만",
  "videos": [
+  {
+   "id": "-I4vWRSogSQ",
+   "title": "집채만 한 나무가 뿌리째 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "4DVbHN6AR98",
+   "title": "'이게 무슨 말이야?' #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "0UvSxU5NWiA",
+   "title": "\"회장님 이혼 얘기는 곤란\" #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "3nLlExEwEwM",
    "title": "지금 여행 가도 될까? #shorts / YTN",
@@ -295,30 +319,6 @@
   {
    "id": "2MkQ8pjNz58",
    "title": "청년: AI, 이것도 대체해봐 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "9lZHMnjPhxo",
-   "title": "지원 조건 : 프로 등산러 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "hD5Y4l_dcC4",
-   "title": "강진 뒤 또 다른 위험 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "yVVt8cVIKMI",
-   "title": "소원 빌 준비하세요 #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",
