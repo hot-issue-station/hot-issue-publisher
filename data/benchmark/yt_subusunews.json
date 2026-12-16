@@ -3,7 +3,7 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-17T04:37+09:00",
+ "checkedAt": "2026-12-17T06:22+09:00",
  "videos": [
   {
    "id": "VfFL0Vju4Ng",
@@ -11,12 +11,12 @@
    "published": "2026-12-16T09:02:32+00:00",
    "url": "https://www.youtube.com/shorts/VfFL0Vju4Ng",
    "shorts": true,
-   "views": 1580,
-   "likes": 24,
-   "viewsGain": 764,
+   "views": 1745,
+   "likes": 27,
+   "viewsGain": 165,
    "isNew": false,
-   "median": 4712.5,
-   "multiple": 0.3
+   "median": 4739.5,
+   "multiple": 0.4
   },
   {
    "id": "QnV3MvD4FD0",
@@ -24,12 +24,12 @@
    "published": "2026-12-16T09:01:19+00:00",
    "url": "https://www.youtube.com/shorts/QnV3MvD4FD0",
    "shorts": true,
-   "views": 706,
-   "likes": 25,
-   "viewsGain": 249,
+   "views": 770,
+   "likes": 28,
+   "viewsGain": 64,
    "isNew": false,
-   "median": 4712.5,
-   "multiple": 0.1
+   "median": 4739.5,
+   "multiple": 0.2
   },
   {
    "id": "jOZRu6rbOns",
@@ -37,11 +37,11 @@
    "published": "2026-12-16T08:59:24+00:00",
    "url": "https://www.youtube.com/shorts/jOZRu6rbOns",
    "shorts": true,
-   "views": 3219,
-   "likes": 29,
-   "viewsGain": 816,
+   "views": 3316,
+   "likes": 30,
+   "viewsGain": 97,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 0.7
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-15T10:57:15+00:00",
    "url": "https://www.youtube.com/shorts/kIq477LVKlk",
    "shorts": true,
-   "views": 2528,
+   "views": 2562,
    "likes": 40,
-   "viewsGain": 71,
+   "viewsGain": 34,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 0.5
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-15T10:23:47+00:00",
    "url": "https://www.youtube.com/shorts/N5ptUQgT1Xs",
    "shorts": true,
-   "views": 7851,
+   "views": 7898,
    "likes": 64,
-   "viewsGain": 103,
+   "viewsGain": 47,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 1.7
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-15T10:21:23+00:00",
    "url": "https://www.youtube.com/shorts/wgIX_9HLIV0",
    "shorts": true,
-   "views": 3580,
+   "views": 3634,
    "likes": 47,
-   "viewsGain": 68,
+   "viewsGain": 54,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 0.8
   },
   {
@@ -89,9 +89,9 @@
    "published": "2026-12-15T09:00:20+00:00",
    "url": "https://www.youtube.com/watch?v=HVumFeDz9iQ",
    "shorts": false,
-   "views": 35791,
+   "views": 36050,
    "likes": 498,
-   "viewsGain": 1706,
+   "viewsGain": 259,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -102,11 +102,11 @@
    "published": "2026-12-14T10:47:59+00:00",
    "url": "https://www.youtube.com/shorts/T-CzAI56gqA",
    "shorts": true,
-   "views": 1489,
+   "views": 1498,
    "likes": 7,
-   "viewsGain": 18,
+   "viewsGain": 9,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 0.3
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-14T10:44:49+00:00",
    "url": "https://www.youtube.com/shorts/5U_8dA3BYGg",
    "shorts": true,
-   "views": 1896,
+   "views": 1902,
    "likes": 9,
-   "viewsGain": 20,
+   "viewsGain": 6,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 0.4
   },
   {
@@ -128,12 +128,12 @@
    "published": "2026-12-11T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/w_E5d_L_sM4",
    "shorts": true,
-   "views": 6849,
+   "views": 6856,
    "likes": 61,
-   "viewsGain": 23,
+   "viewsGain": 7,
    "isNew": false,
-   "median": 4712.5,
-   "multiple": 1.5
+   "median": 4739.5,
+   "multiple": 1.4
   },
   {
    "id": "bvfG86kGV9U",
@@ -141,11 +141,11 @@
    "published": "2026-12-11T09:00:27+00:00",
    "url": "https://www.youtube.com/shorts/bvfG86kGV9U",
    "shorts": true,
-   "views": 7911,
+   "views": 7931,
    "likes": 66,
-   "viewsGain": 30,
+   "viewsGain": 20,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 1.7
   },
   {
@@ -156,9 +156,9 @@
    "shorts": true,
    "views": 5845,
    "likes": 116,
-   "viewsGain": 87,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 1.2
   },
   {
@@ -169,9 +169,9 @@
    "shorts": true,
    "views": 12242,
    "likes": 291,
-   "viewsGain": 38,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 2.6
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-10T09:00:04+00:00",
    "url": "https://www.youtube.com/shorts/PrIzx_gFaaA",
    "shorts": true,
-   "views": 7400,
+   "views": 7408,
    "likes": 168,
-   "viewsGain": 13,
+   "viewsGain": 8,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 1.6
   },
   {
@@ -195,9 +195,9 @@
    "shorts": true,
    "views": 8876,
    "likes": 72,
-   "viewsGain": 19,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 4712.5,
+   "median": 4739.5,
    "multiple": 1.9
   }
  ],
