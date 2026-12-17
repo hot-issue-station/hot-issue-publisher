@@ -3,20 +3,33 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-17T06:22+09:00",
+ "checkedAt": "2026-12-17T11:59+09:00",
  "videos": [
+  {
+   "id": "ohDyR7IeNzc",
+   "title": "진주만 공습은 일본의 실수였다? #shorts",
+   "published": "2026-12-16T23:00:35+00:00",
+   "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
+   "shorts": true,
+   "views": 3053,
+   "likes": 23,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 4353,
+   "multiple": 0.7
+  },
   {
    "id": "slh69yQRuM8",
    "title": "볶음너구리에 미니쉘까지?... 단종됐다 재출시한 ‘소비자 픽’ 맛도리 제품들 / 14F",
    "published": "2026-12-16T09:30:06+00:00",
    "url": "https://www.youtube.com/watch?v=slh69yQRuM8",
    "shorts": false,
-   "views": 38968,
-   "likes": 227,
-   "viewsGain": 2087,
+   "views": 48700,
+   "likes": 260,
+   "viewsGain": 9732,
    "isNew": false,
-   "median": 74205,
-   "multiple": 0.5
+   "median": 76955.5,
+   "multiple": 0.6
   },
   {
    "id": "DF_HqD50VVg",
@@ -24,12 +37,12 @@
    "published": "2026-12-16T08:30:28+00:00",
    "url": "https://www.youtube.com/watch?v=DF_HqD50VVg",
    "shorts": false,
-   "views": 52438,
-   "likes": 219,
-   "viewsGain": 1645,
+   "views": 62219,
+   "likes": 262,
+   "viewsGain": 9781,
    "isNew": false,
-   "median": 74205,
-   "multiple": 0.7
+   "median": 76955.5,
+   "multiple": 0.8
   },
   {
    "id": "gf2xAb6gvRA",
@@ -37,12 +50,12 @@
    "published": "2026-12-16T08:00:29+00:00",
    "url": "https://www.youtube.com/shorts/gf2xAb6gvRA",
    "shorts": true,
-   "views": 3610,
-   "likes": 13,
-   "viewsGain": 101,
+   "views": 3853,
+   "likes": 15,
+   "viewsGain": 243,
    "isNew": false,
-   "median": 4767.5,
-   "multiple": 0.8
+   "median": 4353,
+   "multiple": 0.9
   },
   {
    "id": "Wygow1phu0s",
@@ -50,12 +63,12 @@
    "published": "2026-12-16T03:00:29+00:00",
    "url": "https://www.youtube.com/shorts/Wygow1phu0s",
    "shorts": true,
-   "views": 3384,
-   "likes": 47,
-   "viewsGain": 74,
+   "views": 3647,
+   "likes": 48,
+   "viewsGain": 263,
    "isNew": false,
-   "median": 4767.5,
-   "multiple": 0.7
+   "median": 4353,
+   "multiple": 0.8
   },
   {
    "id": "NHR6VORM5Wk",
@@ -63,11 +76,11 @@
    "published": "2026-12-15T09:34:25+00:00",
    "url": "https://www.youtube.com/watch?v=NHR6VORM5Wk",
    "shorts": false,
-   "views": 36111,
-   "likes": 298,
-   "viewsGain": 85,
+   "views": 36888,
+   "likes": 301,
+   "viewsGain": 777,
    "isNew": false,
-   "median": 74205,
+   "median": 76955.5,
    "multiple": 0.5
   },
   {
@@ -76,11 +89,11 @@
    "published": "2026-12-15T08:30:31+00:00",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
    "shorts": false,
-   "views": 296732,
-   "likes": 1370,
-   "viewsGain": 3417,
+   "views": 308697,
+   "likes": 1440,
+   "viewsGain": 11965,
    "isNew": false,
-   "median": 74205,
+   "median": 76955.5,
    "multiple": 4.0
   },
   {
@@ -89,11 +102,11 @@
    "published": "2026-12-14T09:29:47+00:00",
    "url": "https://www.youtube.com/watch?v=qPTVB_Jzqug",
    "shorts": false,
-   "views": 50702,
+   "views": 51127,
    "likes": 245,
-   "viewsGain": 8,
+   "viewsGain": 425,
    "isNew": false,
-   "median": 74205,
+   "median": 76955.5,
    "multiple": 0.7
   },
   {
@@ -102,11 +115,11 @@
    "published": "2026-12-14T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
    "shorts": false,
-   "views": 229203,
-   "likes": 1117,
-   "viewsGain": 1017,
+   "views": 235083,
+   "likes": 1149,
+   "viewsGain": 5880,
    "isNew": false,
-   "median": 74205,
+   "median": 76955.5,
    "multiple": 3.1
   },
   {
@@ -115,12 +128,12 @@
    "published": "2026-12-12T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/ubuKo-FIGME",
    "shorts": true,
-   "views": 4338,
+   "views": 4353,
    "likes": 22,
-   "viewsGain": 5,
+   "viewsGain": 15,
    "isNew": false,
-   "median": 4767.5,
-   "multiple": 0.9
+   "median": 4353,
+   "multiple": 1.0
   },
   {
    "id": "EcOdWU4zhDg",
@@ -128,12 +141,12 @@
    "published": "2026-12-11T23:00:38+00:00",
    "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
    "shorts": true,
-   "views": 12296,
+   "views": 12314,
    "likes": 152,
-   "viewsGain": 10,
+   "viewsGain": 18,
    "isNew": false,
-   "median": 4767.5,
-   "multiple": 2.6
+   "median": 4353,
+   "multiple": 2.8
   },
   {
    "id": "GAle6q0ikg0",
@@ -141,11 +154,11 @@
    "published": "2026-12-11T08:55:59+00:00",
    "url": "https://www.youtube.com/watch?v=GAle6q0ikg0",
    "shorts": false,
-   "views": 90915,
-   "likes": 369,
-   "viewsGain": 0,
+   "views": 91692,
+   "likes": 370,
+   "viewsGain": 777,
    "isNew": false,
-   "median": 74205,
+   "median": 76955.5,
    "multiple": 1.2
   },
   {
@@ -154,11 +167,11 @@
    "published": "2026-12-11T07:00:12+00:00",
    "url": "https://www.youtube.com/watch?v=1aj-Zqs29SA",
    "shorts": false,
-   "views": 111878,
-   "likes": 142,
-   "viewsGain": 21,
+   "views": 112353,
+   "likes": 144,
+   "viewsGain": 475,
    "isNew": false,
-   "median": 74205,
+   "median": 76955.5,
    "multiple": 1.5
   },
   {
@@ -167,12 +180,12 @@
    "published": "2026-12-11T04:00:00+00:00",
    "url": "https://www.youtube.com/shorts/AJK1V-8UlHM",
    "shorts": true,
-   "views": 5197,
+   "views": 5207,
    "likes": 30,
-   "viewsGain": 0,
+   "viewsGain": 10,
    "isNew": false,
-   "median": 4767.5,
-   "multiple": 1.1
+   "median": 4353,
+   "multiple": 1.2
   },
   {
    "id": "D2fot4NoOeg",
@@ -180,54 +193,41 @@
    "published": "2026-12-10T23:00:17+00:00",
    "url": "https://www.youtube.com/shorts/D2fot4NoOeg",
    "shorts": true,
-   "views": 12342,
+   "views": 12334,
    "likes": 108,
-   "viewsGain": 0,
+   "viewsGain": -8,
    "isNew": false,
-   "median": 4767.5,
-   "multiple": 2.6
-  },
-  {
-   "id": "LqkjeddwtMQ",
-   "title": "AI 번역에 ‘가짜 번역가’까지… 결국 공개 사과한 출판사 / 14F",
-   "published": "2026-12-10T09:50:37+00:00",
-   "url": "https://www.youtube.com/watch?v=LqkjeddwtMQ",
-   "shorts": false,
-   "views": 74205,
-   "likes": 339,
-   "viewsGain": 64,
-   "isNew": false,
-   "median": 74205,
-   "multiple": 1.0
+   "median": 4353,
+   "multiple": 2.8
   }
  ],
  "viral": [
   {
    "title": "진주만 공습부터 원자폭탄까지… 태평양 전쟁에서 일본이 질 수밖에 없었던 이유 (윤영휘X샤를세환) ㅣ10분 토론 / 14F",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
-   "views": 296732,
+   "views": 308697,
    "multiple": 4.0,
    "shorts": false
   },
   {
    "title": "미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
-   "views": 229203,
+   "views": 235083,
    "multiple": 3.1,
    "shorts": false
   },
   {
    "title": "인류는 앞으로 어디까지 진화할까? #shorts",
    "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
-   "views": 12296,
-   "multiple": 2.6,
+   "views": 12314,
+   "multiple": 2.8,
    "shorts": true
   },
   {
    "title": "네안데르탈인은 왜 멸종했을까? #shorts",
    "url": "https://www.youtube.com/shorts/D2fot4NoOeg",
-   "views": 12342,
-   "multiple": 2.6,
+   "views": 12334,
+   "multiple": 2.8,
    "shorts": true
   }
  ]

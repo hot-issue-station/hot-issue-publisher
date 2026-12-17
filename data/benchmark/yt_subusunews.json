@@ -3,7 +3,7 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-17T06:22+09:00",
+ "checkedAt": "2026-12-17T11:59+09:00",
  "videos": [
   {
    "id": "VfFL0Vju4Ng",
@@ -11,12 +11,12 @@
    "published": "2026-12-16T09:02:32+00:00",
    "url": "https://www.youtube.com/shorts/VfFL0Vju4Ng",
    "shorts": true,
-   "views": 1745,
-   "likes": 27,
-   "viewsGain": 165,
+   "views": 2326,
+   "likes": 39,
+   "viewsGain": 581,
    "isNew": false,
-   "median": 4739.5,
-   "multiple": 0.4
+   "median": 4891.0,
+   "multiple": 0.5
   },
   {
    "id": "QnV3MvD4FD0",
@@ -24,11 +24,11 @@
    "published": "2026-12-16T09:01:19+00:00",
    "url": "https://www.youtube.com/shorts/QnV3MvD4FD0",
    "shorts": true,
-   "views": 770,
-   "likes": 28,
-   "viewsGain": 64,
+   "views": 1069,
+   "likes": 42,
+   "viewsGain": 299,
    "isNew": false,
-   "median": 4739.5,
+   "median": 4891.0,
    "multiple": 0.2
   },
   {
@@ -37,12 +37,12 @@
    "published": "2026-12-16T08:59:24+00:00",
    "url": "https://www.youtube.com/shorts/jOZRu6rbOns",
    "shorts": true,
-   "views": 3316,
-   "likes": 30,
-   "viewsGain": 97,
+   "views": 3862,
+   "likes": 34,
+   "viewsGain": 546,
    "isNew": false,
-   "median": 4739.5,
-   "multiple": 0.7
+   "median": 4891.0,
+   "multiple": 0.8
   },
   {
    "id": "kIq477LVKlk",
@@ -50,11 +50,11 @@
    "published": "2026-12-15T10:57:15+00:00",
    "url": "https://www.youtube.com/shorts/kIq477LVKlk",
    "shorts": true,
-   "views": 2562,
-   "likes": 40,
-   "viewsGain": 34,
+   "views": 2608,
+   "likes": 44,
+   "viewsGain": 46,
    "isNew": false,
-   "median": 4739.5,
+   "median": 4891.0,
    "multiple": 0.5
   },
   {
@@ -63,12 +63,12 @@
    "published": "2026-12-15T10:23:47+00:00",
    "url": "https://www.youtube.com/shorts/N5ptUQgT1Xs",
    "shorts": true,
-   "views": 7898,
+   "views": 7948,
    "likes": 64,
-   "viewsGain": 47,
+   "viewsGain": 50,
    "isNew": false,
-   "median": 4739.5,
-   "multiple": 1.7
+   "median": 4891.0,
+   "multiple": 1.6
   },
   {
    "id": "wgIX_9HLIV0",
@@ -76,11 +76,11 @@
    "published": "2026-12-15T10:21:23+00:00",
    "url": "https://www.youtube.com/shorts/wgIX_9HLIV0",
    "shorts": true,
-   "views": 3634,
-   "likes": 47,
-   "viewsGain": 54,
+   "views": 3703,
+   "likes": 49,
+   "viewsGain": 69,
    "isNew": false,
-   "median": 4739.5,
+   "median": 4891.0,
    "multiple": 0.8
   },
   {
@@ -89,9 +89,9 @@
    "published": "2026-12-15T09:00:20+00:00",
    "url": "https://www.youtube.com/watch?v=HVumFeDz9iQ",
    "shorts": false,
-   "views": 36050,
-   "likes": 498,
-   "viewsGain": 259,
+   "views": 37350,
+   "likes": 515,
+   "viewsGain": 1300,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -102,11 +102,11 @@
    "published": "2026-12-14T10:47:59+00:00",
    "url": "https://www.youtube.com/shorts/T-CzAI56gqA",
    "shorts": true,
-   "views": 1498,
+   "views": 1504,
    "likes": 7,
-   "viewsGain": 9,
+   "viewsGain": 6,
    "isNew": false,
-   "median": 4739.5,
+   "median": 4891.0,
    "multiple": 0.3
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-14T10:44:49+00:00",
    "url": "https://www.youtube.com/shorts/5U_8dA3BYGg",
    "shorts": true,
-   "views": 1902,
+   "views": 1918,
    "likes": 9,
-   "viewsGain": 6,
+   "viewsGain": 16,
    "isNew": false,
-   "median": 4739.5,
+   "median": 4891.0,
    "multiple": 0.4
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-11T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/w_E5d_L_sM4",
    "shorts": true,
-   "views": 6856,
+   "views": 6871,
    "likes": 61,
-   "viewsGain": 7,
+   "viewsGain": 15,
    "isNew": false,
-   "median": 4739.5,
+   "median": 4891.0,
    "multiple": 1.4
   },
   {
@@ -141,12 +141,12 @@
    "published": "2026-12-11T09:00:27+00:00",
    "url": "https://www.youtube.com/shorts/bvfG86kGV9U",
    "shorts": true,
-   "views": 7931,
+   "views": 7958,
    "likes": 66,
-   "viewsGain": 20,
+   "viewsGain": 27,
    "isNew": false,
-   "median": 4739.5,
-   "multiple": 1.7
+   "median": 4891.0,
+   "multiple": 1.6
   },
   {
    "id": "IeMP0e7rWV8",
@@ -154,11 +154,11 @@
    "published": "2026-12-11T09:00:15+00:00",
    "url": "https://www.youtube.com/shorts/IeMP0e7rWV8",
    "shorts": true,
-   "views": 5845,
+   "views": 5920,
    "likes": 116,
-   "viewsGain": 0,
+   "viewsGain": 75,
    "isNew": false,
-   "median": 4739.5,
+   "median": 4891.0,
    "multiple": 1.2
   },
   {
@@ -167,12 +167,12 @@
    "published": "2026-12-10T09:00:24+00:00",
    "url": "https://www.youtube.com/shorts/Z7ebBZ38Vus",
    "shorts": true,
-   "views": 12242,
+   "views": 12279,
    "likes": 291,
-   "viewsGain": 0,
+   "viewsGain": 37,
    "isNew": false,
-   "median": 4739.5,
-   "multiple": 2.6
+   "median": 4891.0,
+   "multiple": 2.5
   },
   {
    "id": "PrIzx_gFaaA",
@@ -180,12 +180,12 @@
    "published": "2026-12-10T09:00:04+00:00",
    "url": "https://www.youtube.com/shorts/PrIzx_gFaaA",
    "shorts": true,
-   "views": 7408,
-   "likes": 168,
-   "viewsGain": 8,
+   "views": 7412,
+   "likes": 169,
+   "viewsGain": 4,
    "isNew": false,
-   "median": 4739.5,
-   "multiple": 1.6
+   "median": 4891.0,
+   "multiple": 1.5
   },
   {
    "id": "S9b4KUvSRtY",
@@ -193,20 +193,20 @@
    "published": "2026-12-10T09:00:03+00:00",
    "url": "https://www.youtube.com/shorts/S9b4KUvSRtY",
    "shorts": true,
-   "views": 8876,
+   "views": 8891,
    "likes": 72,
-   "viewsGain": 0,
+   "viewsGain": 15,
    "isNew": false,
-   "median": 4739.5,
-   "multiple": 1.9
+   "median": 4891.0,
+   "multiple": 1.8
   }
  ],
  "viral": [
   {
    "title": "생일날 선우정아가 눈물을 흘린 이유",
    "url": "https://www.youtube.com/shorts/Z7ebBZ38Vus",
-   "views": 12242,
-   "multiple": 2.6,
+   "views": 12279,
+   "multiple": 2.5,
    "shorts": true
   }
  ]
