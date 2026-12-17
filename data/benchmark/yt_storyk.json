@@ -3,20 +3,33 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-17T11:59+09:00",
+ "checkedAt": "2026-12-17T20:30+09:00",
  "videos": [
+  {
+   "id": "wkucZM-RRW8",
+   "title": "김민수 우승 후 현지에서 상상 초월 인기 - 빅클럽에서 월클될거라 확신한다는 미친 반응",
+   "published": "2026-12-17T10:03:15+00:00",
+   "url": "https://www.youtube.com/watch?v=wkucZM-RRW8",
+   "shorts": false,
+   "views": 4061,
+   "likes": 420,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 50742,
+   "multiple": 0.1
+  },
   {
    "id": "7tRd7_8tHVU",
    "title": "엄지성 베스트11 vs 김민수 우승 윙어들 격돌 - 손흥민 보고 자란 소년들의 영국 적응기",
    "published": "2026-12-16T10:32:24+00:00",
    "url": "https://www.youtube.com/watch?v=7tRd7_8tHVU",
    "shorts": false,
-   "views": 26777,
-   "likes": 651,
-   "viewsGain": 3137,
+   "views": 29772,
+   "likes": 694,
+   "viewsGain": 2995,
    "isNew": false,
-   "median": 50504,
-   "multiple": 0.5
+   "median": 50742,
+   "multiple": 0.6
   },
   {
    "id": "dxtaTI46H0w",
@@ -24,12 +37,12 @@
    "published": "2026-12-15T10:27:25+00:00",
    "url": "https://www.youtube.com/watch?v=dxtaTI46H0w",
    "shorts": false,
-   "views": 67782,
-   "likes": 1390,
-   "viewsGain": 948,
+   "views": 69727,
+   "likes": 1415,
+   "viewsGain": 1945,
    "isNew": false,
-   "median": 50504,
-   "multiple": 1.3
+   "median": 50742,
+   "multiple": 1.4
   },
   {
    "id": "OR4X2I57MQs",
@@ -37,12 +50,12 @@
    "published": "2026-12-14T10:11:41+00:00",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
    "shorts": false,
-   "views": 258404,
-   "likes": 2436,
-   "viewsGain": 6947,
+   "views": 270741,
+   "likes": 2475,
+   "viewsGain": 12337,
    "isNew": false,
-   "median": 50504,
-   "multiple": 5.1
+   "median": 50742,
+   "multiple": 5.3
   },
   {
    "id": "VK-F2COVjoQ",
@@ -50,11 +63,11 @@
    "published": "2026-12-13T09:21:29+00:00",
    "url": "https://www.youtube.com/watch?v=VK-F2COVjoQ",
    "shorts": false,
-   "views": 50504,
-   "likes": 1246,
-   "viewsGain": 113,
+   "views": 50742,
+   "likes": 1247,
+   "viewsGain": 238,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 1.0
   },
   {
@@ -63,11 +76,11 @@
    "published": "2026-12-12T10:10:52+00:00",
    "url": "https://www.youtube.com/watch?v=Gn-mchT84Bk",
    "shorts": false,
-   "views": 66866,
-   "likes": 1680,
-   "viewsGain": 377,
+   "views": 67903,
+   "likes": 1690,
+   "viewsGain": 1037,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 1.3
   },
   {
@@ -76,11 +89,11 @@
    "published": "2026-12-11T09:44:21+00:00",
    "url": "https://www.youtube.com/watch?v=WqdTGW0xN0U",
    "shorts": false,
-   "views": 20693,
-   "likes": 453,
-   "viewsGain": 46,
+   "views": 20762,
+   "likes": 455,
+   "viewsGain": 69,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 0.4
   },
   {
@@ -89,11 +102,11 @@
    "published": "2026-12-10T09:29:41+00:00",
    "url": "https://www.youtube.com/watch?v=wWTTcelKkE0",
    "shorts": false,
-   "views": 21003,
-   "likes": 734,
-   "viewsGain": 24,
+   "views": 21051,
+   "likes": 735,
+   "viewsGain": 48,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 0.4
   },
   {
@@ -102,12 +115,12 @@
    "published": "2026-12-09T10:18:33+00:00",
    "url": "https://www.youtube.com/watch?v=NlUufh7DJPs",
    "shorts": false,
-   "views": 42991,
+   "views": 43010,
    "likes": 953,
    "viewsGain": 19,
    "isNew": false,
-   "median": 50504,
-   "multiple": 0.9
+   "median": 50742,
+   "multiple": 0.8
   },
   {
    "id": "V-I7neqKHo8",
@@ -115,11 +128,11 @@
    "published": "2026-12-08T10:19:15+00:00",
    "url": "https://www.youtube.com/watch?v=V-I7neqKHo8",
    "shorts": false,
-   "views": 76666,
-   "likes": 1109,
-   "viewsGain": 128,
+   "views": 77084,
+   "likes": 1111,
+   "viewsGain": 418,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 1.5
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-12-07T09:40:07+00:00",
    "url": "https://www.youtube.com/watch?v=Gp9IEDuEnUA",
    "shorts": false,
-   "views": 187234,
-   "likes": 2354,
-   "viewsGain": 187,
+   "views": 187605,
+   "likes": 2356,
+   "viewsGain": 371,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 3.7
   },
   {
@@ -141,11 +154,11 @@
    "published": "2026-12-06T10:20:08+00:00",
    "url": "https://www.youtube.com/watch?v=6duQQdOjAmA",
    "shorts": false,
-   "views": 20111,
-   "likes": 620,
-   "viewsGain": 19,
+   "views": 20125,
+   "likes": 621,
+   "viewsGain": 14,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 0.4
   },
   {
@@ -154,11 +167,11 @@
    "published": "2026-12-05T09:16:33+00:00",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
    "shorts": false,
-   "views": 292777,
-   "likes": 2632,
-   "viewsGain": 415,
+   "views": 293731,
+   "likes": 2638,
+   "viewsGain": 954,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 5.8
   },
   {
@@ -167,11 +180,11 @@
    "published": "2026-12-04T10:09:01+00:00",
    "url": "https://www.youtube.com/watch?v=gCmVqh7CKiQ",
    "shorts": false,
-   "views": 31542,
+   "views": 31615,
    "likes": 459,
-   "viewsGain": 14,
+   "viewsGain": 73,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 0.6
   },
   {
@@ -180,46 +193,33 @@
    "published": "2026-12-03T09:28:02+00:00",
    "url": "https://www.youtube.com/watch?v=2_BcBBZ4r7w",
    "shorts": false,
-   "views": 71415,
-   "likes": 1328,
-   "viewsGain": 80,
+   "views": 71550,
+   "likes": 1331,
+   "viewsGain": 135,
    "isNew": false,
-   "median": 50504,
+   "median": 50742,
    "multiple": 1.4
-  },
-  {
-   "id": "QZnpPqDpqA8",
-   "title": "손흥민 호위무사 비카리오 4부 리거의 기적 - 바닥부터 기어올라와 토트넘 유로파 우승까지",
-   "published": "2026-12-02T10:06:41+00:00",
-   "url": "https://www.youtube.com/watch?v=QZnpPqDpqA8",
-   "shorts": false,
-   "views": 49561,
-   "likes": 1033,
-   "viewsGain": 48,
-   "isNew": false,
-   "median": 50504,
-   "multiple": 1.0
   }
  ],
  "viral": [
   {
    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
-   "views": 292777,
+   "views": 293731,
    "multiple": 5.8,
    "shorts": false
   },
   {
    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
-   "views": 258404,
-   "multiple": 5.1,
+   "views": 270741,
+   "multiple": 5.3,
    "shorts": false
   },
   {
    "title": "손흥민 동상 충격적인 영국 반응 - 토트넘 145년 역사의 첫 문화 유산과 압도적인 여론",
    "url": "https://www.youtube.com/watch?v=Gp9IEDuEnUA",
-   "views": 187234,
+   "views": 187605,
    "multiple": 3.7,
    "shorts": false
   }

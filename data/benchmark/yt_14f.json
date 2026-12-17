@@ -3,20 +3,46 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-17T11:59+09:00",
+ "checkedAt": "2026-12-17T20:30+09:00",
  "videos": [
+  {
+   "id": "1f3uqGx-OFc",
+   "title": "지자체까지 출동!... 전국 곳곳 달리는 각양각색 ‘산타 버스’ / 14F",
+   "published": "2026-12-17T10:03:20+00:00",
+   "url": "https://www.youtube.com/watch?v=1f3uqGx-OFc",
+   "shorts": false,
+   "views": 840,
+   "likes": 52,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 68222.0,
+   "multiple": 0.0
+  },
+  {
+   "id": "XortXJvLCDg",
+   "title": "요즘 어른들이 다시 태권도장에 모이는 이유?! 과자 파티에 노란 버스 픽업까지 | 선발대 / 14F",
+   "published": "2026-12-17T08:30:10+00:00",
+   "url": "https://www.youtube.com/watch?v=XortXJvLCDg",
+   "shorts": false,
+   "views": 7536,
+   "likes": 122,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 68222.0,
+   "multiple": 0.1
+  },
   {
    "id": "ohDyR7IeNzc",
    "title": "진주만 공습은 일본의 실수였다? #shorts",
    "published": "2026-12-16T23:00:35+00:00",
    "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
    "shorts": true,
-   "views": 3053,
-   "likes": 23,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 4353,
-   "multiple": 0.7
+   "views": 6098,
+   "likes": 38,
+   "viewsGain": 3045,
+   "isNew": false,
+   "median": 4895,
+   "multiple": 1.2
   },
   {
    "id": "slh69yQRuM8",
@@ -24,12 +50,12 @@
    "published": "2026-12-16T09:30:06+00:00",
    "url": "https://www.youtube.com/watch?v=slh69yQRuM8",
    "shorts": false,
-   "views": 48700,
-   "likes": 260,
-   "viewsGain": 9732,
+   "views": 60694,
+   "likes": 319,
+   "viewsGain": 11994,
    "isNew": false,
-   "median": 76955.5,
-   "multiple": 0.6
+   "median": 68222.0,
+   "multiple": 0.9
   },
   {
    "id": "DF_HqD50VVg",
@@ -37,12 +63,12 @@
    "published": "2026-12-16T08:30:28+00:00",
    "url": "https://www.youtube.com/watch?v=DF_HqD50VVg",
    "shorts": false,
-   "views": 62219,
-   "likes": 262,
-   "viewsGain": 9781,
+   "views": 75750,
+   "likes": 330,
+   "viewsGain": 13531,
    "isNew": false,
-   "median": 76955.5,
-   "multiple": 0.8
+   "median": 68222.0,
+   "multiple": 1.1
   },
   {
    "id": "gf2xAb6gvRA",
@@ -50,12 +76,12 @@
    "published": "2026-12-16T08:00:29+00:00",
    "url": "https://www.youtube.com/shorts/gf2xAb6gvRA",
    "shorts": true,
-   "views": 3853,
-   "likes": 15,
-   "viewsGain": 243,
+   "views": 4895,
+   "likes": 16,
+   "viewsGain": 1042,
    "isNew": false,
-   "median": 4353,
-   "multiple": 0.9
+   "median": 4895,
+   "multiple": 1.0
   },
   {
    "id": "Wygow1phu0s",
@@ -63,11 +89,11 @@
    "published": "2026-12-16T03:00:29+00:00",
    "url": "https://www.youtube.com/shorts/Wygow1phu0s",
    "shorts": true,
-   "views": 3647,
-   "likes": 48,
-   "viewsGain": 263,
+   "views": 3924,
+   "likes": 50,
+   "viewsGain": 277,
    "isNew": false,
-   "median": 4353,
+   "median": 4895,
    "multiple": 0.8
   },
   {
@@ -76,12 +102,12 @@
    "published": "2026-12-15T09:34:25+00:00",
    "url": "https://www.youtube.com/watch?v=NHR6VORM5Wk",
    "shorts": false,
-   "views": 36888,
-   "likes": 301,
-   "viewsGain": 777,
+   "views": 38212,
+   "likes": 305,
+   "viewsGain": 1324,
    "isNew": false,
-   "median": 76955.5,
-   "multiple": 0.5
+   "median": 68222.0,
+   "multiple": 0.6
   },
   {
    "id": "0PCgKPzvJX8",
@@ -89,12 +115,12 @@
    "published": "2026-12-15T08:30:31+00:00",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
    "shorts": false,
-   "views": 308697,
-   "likes": 1440,
-   "viewsGain": 11965,
+   "views": 332241,
+   "likes": 1557,
+   "viewsGain": 23544,
    "isNew": false,
-   "median": 76955.5,
-   "multiple": 4.0
+   "median": 68222.0,
+   "multiple": 4.9
   },
   {
    "id": "qPTVB_Jzqug",
@@ -102,25 +128,25 @@
    "published": "2026-12-14T09:29:47+00:00",
    "url": "https://www.youtube.com/watch?v=qPTVB_Jzqug",
    "shorts": false,
-   "views": 51127,
+   "views": 51953,
    "likes": 245,
-   "viewsGain": 425,
+   "viewsGain": 826,
    "isNew": false,
-   "median": 76955.5,
-   "multiple": 0.7
+   "median": 68222.0,
+   "multiple": 0.8
   },
   {
    "id": "-nwKqT3_hkI",
-   "title": "미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
+   "title": "[EN] 미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
    "published": "2026-12-14T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
    "shorts": false,
-   "views": 235083,
-   "likes": 1149,
-   "viewsGain": 5880,
+   "views": 245209,
+   "likes": 1190,
+   "viewsGain": 10126,
    "isNew": false,
-   "median": 76955.5,
-   "multiple": 3.1
+   "median": 68222.0,
+   "multiple": 3.6
   },
   {
    "id": "ubuKo-FIGME",
@@ -128,12 +154,12 @@
    "published": "2026-12-12T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/ubuKo-FIGME",
    "shorts": true,
-   "views": 4353,
+   "views": 4394,
    "likes": 22,
-   "viewsGain": 15,
+   "viewsGain": 41,
    "isNew": false,
-   "median": 4353,
-   "multiple": 1.0
+   "median": 4895,
+   "multiple": 0.9
   },
   {
    "id": "EcOdWU4zhDg",
@@ -141,12 +167,12 @@
    "published": "2026-12-11T23:00:38+00:00",
    "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
    "shorts": true,
-   "views": 12314,
+   "views": 12349,
    "likes": 152,
-   "viewsGain": 18,
+   "viewsGain": 35,
    "isNew": false,
-   "median": 4353,
-   "multiple": 2.8
+   "median": 4895,
+   "multiple": 2.5
   },
   {
    "id": "GAle6q0ikg0",
@@ -154,12 +180,12 @@
    "published": "2026-12-11T08:55:59+00:00",
    "url": "https://www.youtube.com/watch?v=GAle6q0ikg0",
    "shorts": false,
-   "views": 91692,
-   "likes": 370,
-   "viewsGain": 777,
+   "views": 92537,
+   "likes": 373,
+   "viewsGain": 845,
    "isNew": false,
-   "median": 76955.5,
-   "multiple": 1.2
+   "median": 68222.0,
+   "multiple": 1.4
   },
   {
    "id": "1aj-Zqs29SA",
@@ -167,67 +193,34 @@
    "published": "2026-12-11T07:00:12+00:00",
    "url": "https://www.youtube.com/watch?v=1aj-Zqs29SA",
    "shorts": false,
-   "views": 112353,
+   "views": 113150,
    "likes": 144,
-   "viewsGain": 475,
+   "viewsGain": 797,
    "isNew": false,
-   "median": 76955.5,
-   "multiple": 1.5
-  },
-  {
-   "id": "AJK1V-8UlHM",
-   "title": "빈티지 마켓에서 느껴지는 그의 향기 (feat.스카프 아저씨) #shorts",
-   "published": "2026-12-11T04:00:00+00:00",
-   "url": "https://www.youtube.com/shorts/AJK1V-8UlHM",
-   "shorts": true,
-   "views": 5207,
-   "likes": 30,
-   "viewsGain": 10,
-   "isNew": false,
-   "median": 4353,
-   "multiple": 1.2
-  },
-  {
-   "id": "D2fot4NoOeg",
-   "title": "네안데르탈인은 왜 멸종했을까? #shorts",
-   "published": "2026-12-10T23:00:17+00:00",
-   "url": "https://www.youtube.com/shorts/D2fot4NoOeg",
-   "shorts": true,
-   "views": 12334,
-   "likes": 108,
-   "viewsGain": -8,
-   "isNew": false,
-   "median": 4353,
-   "multiple": 2.8
+   "median": 68222.0,
+   "multiple": 1.7
   }
  ],
  "viral": [
   {
    "title": "진주만 공습부터 원자폭탄까지… 태평양 전쟁에서 일본이 질 수밖에 없었던 이유 (윤영휘X샤를세환) ㅣ10분 토론 / 14F",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
-   "views": 308697,
-   "multiple": 4.0,
+   "views": 332241,
+   "multiple": 4.9,
    "shorts": false
   },
   {
-   "title": "미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
+   "title": "[EN] 미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
-   "views": 235083,
-   "multiple": 3.1,
+   "views": 245209,
+   "multiple": 3.6,
    "shorts": false
   },
   {
    "title": "인류는 앞으로 어디까지 진화할까? #shorts",
    "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
-   "views": 12314,
-   "multiple": 2.8,
-   "shorts": true
-  },
-  {
-   "title": "네안데르탈인은 왜 멸종했을까? #shorts",
-   "url": "https://www.youtube.com/shorts/D2fot4NoOeg",
-   "views": 12334,
-   "multiple": 2.8,
+   "views": 12349,
+   "multiple": 2.5,
    "shorts": true
   }
  ]

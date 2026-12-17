@@ -3,20 +3,72 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-17T11:59+09:00",
+ "checkedAt": "2026-12-17T20:30+09:00",
  "videos": [
+  {
+   "id": "Zdd65jcL2yE",
+   "title": "할아버지, 사랑해요",
+   "published": "2026-12-17T09:00:36+00:00",
+   "url": "https://www.youtube.com/shorts/Zdd65jcL2yE",
+   "shorts": true,
+   "views": 1467,
+   "likes": 30,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2343.5,
+   "multiple": 0.6
+  },
+  {
+   "id": "3rZ4jheBYRk",
+   "title": "우리 모두 소중한 사람을 떠나보낸 기억이 있다",
+   "published": "2026-12-17T09:00:31+00:00",
+   "url": "https://www.youtube.com/shorts/3rZ4jheBYRk",
+   "shorts": true,
+   "views": 166,
+   "likes": 0,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2343.5,
+   "multiple": 0.1
+  },
+  {
+   "id": "-0oxGFkaXfs",
+   "title": "당신에게 받은 사랑이 너무 좋아서 앵콜하고 싶어요",
+   "published": "2026-12-17T09:00:17+00:00",
+   "url": "https://www.youtube.com/shorts/-0oxGFkaXfs",
+   "shorts": true,
+   "views": 614,
+   "likes": 7,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2343.5,
+   "multiple": 0.3
+  },
+  {
+   "id": "22SlTKQvUHA",
+   "title": "그런 슬픈 일이 실제로 벌어질 줄 몰랐죠",
+   "published": "2026-12-17T09:00:04+00:00",
+   "url": "https://www.youtube.com/shorts/22SlTKQvUHA",
+   "shorts": true,
+   "views": 794,
+   "likes": 6,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2343.5,
+   "multiple": 0.3
+  },
   {
    "id": "VfFL0Vju4Ng",
    "title": "편지에도 ‘칸새’가 있다",
    "published": "2026-12-16T09:02:32+00:00",
    "url": "https://www.youtube.com/shorts/VfFL0Vju4Ng",
    "shorts": true,
-   "views": 2326,
-   "likes": 39,
-   "viewsGain": 581,
+   "views": 2881,
+   "likes": 45,
+   "viewsGain": 555,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 0.5
+   "median": 2343.5,
+   "multiple": 1.2
   },
   {
    "id": "QnV3MvD4FD0",
@@ -24,12 +76,12 @@
    "published": "2026-12-16T09:01:19+00:00",
    "url": "https://www.youtube.com/shorts/QnV3MvD4FD0",
    "shorts": true,
-   "views": 1069,
-   "likes": 42,
-   "viewsGain": 299,
+   "views": 1464,
+   "likes": 56,
+   "viewsGain": 395,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 0.2
+   "median": 2343.5,
+   "multiple": 0.6
   },
   {
    "id": "jOZRu6rbOns",
@@ -37,12 +89,12 @@
    "published": "2026-12-16T08:59:24+00:00",
    "url": "https://www.youtube.com/shorts/jOZRu6rbOns",
    "shorts": true,
-   "views": 3862,
-   "likes": 34,
-   "viewsGain": 546,
+   "views": 4513,
+   "likes": 41,
+   "viewsGain": 651,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 0.8
+   "median": 2343.5,
+   "multiple": 1.9
   },
   {
    "id": "kIq477LVKlk",
@@ -50,12 +102,12 @@
    "published": "2026-12-15T10:57:15+00:00",
    "url": "https://www.youtube.com/shorts/kIq477LVKlk",
    "shorts": true,
-   "views": 2608,
-   "likes": 44,
-   "viewsGain": 46,
+   "views": 2753,
+   "likes": 49,
+   "viewsGain": 145,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 0.5
+   "median": 2343.5,
+   "multiple": 1.2
   },
   {
    "id": "N5ptUQgT1Xs",
@@ -63,12 +115,12 @@
    "published": "2026-12-15T10:23:47+00:00",
    "url": "https://www.youtube.com/shorts/N5ptUQgT1Xs",
    "shorts": true,
-   "views": 7948,
-   "likes": 64,
-   "viewsGain": 50,
+   "views": 8042,
+   "likes": 65,
+   "viewsGain": 94,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 1.6
+   "median": 2343.5,
+   "multiple": 3.4
   },
   {
    "id": "wgIX_9HLIV0",
@@ -76,12 +128,12 @@
    "published": "2026-12-15T10:21:23+00:00",
    "url": "https://www.youtube.com/shorts/wgIX_9HLIV0",
    "shorts": true,
-   "views": 3703,
-   "likes": 49,
-   "viewsGain": 69,
+   "views": 3800,
+   "likes": 52,
+   "viewsGain": 97,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 0.8
+   "median": 2343.5,
+   "multiple": 1.6
   },
   {
    "id": "HVumFeDz9iQ",
@@ -89,9 +141,9 @@
    "published": "2026-12-15T09:00:20+00:00",
    "url": "https://www.youtube.com/watch?v=HVumFeDz9iQ",
    "shorts": false,
-   "views": 37350,
-   "likes": 515,
-   "viewsGain": 1300,
+   "views": 40480,
+   "likes": 557,
+   "viewsGain": 3130,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -102,12 +154,12 @@
    "published": "2026-12-14T10:47:59+00:00",
    "url": "https://www.youtube.com/shorts/T-CzAI56gqA",
    "shorts": true,
-   "views": 1504,
+   "views": 1519,
    "likes": 7,
-   "viewsGain": 6,
+   "viewsGain": 15,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 0.3
+   "median": 2343.5,
+   "multiple": 0.6
   },
   {
    "id": "5U_8dA3BYGg",
@@ -115,12 +167,12 @@
    "published": "2026-12-14T10:44:49+00:00",
    "url": "https://www.youtube.com/shorts/5U_8dA3BYGg",
    "shorts": true,
-   "views": 1918,
+   "views": 1934,
    "likes": 9,
    "viewsGain": 16,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 0.4
+   "median": 2343.5,
+   "multiple": 0.8
   },
   {
    "id": "w_E5d_L_sM4",
@@ -128,12 +180,12 @@
    "published": "2026-12-11T09:00:33+00:00",
    "url": "https://www.youtube.com/shorts/w_E5d_L_sM4",
    "shorts": true,
-   "views": 6871,
+   "views": 6883,
    "likes": 61,
-   "viewsGain": 15,
+   "viewsGain": 12,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 1.4
+   "median": 2343.5,
+   "multiple": 2.9
   },
   {
    "id": "bvfG86kGV9U",
@@ -141,72 +193,34 @@
    "published": "2026-12-11T09:00:27+00:00",
    "url": "https://www.youtube.com/shorts/bvfG86kGV9U",
    "shorts": true,
-   "views": 7958,
+   "views": 7976,
    "likes": 66,
-   "viewsGain": 27,
+   "viewsGain": 18,
    "isNew": false,
-   "median": 4891.0,
-   "multiple": 1.6
-  },
-  {
-   "id": "IeMP0e7rWV8",
-   "title": "어느 20대의 초라한 사랑 이야기",
-   "published": "2026-12-11T09:00:15+00:00",
-   "url": "https://www.youtube.com/shorts/IeMP0e7rWV8",
-   "shorts": true,
-   "views": 5920,
-   "likes": 116,
-   "viewsGain": 75,
-   "isNew": false,
-   "median": 4891.0,
-   "multiple": 1.2
-  },
-  {
-   "id": "Z7ebBZ38Vus",
-   "title": "생일날 선우정아가 눈물을 흘린 이유",
-   "published": "2026-12-10T09:00:24+00:00",
-   "url": "https://www.youtube.com/shorts/Z7ebBZ38Vus",
-   "shorts": true,
-   "views": 12279,
-   "likes": 291,
-   "viewsGain": 37,
-   "isNew": false,
-   "median": 4891.0,
-   "multiple": 2.5
-  },
-  {
-   "id": "PrIzx_gFaaA",
-   "title": "누구나 한 번쯤 겪어 보는 감정",
-   "published": "2026-12-10T09:00:04+00:00",
-   "url": "https://www.youtube.com/shorts/PrIzx_gFaaA",
-   "shorts": true,
-   "views": 7412,
-   "likes": 169,
-   "viewsGain": 4,
-   "isNew": false,
-   "median": 4891.0,
-   "multiple": 1.5
-  },
-  {
-   "id": "S9b4KUvSRtY",
-   "title": "난 네가 행복해하며 밥을 먹을 때 가장 행복해",
-   "published": "2026-12-10T09:00:03+00:00",
-   "url": "https://www.youtube.com/shorts/S9b4KUvSRtY",
-   "shorts": true,
-   "views": 8891,
-   "likes": 72,
-   "viewsGain": 15,
-   "isNew": false,
-   "median": 4891.0,
-   "multiple": 1.8
+   "median": 2343.5,
+   "multiple": 3.4
   }
  ],
  "viral": [
   {
-   "title": "생일날 선우정아가 눈물을 흘린 이유",
-   "url": "https://www.youtube.com/shorts/Z7ebBZ38Vus",
-   "views": 12279,
-   "multiple": 2.5,
+   "title": "할아버지가 손주에게 주는 조건 없는 사랑",
+   "url": "https://www.youtube.com/shorts/N5ptUQgT1Xs",
+   "views": 8042,
+   "multiple": 3.4,
+   "shorts": true
+  },
+  {
+   "title": "아유 그렇게나 괴로웠냐",
+   "url": "https://www.youtube.com/shorts/bvfG86kGV9U",
+   "views": 7976,
+   "multiple": 3.4,
+   "shorts": true
+  },
+  {
+   "title": "지금 남편은 밀랍 인형이에요",
+   "url": "https://www.youtube.com/shorts/w_E5d_L_sM4",
+   "views": 6883,
+   "multiple": 2.9,
    "shorts": true
   }
  ]
