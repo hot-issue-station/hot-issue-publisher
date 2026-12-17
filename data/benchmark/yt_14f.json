@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-17T20:30+09:00",
+ "checkedAt": "2026-12-18T01:01+09:00",
  "videos": [
   {
    "id": "1f3uqGx-OFc",
@@ -11,12 +11,12 @@
    "published": "2026-12-17T10:03:20+00:00",
    "url": "https://www.youtube.com/watch?v=1f3uqGx-OFc",
    "shorts": false,
-   "views": 840,
-   "likes": 52,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 68222.0,
-   "multiple": 0.0
+   "views": 15778,
+   "likes": 119,
+   "viewsGain": 14938,
+   "isNew": false,
+   "median": 76114.0,
+   "multiple": 0.2
   },
   {
    "id": "XortXJvLCDg",
@@ -24,12 +24,12 @@
    "published": "2026-12-17T08:30:10+00:00",
    "url": "https://www.youtube.com/watch?v=XortXJvLCDg",
    "shorts": false,
-   "views": 7536,
-   "likes": 122,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 68222.0,
-   "multiple": 0.1
+   "views": 20084,
+   "likes": 211,
+   "viewsGain": 12548,
+   "isNew": false,
+   "median": 76114.0,
+   "multiple": 0.3
   },
   {
    "id": "ohDyR7IeNzc",
@@ -37,12 +37,12 @@
    "published": "2026-12-16T23:00:35+00:00",
    "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
    "shorts": true,
-   "views": 6098,
-   "likes": 38,
-   "viewsGain": 3045,
+   "views": 7408,
+   "likes": 41,
+   "viewsGain": 1310,
    "isNew": false,
-   "median": 4895,
-   "multiple": 1.2
+   "median": 5004,
+   "multiple": 1.5
   },
   {
    "id": "slh69yQRuM8",
@@ -50,11 +50,11 @@
    "published": "2026-12-16T09:30:06+00:00",
    "url": "https://www.youtube.com/watch?v=slh69yQRuM8",
    "shorts": false,
-   "views": 60694,
-   "likes": 319,
-   "viewsGain": 11994,
+   "views": 72262,
+   "likes": 344,
+   "viewsGain": 11568,
    "isNew": false,
-   "median": 68222.0,
+   "median": 76114.0,
    "multiple": 0.9
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-16T08:30:28+00:00",
    "url": "https://www.youtube.com/watch?v=DF_HqD50VVg",
    "shorts": false,
-   "views": 75750,
-   "likes": 330,
-   "viewsGain": 13531,
+   "views": 79966,
+   "likes": 342,
+   "viewsGain": 4216,
    "isNew": false,
-   "median": 68222.0,
+   "median": 76114.0,
    "multiple": 1.1
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-16T08:00:29+00:00",
    "url": "https://www.youtube.com/shorts/gf2xAb6gvRA",
    "shorts": true,
-   "views": 4895,
+   "views": 5004,
    "likes": 16,
-   "viewsGain": 1042,
+   "viewsGain": 109,
    "isNew": false,
-   "median": 4895,
+   "median": 5004,
    "multiple": 1.0
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-16T03:00:29+00:00",
    "url": "https://www.youtube.com/shorts/Wygow1phu0s",
    "shorts": true,
-   "views": 3924,
+   "views": 4005,
    "likes": 50,
-   "viewsGain": 277,
+   "viewsGain": 81,
    "isNew": false,
-   "median": 4895,
+   "median": 5004,
    "multiple": 0.8
   },
   {
@@ -102,12 +102,12 @@
    "published": "2026-12-15T09:34:25+00:00",
    "url": "https://www.youtube.com/watch?v=NHR6VORM5Wk",
    "shorts": false,
-   "views": 38212,
-   "likes": 305,
-   "viewsGain": 1324,
+   "views": 38841,
+   "likes": 306,
+   "viewsGain": 629,
    "isNew": false,
-   "median": 68222.0,
-   "multiple": 0.6
+   "median": 76114.0,
+   "multiple": 0.5
   },
   {
    "id": "0PCgKPzvJX8",
@@ -115,12 +115,12 @@
    "published": "2026-12-15T08:30:31+00:00",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
    "shorts": false,
-   "views": 332241,
-   "likes": 1557,
-   "viewsGain": 23544,
+   "views": 344189,
+   "likes": 1609,
+   "viewsGain": 11948,
    "isNew": false,
-   "median": 68222.0,
-   "multiple": 4.9
+   "median": 76114.0,
+   "multiple": 4.5
   },
   {
    "id": "qPTVB_Jzqug",
@@ -128,12 +128,12 @@
    "published": "2026-12-14T09:29:47+00:00",
    "url": "https://www.youtube.com/watch?v=qPTVB_Jzqug",
    "shorts": false,
-   "views": 51953,
-   "likes": 245,
-   "viewsGain": 826,
+   "views": 52385,
+   "likes": 246,
+   "viewsGain": 432,
    "isNew": false,
-   "median": 68222.0,
-   "multiple": 0.8
+   "median": 76114.0,
+   "multiple": 0.7
   },
   {
    "id": "-nwKqT3_hkI",
@@ -141,12 +141,12 @@
    "published": "2026-12-14T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
    "shorts": false,
-   "views": 245209,
-   "likes": 1190,
-   "viewsGain": 10126,
+   "views": 249828,
+   "likes": 1215,
+   "viewsGain": 4619,
    "isNew": false,
-   "median": 68222.0,
-   "multiple": 3.6
+   "median": 76114.0,
+   "multiple": 3.3
   },
   {
    "id": "ubuKo-FIGME",
@@ -154,11 +154,11 @@
    "published": "2026-12-12T03:00:31+00:00",
    "url": "https://www.youtube.com/shorts/ubuKo-FIGME",
    "shorts": true,
-   "views": 4394,
+   "views": 4402,
    "likes": 22,
-   "viewsGain": 41,
+   "viewsGain": 8,
    "isNew": false,
-   "median": 4895,
+   "median": 5004,
    "multiple": 0.9
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-11T23:00:38+00:00",
    "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
    "shorts": true,
-   "views": 12349,
+   "views": 12367,
    "likes": 152,
-   "viewsGain": 35,
+   "viewsGain": 18,
    "isNew": false,
-   "median": 4895,
+   "median": 5004,
    "multiple": 2.5
   },
   {
@@ -180,12 +180,12 @@
    "published": "2026-12-11T08:55:59+00:00",
    "url": "https://www.youtube.com/watch?v=GAle6q0ikg0",
    "shorts": false,
-   "views": 92537,
+   "views": 93102,
    "likes": 373,
-   "viewsGain": 845,
+   "viewsGain": 565,
    "isNew": false,
-   "median": 68222.0,
-   "multiple": 1.4
+   "median": 76114.0,
+   "multiple": 1.2
   },
   {
    "id": "1aj-Zqs29SA",
@@ -193,33 +193,33 @@
    "published": "2026-12-11T07:00:12+00:00",
    "url": "https://www.youtube.com/watch?v=1aj-Zqs29SA",
    "shorts": false,
-   "views": 113150,
-   "likes": 144,
-   "viewsGain": 797,
+   "views": 120816,
+   "likes": 145,
+   "viewsGain": 7666,
    "isNew": false,
-   "median": 68222.0,
-   "multiple": 1.7
+   "median": 76114.0,
+   "multiple": 1.6
   }
  ],
  "viral": [
   {
    "title": "진주만 공습부터 원자폭탄까지… 태평양 전쟁에서 일본이 질 수밖에 없었던 이유 (윤영휘X샤를세환) ㅣ10분 토론 / 14F",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
-   "views": 332241,
-   "multiple": 4.9,
+   "views": 344189,
+   "multiple": 4.5,
    "shorts": false
   },
   {
    "title": "[EN] 미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
-   "views": 245209,
-   "multiple": 3.6,
+   "views": 249828,
+   "multiple": 3.3,
    "shorts": false
   },
   {
    "title": "인류는 앞으로 어디까지 진화할까? #shorts",
    "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
-   "views": 12349,
+   "views": 12367,
    "multiple": 2.5,
    "shorts": true
   }
