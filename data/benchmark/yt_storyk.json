@@ -3,7 +3,7 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-19T00:56+09:00",
+ "checkedAt": "2026-12-19T02:52+09:00",
  "videos": [
   {
    "id": "RfSwDtor5CU",
@@ -11,12 +11,12 @@
    "published": "2026-12-18T10:08:49+00:00",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
    "shorts": false,
-   "views": 40140,
-   "likes": 932,
-   "viewsGain": 38259,
+   "views": 56669,
+   "likes": 1010,
+   "viewsGain": 16529,
    "isNew": false,
-   "median": 52070,
-   "multiple": 0.8
+   "median": 56669,
+   "multiple": 1.0
   },
   {
    "id": "wkucZM-RRW8",
@@ -24,12 +24,12 @@
    "published": "2026-12-17T10:03:15+00:00",
    "url": "https://www.youtube.com/watch?v=wkucZM-RRW8",
    "shorts": false,
-   "views": 66505,
-   "likes": 1234,
-   "viewsGain": 2708,
+   "views": 66469,
+   "likes": 1237,
+   "viewsGain": -36,
    "isNew": false,
-   "median": 52070,
-   "multiple": 1.3
+   "median": 56669,
+   "multiple": 1.2
   },
   {
    "id": "7tRd7_8tHVU",
@@ -39,9 +39,9 @@
    "shorts": false,
    "views": 32647,
    "likes": 736,
-   "viewsGain": 241,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 52070,
+   "median": 56669,
    "multiple": 0.6
   },
   {
@@ -50,12 +50,12 @@
    "published": "2026-12-15T10:27:25+00:00",
    "url": "https://www.youtube.com/watch?v=dxtaTI46H0w",
    "shorts": false,
-   "views": 72562,
-   "likes": 1456,
-   "viewsGain": 455,
+   "views": 72690,
+   "likes": 1458,
+   "viewsGain": 128,
    "isNew": false,
-   "median": 52070,
-   "multiple": 1.4
+   "median": 56669,
+   "multiple": 1.3
   },
   {
    "id": "OR4X2I57MQs",
@@ -63,12 +63,12 @@
    "published": "2026-12-14T10:11:41+00:00",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
    "shorts": false,
-   "views": 297006,
-   "likes": 2548,
-   "viewsGain": 4623,
+   "views": 298079,
+   "likes": 2551,
+   "viewsGain": 1073,
    "isNew": false,
-   "median": 52070,
-   "multiple": 5.7
+   "median": 56669,
+   "multiple": 5.3
   },
   {
    "id": "VK-F2COVjoQ",
@@ -76,12 +76,12 @@
    "published": "2026-12-13T09:21:29+00:00",
    "url": "https://www.youtube.com/watch?v=VK-F2COVjoQ",
    "shorts": false,
-   "views": 52070,
+   "views": 52274,
    "likes": 1266,
-   "viewsGain": 438,
+   "viewsGain": 204,
    "isNew": false,
-   "median": 52070,
-   "multiple": 1.0
+   "median": 56669,
+   "multiple": 0.9
   },
   {
    "id": "Gn-mchT84Bk",
@@ -89,12 +89,12 @@
    "published": "2026-12-12T10:10:52+00:00",
    "url": "https://www.youtube.com/watch?v=Gn-mchT84Bk",
    "shorts": false,
-   "views": 69676,
-   "likes": 1709,
-   "viewsGain": 507,
+   "views": 69845,
+   "likes": 1710,
+   "viewsGain": 169,
    "isNew": false,
-   "median": 52070,
-   "multiple": 1.3
+   "median": 56669,
+   "multiple": 1.2
   },
   {
    "id": "WqdTGW0xN0U",
@@ -102,11 +102,11 @@
    "published": "2026-12-11T09:44:21+00:00",
    "url": "https://www.youtube.com/watch?v=WqdTGW0xN0U",
    "shorts": false,
-   "views": 20995,
+   "views": 21007,
    "likes": 455,
-   "viewsGain": 41,
+   "viewsGain": 12,
    "isNew": false,
-   "median": 52070,
+   "median": 56669,
    "multiple": 0.4
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-10T09:29:41+00:00",
    "url": "https://www.youtube.com/watch?v=wWTTcelKkE0",
    "shorts": false,
-   "views": 21162,
+   "views": 21207,
    "likes": 737,
-   "viewsGain": 20,
+   "viewsGain": 45,
    "isNew": false,
-   "median": 52070,
+   "median": 56669,
    "multiple": 0.4
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-09T10:18:33+00:00",
    "url": "https://www.youtube.com/watch?v=NlUufh7DJPs",
    "shorts": false,
-   "views": 43130,
+   "views": 43147,
    "likes": 953,
-   "viewsGain": 16,
+   "viewsGain": 17,
    "isNew": false,
-   "median": 52070,
+   "median": 56669,
    "multiple": 0.8
   },
   {
@@ -143,10 +143,10 @@
    "shorts": false,
    "views": 77794,
    "likes": 1119,
-   "viewsGain": 170,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 52070,
-   "multiple": 1.5
+   "median": 56669,
+   "multiple": 1.4
   },
   {
    "id": "Gp9IEDuEnUA",
@@ -154,12 +154,12 @@
    "published": "2026-12-07T09:40:07+00:00",
    "url": "https://www.youtube.com/watch?v=Gp9IEDuEnUA",
    "shorts": false,
-   "views": 188804,
+   "views": 188905,
    "likes": 2359,
-   "viewsGain": 238,
+   "viewsGain": 101,
    "isNew": false,
-   "median": 52070,
-   "multiple": 3.6
+   "median": 56669,
+   "multiple": 3.3
   },
   {
    "id": "6duQQdOjAmA",
@@ -167,11 +167,11 @@
    "published": "2026-12-06T10:20:08+00:00",
    "url": "https://www.youtube.com/watch?v=6duQQdOjAmA",
    "shorts": false,
-   "views": 20187,
+   "views": 20192,
    "likes": 622,
    "viewsGain": 5,
    "isNew": false,
-   "median": 52070,
+   "median": 56669,
    "multiple": 0.4
   },
   {
@@ -180,12 +180,12 @@
    "published": "2026-12-05T09:16:33+00:00",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
    "shorts": false,
-   "views": 296587,
-   "likes": 2651,
-   "viewsGain": 629,
+   "views": 296781,
+   "likes": 2652,
+   "viewsGain": 194,
    "isNew": false,
-   "median": 52070,
-   "multiple": 5.7
+   "median": 56669,
+   "multiple": 5.2
   },
   {
    "id": "gCmVqh7CKiQ",
@@ -193,11 +193,11 @@
    "published": "2026-12-04T10:09:01+00:00",
    "url": "https://www.youtube.com/watch?v=gCmVqh7CKiQ",
    "shorts": false,
-   "views": 31742,
+   "views": 31750,
    "likes": 459,
-   "viewsGain": 9,
+   "viewsGain": 8,
    "isNew": false,
-   "median": 52070,
+   "median": 56669,
    "multiple": 0.6
   }
  ],
@@ -205,22 +205,22 @@
   {
    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
-   "views": 297006,
-   "multiple": 5.7,
+   "views": 298079,
+   "multiple": 5.3,
    "shorts": false
   },
   {
    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
-   "views": 296587,
-   "multiple": 5.7,
+   "views": 296781,
+   "multiple": 5.2,
    "shorts": false
   },
   {
    "title": "손흥민 동상 충격적인 영국 반응 - 토트넘 145년 역사의 첫 문화 유산과 압도적인 여론",
    "url": "https://www.youtube.com/watch?v=Gp9IEDuEnUA",
-   "views": 188804,
-   "multiple": 3.6,
+   "views": 188905,
+   "multiple": 3.3,
    "shorts": false
   }
  ]

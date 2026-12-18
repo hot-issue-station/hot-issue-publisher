@@ -151,5 +151,156 @@
     "gain": 2708
    }
   ]
+ },
+ {
+  "at": "2026-12-19T02:52+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "cQUAzrUIdnU",
+    "title": "초코파이 제쳤다... 중국인들이 푹 빠진 차세대 ‘K-간식’ / 14F",
+    "views": 36793,
+    "gain": 5093
+   },
+   {
+    "id": "0PCgKPzvJX8",
+    "title": "진주만 공습부터 원자폭탄까지… 태평양 전쟁에서 일본이 질 수밖에 없었던 이유 (윤영휘X샤를세환) ㅣ10분 토론 / 14F",
+    "views": 379879,
+    "gain": 2961
+   },
+   {
+    "id": "H36yPK9YjOw",
+    "title": "우리 알바생 월급 절대 지켜~! 사장님도 알바생도 지원받는 ‘두루누리 지원사업’ / 14F",
+    "views": 25317,
+    "gain": 1960
+   }
+  ]
+ },
+ {
+  "at": "2026-12-19T02:52+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 15385,
+    "gain": 1203
+   },
+   {
+    "id": "-PHLEpuwB3U",
+    "title": "운문형 인간이 가지고 있는 특징",
+    "views": 2288,
+    "gain": 412
+   },
+   {
+    "id": "uWh7OAFN_sc",
+    "title": "[미발매곡] 낄낄 - 이슬아X이찬희",
+    "views": 1083,
+    "gain": 382
+   }
+  ]
+ },
+ {
+  "at": "2026-12-19T02:52+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-19T02:52+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "7h0sL9CHy5U",
+    "title": "\"너희는 전혀 코스피하고 있지 않아\"",
+    "views": 177396,
+    "gain": 40190
+   },
+   {
+    "id": "w54ZD4kM8A0",
+    "title": "이삭토스트 피해자",
+    "views": 165169,
+    "gain": 19457
+   },
+   {
+    "id": "Lkgq_3S1I0I",
+    "title": "금 떨어졌는데 사요?",
+    "views": 455756,
+    "gain": 3820
+   }
+  ]
+ },
+ {
+  "at": "2026-12-19T02:52+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "ir-_XAKHZ54",
+   "fgOmBDD-UcQ",
+   "c_s4BMMV7uI",
+   "xqpzFpbtLOc",
+   "Es1EZkSZvE0",
+   "Xt-5rAtknQw",
+   "25asJpcIUQQ",
+   "3YCYfBuMLrE",
+   "6-jTImMzn94",
+   "et3evzD5R20",
+   "8S1RDIumvIE",
+   "l4g2nRFuRFk",
+   "7xAs-ZnPm7s"
+  ],
+  "top": [
+   {
+    "id": "lKIrS5m-9jI",
+    "title": "[돌발영상] 대학가 시국선언 100여 곳 여권에선 \"대표성 갖지 않아\" / YTN",
+    "views": 11198,
+    "gain": 7246
+   },
+   {
+    "id": "r3egxS8GeMo",
+    "title": "서울대·연세대도 학생총회 추진…'탄핵 반발' 공동행동 확산 [뉴스NIGHT] 다시보기 2026년 12월 18일  / YTN",
+    "views": 1515,
+    "gain": 1231
+   },
+   {
+    "id": "7xAs-ZnPm7s",
+    "title": "[닐씨] 주말 체감 -10℃ 추위...일요일 산간 20cm·내륙도 눈 / YTN",
+    "views": 1157,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-19T02:52+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "RfSwDtor5CU",
+    "title": "손흥민 여전한 영국 위상과 반응 - 토트넘 팬들이 아직도  챔스 시절을 그리워하는 이유",
+    "views": 56669,
+    "gain": 16529
+   },
+   {
+    "id": "OR4X2I57MQs",
+    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
+    "views": 298079,
+    "gain": 1073
+   },
+   {
+    "id": "VK-F2COVjoQ",
+    "title": "손흥민 보고 자란 무어 멀티골과 찰칵 이유 - 토트넘 레전드 꿈 꾼 소년 잉글랜드의 날개로",
+    "views": 52274,
+    "gain": 204
+   }
+  ]
  }
 ]
