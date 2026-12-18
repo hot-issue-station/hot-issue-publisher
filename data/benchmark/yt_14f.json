@@ -3,20 +3,33 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-18T19:59+09:00",
+ "checkedAt": "2026-12-19T00:56+09:00",
  "videos": [
+  {
+   "id": "3t0EOFXz770",
+   "title": "??: 태권도 하면 집까지 데려다 주시나요? 🥋: 네 #shorts",
+   "published": "2026-12-18T12:38:27+00:00",
+   "url": "https://www.youtube.com/shorts/3t0EOFXz770",
+   "shorts": true,
+   "views": 1906,
+   "likes": 60,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5558.5,
+   "multiple": 0.3
+  },
   {
    "id": "cQUAzrUIdnU",
    "title": "초코파이 제쳤다... 중국인들이 푹 빠진 차세대 ‘K-간식’ / 14F",
    "published": "2026-12-18T08:59:43+00:00",
    "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
    "shorts": false,
-   "views": 4244,
-   "likes": 140,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 48442.0,
-   "multiple": 0.1
+   "views": 31700,
+   "likes": 232,
+   "viewsGain": 27456,
+   "isNew": false,
+   "median": 48809,
+   "multiple": 0.6
   },
   {
    "id": "H36yPK9YjOw",
@@ -24,12 +37,12 @@
    "published": "2026-12-18T07:00:17+00:00",
    "url": "https://www.youtube.com/watch?v=H36yPK9YjOw",
    "shorts": false,
-   "views": 12604,
-   "likes": 94,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 48442.0,
-   "multiple": 0.3
+   "views": 23357,
+   "likes": 130,
+   "viewsGain": 10753,
+   "isNew": false,
+   "median": 48809,
+   "multiple": 0.5
   },
   {
    "id": "0GMD7QTJlxU",
@@ -37,12 +50,12 @@
    "published": "2026-12-18T03:00:23+00:00",
    "url": "https://www.youtube.com/shorts/0GMD7QTJlxU",
    "shorts": true,
-   "views": 7107,
-   "likes": 39,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 5244,
-   "multiple": 1.4
+   "views": 8380,
+   "likes": 48,
+   "viewsGain": 1273,
+   "isNew": false,
+   "median": 5558.5,
+   "multiple": 1.5
   },
   {
    "id": "dDWS-uYku-U",
@@ -50,12 +63,12 @@
    "published": "2026-12-17T23:00:22+00:00",
    "url": "https://www.youtube.com/shorts/dDWS-uYku-U",
    "shorts": true,
-   "views": 4758,
-   "likes": 53,
-   "viewsGain": 3070,
+   "views": 5829,
+   "likes": 58,
+   "viewsGain": 1071,
    "isNew": false,
-   "median": 5244,
-   "multiple": 0.9
+   "median": 5558.5,
+   "multiple": 1.0
   },
   {
    "id": "1f3uqGx-OFc",
@@ -63,11 +76,11 @@
    "published": "2026-12-17T10:03:20+00:00",
    "url": "https://www.youtube.com/watch?v=1f3uqGx-OFc",
    "shorts": false,
-   "views": 28090,
-   "likes": 174,
-   "viewsGain": 5073,
+   "views": 29996,
+   "likes": 176,
+   "viewsGain": 1906,
    "isNew": false,
-   "median": 48442.0,
+   "median": 48809,
    "multiple": 0.6
   },
   {
@@ -76,12 +89,12 @@
    "published": "2026-12-17T08:30:10+00:00",
    "url": "https://www.youtube.com/watch?v=XortXJvLCDg",
    "shorts": false,
-   "views": 43701,
-   "likes": 323,
-   "viewsGain": 15203,
+   "views": 48809,
+   "likes": 334,
+   "viewsGain": 5108,
    "isNew": false,
-   "median": 48442.0,
-   "multiple": 0.9
+   "median": 48809,
+   "multiple": 1.0
   },
   {
    "id": "ohDyR7IeNzc",
@@ -89,12 +102,12 @@
    "published": "2026-12-16T23:00:35+00:00",
    "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
    "shorts": true,
-   "views": 10063,
-   "likes": 54,
-   "viewsGain": 1138,
+   "views": 10840,
+   "likes": 55,
+   "viewsGain": 777,
    "isNew": false,
-   "median": 5244,
-   "multiple": 1.9
+   "median": 5558.5,
+   "multiple": 2.0
   },
   {
    "id": "slh69yQRuM8",
@@ -102,11 +115,11 @@
    "published": "2026-12-16T09:30:06+00:00",
    "url": "https://www.youtube.com/watch?v=slh69yQRuM8",
    "shorts": false,
-   "views": 82341,
-   "likes": 382,
-   "viewsGain": 4638,
+   "views": 85024,
+   "likes": 390,
+   "viewsGain": 2683,
    "isNew": false,
-   "median": 48442.0,
+   "median": 48809,
    "multiple": 1.7
   },
   {
@@ -115,11 +128,11 @@
    "published": "2026-12-16T08:30:28+00:00",
    "url": "https://www.youtube.com/watch?v=DF_HqD50VVg",
    "shorts": false,
-   "views": 92019,
-   "likes": 388,
-   "viewsGain": 6075,
+   "views": 94209,
+   "likes": 392,
+   "viewsGain": 2190,
    "isNew": false,
-   "median": 48442.0,
+   "median": 48809,
    "multiple": 1.9
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-12-16T08:00:29+00:00",
    "url": "https://www.youtube.com/shorts/gf2xAb6gvRA",
    "shorts": true,
-   "views": 5244,
+   "views": 5288,
    "likes": 18,
-   "viewsGain": 140,
+   "viewsGain": 44,
    "isNew": false,
-   "median": 5244,
+   "median": 5558.5,
    "multiple": 1.0
   },
   {
@@ -141,11 +154,11 @@
    "published": "2026-12-16T03:00:29+00:00",
    "url": "https://www.youtube.com/shorts/Wygow1phu0s",
    "shorts": true,
-   "views": 4432,
-   "likes": 52,
-   "viewsGain": 135,
+   "views": 4540,
+   "likes": 51,
+   "viewsGain": 108,
    "isNew": false,
-   "median": 5244,
+   "median": 5558.5,
    "multiple": 0.8
   },
   {
@@ -154,11 +167,11 @@
    "published": "2026-12-15T09:34:25+00:00",
    "url": "https://www.youtube.com/watch?v=NHR6VORM5Wk",
    "shorts": false,
-   "views": 39931,
-   "likes": 313,
-   "viewsGain": 608,
+   "views": 40294,
+   "likes": 311,
+   "viewsGain": 363,
    "isNew": false,
-   "median": 48442.0,
+   "median": 48809,
    "multiple": 0.8
   },
   {
@@ -167,11 +180,11 @@
    "published": "2026-12-15T08:30:31+00:00",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
    "shorts": false,
-   "views": 370680,
-   "likes": 1702,
-   "viewsGain": 12228,
+   "views": 376918,
+   "likes": 1730,
+   "viewsGain": 6238,
    "isNew": false,
-   "median": 48442.0,
+   "median": 48809,
    "multiple": 7.7
   },
   {
@@ -180,41 +193,28 @@
    "published": "2026-12-14T09:29:47+00:00",
    "url": "https://www.youtube.com/watch?v=qPTVB_Jzqug",
    "shorts": false,
-   "views": 53183,
-   "likes": 250,
-   "viewsGain": 528,
+   "views": 53470,
+   "likes": 252,
+   "viewsGain": 287,
    "isNew": false,
-   "median": 48442.0,
+   "median": 48809,
    "multiple": 1.1
-  },
-  {
-   "id": "-nwKqT3_hkI",
-   "title": "[EN] 미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
-   "published": "2026-12-14T09:00:28+00:00",
-   "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
-   "shorts": false,
-   "views": 257680,
-   "likes": 1245,
-   "viewsGain": 3743,
-   "isNew": false,
-   "median": 48442.0,
-   "multiple": 5.3
   }
  ],
  "viral": [
   {
    "title": "진주만 공습부터 원자폭탄까지… 태평양 전쟁에서 일본이 질 수밖에 없었던 이유 (윤영휘X샤를세환) ㅣ10분 토론 / 14F",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
-   "views": 370680,
+   "views": 376918,
    "multiple": 7.7,
    "shorts": false
   },
   {
-   "title": "[EN] 미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
-   "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
-   "views": 257680,
-   "multiple": 5.3,
-   "shorts": false
+   "title": "진주만 공습은 일본의 실수였다? #shorts",
+   "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
+   "views": 10840,
+   "multiple": 2.0,
+   "shorts": true
   }
  ]
 }
