@@ -3,20 +3,59 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-18T10:55+09:00",
+ "checkedAt": "2026-12-18T19:59+09:00",
  "videos": [
+  {
+   "id": "cQUAzrUIdnU",
+   "title": "초코파이 제쳤다... 중국인들이 푹 빠진 차세대 ‘K-간식’ / 14F",
+   "published": "2026-12-18T08:59:43+00:00",
+   "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
+   "shorts": false,
+   "views": 4244,
+   "likes": 140,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 48442.0,
+   "multiple": 0.1
+  },
+  {
+   "id": "H36yPK9YjOw",
+   "title": "우리 알바생 월급 절대 지켜~! 사장님도 알바생도 지원받는 ‘두루누리 지원사업’ / 14F",
+   "published": "2026-12-18T07:00:17+00:00",
+   "url": "https://www.youtube.com/watch?v=H36yPK9YjOw",
+   "shorts": false,
+   "views": 12604,
+   "likes": 94,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 48442.0,
+   "multiple": 0.3
+  },
+  {
+   "id": "0GMD7QTJlxU",
+   "title": "미국 역대급 과대평가 음식? #shorts",
+   "published": "2026-12-18T03:00:23+00:00",
+   "url": "https://www.youtube.com/shorts/0GMD7QTJlxU",
+   "shorts": true,
+   "views": 7107,
+   "likes": 39,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 5244,
+   "multiple": 1.4
+  },
   {
    "id": "dDWS-uYku-U",
    "title": "미드웨이 해전 2분 요약 #shorts",
    "published": "2026-12-17T23:00:22+00:00",
    "url": "https://www.youtube.com/shorts/dDWS-uYku-U",
    "shorts": true,
-   "views": 1688,
-   "likes": 30,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 4772.0,
-   "multiple": 0.4
+   "views": 4758,
+   "likes": 53,
+   "viewsGain": 3070,
+   "isNew": false,
+   "median": 5244,
+   "multiple": 0.9
   },
   {
    "id": "1f3uqGx-OFc",
@@ -24,12 +63,12 @@
    "published": "2026-12-17T10:03:20+00:00",
    "url": "https://www.youtube.com/watch?v=1f3uqGx-OFc",
    "shorts": false,
-   "views": 23017,
-   "likes": 156,
-   "viewsGain": 4184,
+   "views": 28090,
+   "likes": 174,
+   "viewsGain": 5073,
    "isNew": false,
-   "median": 77703,
-   "multiple": 0.3
+   "median": 48442.0,
+   "multiple": 0.6
   },
   {
    "id": "XortXJvLCDg",
@@ -37,12 +76,12 @@
    "published": "2026-12-17T08:30:10+00:00",
    "url": "https://www.youtube.com/watch?v=XortXJvLCDg",
    "shorts": false,
-   "views": 28498,
-   "likes": 253,
-   "viewsGain": 4983,
+   "views": 43701,
+   "likes": 323,
+   "viewsGain": 15203,
    "isNew": false,
-   "median": 77703,
-   "multiple": 0.4
+   "median": 48442.0,
+   "multiple": 0.9
   },
   {
    "id": "ohDyR7IeNzc",
@@ -50,11 +89,11 @@
    "published": "2026-12-16T23:00:35+00:00",
    "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
    "shorts": true,
-   "views": 8925,
-   "likes": 47,
-   "viewsGain": 1051,
+   "views": 10063,
+   "likes": 54,
+   "viewsGain": 1138,
    "isNew": false,
-   "median": 4772.0,
+   "median": 5244,
    "multiple": 1.9
   },
   {
@@ -63,12 +102,12 @@
    "published": "2026-12-16T09:30:06+00:00",
    "url": "https://www.youtube.com/watch?v=slh69yQRuM8",
    "shorts": false,
-   "views": 77703,
-   "likes": 362,
-   "viewsGain": 3500,
+   "views": 82341,
+   "likes": 382,
+   "viewsGain": 4638,
    "isNew": false,
-   "median": 77703,
-   "multiple": 1.0
+   "median": 48442.0,
+   "multiple": 1.7
   },
   {
    "id": "DF_HqD50VVg",
@@ -76,12 +115,12 @@
    "published": "2026-12-16T08:30:28+00:00",
    "url": "https://www.youtube.com/watch?v=DF_HqD50VVg",
    "shorts": false,
-   "views": 85944,
-   "likes": 369,
-   "viewsGain": 4427,
+   "views": 92019,
+   "likes": 388,
+   "viewsGain": 6075,
    "isNew": false,
-   "median": 77703,
-   "multiple": 1.1
+   "median": 48442.0,
+   "multiple": 1.9
   },
   {
    "id": "gf2xAb6gvRA",
@@ -89,12 +128,12 @@
    "published": "2026-12-16T08:00:29+00:00",
    "url": "https://www.youtube.com/shorts/gf2xAb6gvRA",
    "shorts": true,
-   "views": 5104,
-   "likes": 17,
-   "viewsGain": 100,
+   "views": 5244,
+   "likes": 18,
+   "viewsGain": 140,
    "isNew": false,
-   "median": 4772.0,
-   "multiple": 1.1
+   "median": 5244,
+   "multiple": 1.0
   },
   {
    "id": "Wygow1phu0s",
@@ -102,12 +141,12 @@
    "published": "2026-12-16T03:00:29+00:00",
    "url": "https://www.youtube.com/shorts/Wygow1phu0s",
    "shorts": true,
-   "views": 4297,
-   "likes": 51,
-   "viewsGain": 182,
+   "views": 4432,
+   "likes": 52,
+   "viewsGain": 135,
    "isNew": false,
-   "median": 4772.0,
-   "multiple": 0.9
+   "median": 5244,
+   "multiple": 0.8
   },
   {
    "id": "NHR6VORM5Wk",
@@ -115,12 +154,12 @@
    "published": "2026-12-15T09:34:25+00:00",
    "url": "https://www.youtube.com/watch?v=NHR6VORM5Wk",
    "shorts": false,
-   "views": 39323,
-   "likes": 309,
-   "viewsGain": 332,
+   "views": 39931,
+   "likes": 313,
+   "viewsGain": 608,
    "isNew": false,
-   "median": 77703,
-   "multiple": 0.5
+   "median": 48442.0,
+   "multiple": 0.8
   },
   {
    "id": "0PCgKPzvJX8",
@@ -128,12 +167,12 @@
    "published": "2026-12-15T08:30:31+00:00",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
    "shorts": false,
-   "views": 358452,
-   "likes": 1648,
-   "viewsGain": 8937,
+   "views": 370680,
+   "likes": 1702,
+   "viewsGain": 12228,
    "isNew": false,
-   "median": 77703,
-   "multiple": 4.6
+   "median": 48442.0,
+   "multiple": 7.7
   },
   {
    "id": "qPTVB_Jzqug",
@@ -141,12 +180,12 @@
    "published": "2026-12-14T09:29:47+00:00",
    "url": "https://www.youtube.com/watch?v=qPTVB_Jzqug",
    "shorts": false,
-   "views": 52655,
-   "likes": 246,
-   "viewsGain": 171,
+   "views": 53183,
+   "likes": 250,
+   "viewsGain": 528,
    "isNew": false,
-   "median": 77703,
-   "multiple": 0.7
+   "median": 48442.0,
+   "multiple": 1.1
   },
   {
    "id": "-nwKqT3_hkI",
@@ -154,74 +193,28 @@
    "published": "2026-12-14T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
    "shorts": false,
-   "views": 253937,
-   "likes": 1230,
-   "viewsGain": 2609,
+   "views": 257680,
+   "likes": 1245,
+   "viewsGain": 3743,
    "isNew": false,
-   "median": 77703,
-   "multiple": 3.3
-  },
-  {
-   "id": "ubuKo-FIGME",
-   "title": "유럽 안 가도 되는 빈티지 크리스마스 마켓 후기 #shorts",
-   "published": "2026-12-12T03:00:31+00:00",
-   "url": "https://www.youtube.com/shorts/ubuKo-FIGME",
-   "shorts": true,
-   "views": 4440,
-   "likes": 22,
-   "viewsGain": 27,
-   "isNew": false,
-   "median": 4772.0,
-   "multiple": 0.9
-  },
-  {
-   "id": "EcOdWU4zhDg",
-   "title": "인류는 앞으로 어디까지 진화할까? #shorts",
-   "published": "2026-12-11T23:00:38+00:00",
-   "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
-   "shorts": true,
-   "views": 12376,
-   "likes": 152,
-   "viewsGain": -12,
-   "isNew": false,
-   "median": 4772.0,
-   "multiple": 2.6
-  },
-  {
-   "id": "GAle6q0ikg0",
-   "title": "‘치이카와’ 뜨자 맥도날드 마비… 콜라보 상품 출시와 동시에 품절 행렬 / 14F",
-   "published": "2026-12-11T08:55:59+00:00",
-   "url": "https://www.youtube.com/watch?v=GAle6q0ikg0",
-   "shorts": false,
-   "views": 93405,
-   "likes": 373,
-   "viewsGain": 198,
-   "isNew": false,
-   "median": 77703,
-   "multiple": 1.2
+   "median": 48442.0,
+   "multiple": 5.3
   }
  ],
  "viral": [
   {
    "title": "진주만 공습부터 원자폭탄까지… 태평양 전쟁에서 일본이 질 수밖에 없었던 이유 (윤영휘X샤를세환) ㅣ10분 토론 / 14F",
    "url": "https://www.youtube.com/watch?v=0PCgKPzvJX8",
-   "views": 358452,
-   "multiple": 4.6,
+   "views": 370680,
+   "multiple": 7.7,
    "shorts": false
   },
   {
    "title": "[EN] 미국 저소득층 반찬을 줄서서 사가는 이유🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=-nwKqT3_hkI",
-   "views": 253937,
-   "multiple": 3.3,
+   "views": 257680,
+   "multiple": 5.3,
    "shorts": false
-  },
-  {
-   "title": "인류는 앞으로 어디까지 진화할까? #shorts",
-   "url": "https://www.youtube.com/shorts/EcOdWU4zhDg",
-   "views": 12376,
-   "multiple": 2.6,
-   "shorts": true
   }
  ]
 }

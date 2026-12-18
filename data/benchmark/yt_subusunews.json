@@ -3,20 +3,72 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-18T10:55+09:00",
+ "checkedAt": "2026-12-18T19:59+09:00",
  "videos": [
+  {
+   "id": "uWh7OAFN_sc",
+   "title": "[미발매곡] 낄낄 - 이슬아X이찬희",
+   "published": "2026-12-18T09:15:08+00:00",
+   "url": "https://www.youtube.com/shorts/uWh7OAFN_sc",
+   "shorts": true,
+   "views": 165,
+   "likes": 1,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2414.5,
+   "multiple": 0.1
+  },
+  {
+   "id": "-PHLEpuwB3U",
+   "title": "운문형 인간이 가지고 있는 특징",
+   "published": "2026-12-18T09:00:29+00:00",
+   "url": "https://www.youtube.com/shorts/-PHLEpuwB3U",
+   "shorts": true,
+   "views": 839,
+   "likes": 11,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2414.5,
+   "multiple": 0.3
+  },
+  {
+   "id": "7Y7XAARYwYY",
+   "title": "바닥에 드러누워도 사랑받던 어린 시절",
+   "published": "2026-12-18T09:00:23+00:00",
+   "url": "https://www.youtube.com/shorts/7Y7XAARYwYY",
+   "shorts": true,
+   "views": 903,
+   "likes": 5,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2414.5,
+   "multiple": 0.4
+  },
+  {
+   "id": "gLBgiNUhwnQ",
+   "title": "어허 저 자는 왜 용을 보고 잘난 체라 하지",
+   "published": "2026-12-18T09:00:02+00:00",
+   "url": "https://www.youtube.com/shorts/gLBgiNUhwnQ",
+   "shorts": true,
+   "views": 836,
+   "likes": 3,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 2414.5,
+   "multiple": 0.3
+  },
   {
    "id": "Zdd65jcL2yE",
    "title": "할아버지, 사랑해요",
    "published": "2026-12-17T09:00:36+00:00",
    "url": "https://www.youtube.com/shorts/Zdd65jcL2yE",
    "shorts": true,
-   "views": 8098,
-   "likes": 84,
-   "viewsGain": 2477,
+   "views": 11868,
+   "likes": 107,
+   "viewsGain": 3770,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 2.5
+   "median": 2414.5,
+   "multiple": 4.9
   },
   {
    "id": "3rZ4jheBYRk",
@@ -24,12 +76,12 @@
    "published": "2026-12-17T09:00:31+00:00",
    "url": "https://www.youtube.com/shorts/3rZ4jheBYRk",
    "shorts": true,
-   "views": 1168,
-   "likes": 11,
-   "viewsGain": 331,
+   "views": 1397,
+   "likes": 17,
+   "viewsGain": 229,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 0.4
+   "median": 2414.5,
+   "multiple": 0.6
   },
   {
    "id": "-0oxGFkaXfs",
@@ -37,12 +89,12 @@
    "published": "2026-12-17T09:00:17+00:00",
    "url": "https://www.youtube.com/shorts/-0oxGFkaXfs",
    "shorts": true,
-   "views": 1573,
-   "likes": 14,
-   "viewsGain": 169,
+   "views": 1861,
+   "likes": 17,
+   "viewsGain": 288,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 0.5
+   "median": 2414.5,
+   "multiple": 0.8
   },
   {
    "id": "22SlTKQvUHA",
@@ -50,12 +102,12 @@
    "published": "2026-12-17T09:00:04+00:00",
    "url": "https://www.youtube.com/shorts/22SlTKQvUHA",
    "shorts": true,
-   "views": 2052,
-   "likes": 13,
-   "viewsGain": 307,
+   "views": 2572,
+   "likes": 16,
+   "viewsGain": 520,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 0.6
+   "median": 2414.5,
+   "multiple": 1.1
   },
   {
    "id": "VfFL0Vju4Ng",
@@ -63,12 +115,12 @@
    "published": "2026-12-16T09:02:32+00:00",
    "url": "https://www.youtube.com/shorts/VfFL0Vju4Ng",
    "shorts": true,
-   "views": 3548,
-   "likes": 49,
-   "viewsGain": 260,
+   "views": 3773,
+   "likes": 55,
+   "viewsGain": 225,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 1.1
+   "median": 2414.5,
+   "multiple": 1.6
   },
   {
    "id": "QnV3MvD4FD0",
@@ -76,12 +128,12 @@
    "published": "2026-12-16T09:01:19+00:00",
    "url": "https://www.youtube.com/shorts/QnV3MvD4FD0",
    "shorts": true,
-   "views": 1909,
-   "likes": 79,
-   "viewsGain": 231,
+   "views": 2257,
+   "likes": 89,
+   "viewsGain": 348,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 0.6
+   "median": 2414.5,
+   "multiple": 0.9
   },
   {
    "id": "jOZRu6rbOns",
@@ -89,12 +141,12 @@
    "published": "2026-12-16T08:59:24+00:00",
    "url": "https://www.youtube.com/shorts/jOZRu6rbOns",
    "shorts": true,
-   "views": 4857,
-   "likes": 45,
-   "viewsGain": 157,
+   "views": 5150,
+   "likes": 49,
+   "viewsGain": 293,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 1.5
+   "median": 2414.5,
+   "multiple": 2.1
   },
   {
    "id": "kIq477LVKlk",
@@ -102,12 +154,12 @@
    "published": "2026-12-15T10:57:15+00:00",
    "url": "https://www.youtube.com/shorts/kIq477LVKlk",
    "shorts": true,
-   "views": 2910,
+   "views": 2972,
    "likes": 54,
-   "viewsGain": 106,
+   "viewsGain": 62,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 0.9
+   "median": 2414.5,
+   "multiple": 1.2
   },
   {
    "id": "N5ptUQgT1Xs",
@@ -115,12 +167,12 @@
    "published": "2026-12-15T10:23:47+00:00",
    "url": "https://www.youtube.com/shorts/N5ptUQgT1Xs",
    "shorts": true,
-   "views": 8258,
+   "views": 8324,
    "likes": 66,
-   "viewsGain": 61,
+   "viewsGain": 66,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 2.6
+   "median": 2414.5,
+   "multiple": 3.4
   },
   {
    "id": "wgIX_9HLIV0",
@@ -128,12 +180,12 @@
    "published": "2026-12-15T10:21:23+00:00",
    "url": "https://www.youtube.com/shorts/wgIX_9HLIV0",
    "shorts": true,
-   "views": 3957,
-   "likes": 52,
-   "viewsGain": 82,
+   "views": 4009,
+   "likes": 54,
+   "viewsGain": 52,
    "isNew": false,
-   "median": 3229.0,
-   "multiple": 1.2
+   "median": 2414.5,
+   "multiple": 1.7
   },
   {
    "id": "HVumFeDz9iQ",
@@ -141,92 +193,33 @@
    "published": "2026-12-15T09:00:20+00:00",
    "url": "https://www.youtube.com/watch?v=HVumFeDz9iQ",
    "shorts": false,
-   "views": 43739,
-   "likes": 587,
-   "viewsGain": 976,
+   "views": 46111,
+   "likes": 610,
+   "viewsGain": 2372,
    "isNew": false,
    "median": null,
    "multiple": null
-  },
-  {
-   "id": "T-CzAI56gqA",
-   "title": "2026 연말 파티는 스포티파이 Wrapped 파티로",
-   "published": "2026-12-14T10:47:59+00:00",
-   "url": "https://www.youtube.com/shorts/T-CzAI56gqA",
-   "shorts": true,
-   "views": 1550,
-   "likes": 7,
-   "viewsGain": 11,
-   "isNew": false,
-   "median": 3229.0,
-   "multiple": 0.5
-  },
-  {
-   "id": "5U_8dA3BYGg",
-   "title": "선우정아가 뮤지션들의 뮤지션인 이유",
-   "published": "2026-12-14T10:44:49+00:00",
-   "url": "https://www.youtube.com/shorts/5U_8dA3BYGg",
-   "shorts": true,
-   "views": 1974,
-   "likes": 9,
-   "viewsGain": 27,
-   "isNew": false,
-   "median": 3229.0,
-   "multiple": 0.6
-  },
-  {
-   "id": "w_E5d_L_sM4",
-   "title": "지금 남편은 밀랍 인형이에요",
-   "published": "2026-12-11T09:00:33+00:00",
-   "url": "https://www.youtube.com/shorts/w_E5d_L_sM4",
-   "shorts": true,
-   "views": 6932,
-   "likes": 60,
-   "viewsGain": 17,
-   "isNew": false,
-   "median": 3229.0,
-   "multiple": 2.1
-  },
-  {
-   "id": "bvfG86kGV9U",
-   "title": "아유 그렇게나 괴로웠냐",
-   "published": "2026-12-11T09:00:27+00:00",
-   "url": "https://www.youtube.com/shorts/bvfG86kGV9U",
-   "shorts": true,
-   "views": 8070,
-   "likes": 66,
-   "viewsGain": 54,
-   "isNew": false,
-   "median": 3229.0,
-   "multiple": 2.5
   }
  ],
  "viral": [
   {
-   "title": "할아버지가 손주에게 주는 조건 없는 사랑",
-   "url": "https://www.youtube.com/shorts/N5ptUQgT1Xs",
-   "views": 8258,
-   "multiple": 2.6,
-   "shorts": true
-  },
-  {
    "title": "할아버지, 사랑해요",
    "url": "https://www.youtube.com/shorts/Zdd65jcL2yE",
-   "views": 8098,
-   "multiple": 2.5,
+   "views": 11868,
+   "multiple": 4.9,
    "shorts": true
   },
   {
-   "title": "아유 그렇게나 괴로웠냐",
-   "url": "https://www.youtube.com/shorts/bvfG86kGV9U",
-   "views": 8070,
-   "multiple": 2.5,
+   "title": "할아버지가 손주에게 주는 조건 없는 사랑",
+   "url": "https://www.youtube.com/shorts/N5ptUQgT1Xs",
+   "views": 8324,
+   "multiple": 3.4,
    "shorts": true
   },
   {
-   "title": "지금 남편은 밀랍 인형이에요",
-   "url": "https://www.youtube.com/shorts/w_E5d_L_sM4",
-   "views": 6932,
+   "title": "사랑받는 게 당연하다 생각하는 사람 특",
+   "url": "https://www.youtube.com/shorts/jOZRu6rbOns",
+   "views": 5150,
    "multiple": 2.1,
    "shorts": true
   }
