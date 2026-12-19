@@ -1,9 +1,17 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-19T02:52+09:00",
+ "checkedAt": "2026-12-19T10:52+09:00",
  "subscribers": "544만",
  "videos": [
+  {
+   "id": "_xwoDO0aBqg",
+   "title": "신입이 AI 더 잘쓴다 #shorts/ YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "DRLaBAtuaaI",
    "title": "갤럭시 워치 차고 주무세요 #shorts / YTN",
@@ -311,14 +319,6 @@
   {
    "id": "dpp6IieqxNQ",
    "title": "근조화환 놓인 한국은행 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "a78k5qawWQA",
-   "title": "서당 개 2년이면(?) #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",

@@ -302,5 +302,160 @@
     "gain": 204
    }
   ]
+ },
+ {
+  "at": "2026-12-19T10:53+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [
+   "sEjStV3mLK4"
+  ],
+  "top": [
+   {
+    "id": "0PCgKPzvJX8",
+    "title": "진주만 공습부터 원자폭탄까지… 태평양 전쟁에서 일본이 질 수밖에 없었던 이유 (윤영휘X샤를세환) ㅣ10분 토론 / 14F",
+    "views": 387490,
+    "gain": 7611
+   },
+   {
+    "id": "cQUAzrUIdnU",
+    "title": "초코파이 제쳤다... 중국인들이 푹 빠진 차세대 ‘K-간식’ / 14F",
+    "views": 42383,
+    "gain": 5590
+   },
+   {
+    "id": "H36yPK9YjOw",
+    "title": "우리 알바생 월급 절대 지켜~! 사장님도 알바생도 지원받는 ‘두루누리 지원사업’ / 14F",
+    "views": 29655,
+    "gain": 4338
+   }
+  ]
+ },
+ {
+  "at": "2026-12-19T10:53+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 16983,
+    "gain": 1598
+   },
+   {
+    "id": "7Y7XAARYwYY",
+    "title": "바닥에 드러누워도 사랑받던 어린 시절",
+    "views": 3089,
+    "gain": 641
+   },
+   {
+    "id": "HVumFeDz9iQ",
+    "title": "[시즌2 마지막 화] 친누나가 유명 작가면 생기는 일ㅣ우리 사이엔 편지가 있다2 EP.16 이찬희",
+    "views": 48127,
+    "gain": 630
+   }
+  ]
+ },
+ {
+  "at": "2026-12-19T10:53+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-19T10:53+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "7h0sL9CHy5U",
+    "title": "\"너희는 전혀 코스피하고 있지 않아\"",
+    "views": 244245,
+    "gain": 66849
+   },
+   {
+    "id": "w54ZD4kM8A0",
+    "title": "이삭토스트 피해자",
+    "views": 188507,
+    "gain": 23338
+   },
+   {
+    "id": "Lkgq_3S1I0I",
+    "title": "금 떨어졌는데 사요?",
+    "views": 465413,
+    "gain": 9657
+   }
+  ]
+ },
+ {
+  "at": "2026-12-19T10:53+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "8bk74crSmKQ",
+   "bfMWIZGd4Jk",
+   "qjGjRuoYwLw",
+   "BspKFuASKkM",
+   "KVmtzBWaMDY",
+   "mH7V1bvaAyM",
+   "goyfstTGPts",
+   "1T3oCCPydNY",
+   "tIdIjbKif_0",
+   "iC0cyqqx5Wc",
+   "nKNyep2FuR4",
+   "MoeKRD1nKDw",
+   "RAoIOx44WNo",
+   "Nri5d_-JuAk",
+   "5WEBNZupRRE"
+  ],
+  "top": [
+   {
+    "id": "MoeKRD1nKDw",
+    "title": "\"이제 끝이다\" 공화당마저 등 돌렸다…세계 최강 미국, 집단 반기에 '벼랑 끝' [이슈픽] / YTN",
+    "views": 75677,
+    "gain": null
+   },
+   {
+    "id": "Nri5d_-JuAk",
+    "title": "뭔가 단단히 잘못된 캐나다…잇따라 터진 초유의 사태에 '발칵' [이슈픽] / YTN",
+    "views": 52248,
+    "gain": null
+   },
+   {
+    "id": "qjGjRuoYwLw",
+    "title": "정상회담 시작부터 작정한 트럼프...\"미군 떠날 수밖에\" [에디터픽] / YTN",
+    "views": 25569,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-19T10:53+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "RfSwDtor5CU",
+    "title": "손흥민 여전한 영국 위상과 반응 - 토트넘 팬들이 아직도  챔스 시절을 그리워하는 이유",
+    "views": 78840,
+    "gain": 22171
+   },
+   {
+    "id": "OR4X2I57MQs",
+    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
+    "views": 303055,
+    "gain": 4976
+   },
+   {
+    "id": "wkucZM-RRW8",
+    "title": "김민수 우승 후 현지에서 상상 초월 인기 - 빅클럽에서 월클될거라 확신한다는 미친 반응",
+    "views": 67355,
+    "gain": 886
+   }
+  ]
  }
 ]
