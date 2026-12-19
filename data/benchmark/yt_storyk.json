@@ -3,20 +3,33 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-19T10:53+09:00",
+ "checkedAt": "2026-12-19T19:31+09:00",
  "videos": [
+  {
+   "id": "gwj08v1CWug",
+   "title": "김민수 치솟는 가치 영국 기자 반응 - 레인저스의 신입생에서 유럽의 폭격기가 되는 여정",
+   "published": "2026-12-19T10:24:29+00:00",
+   "url": "https://www.youtube.com/watch?v=gwj08v1CWug",
+   "shorts": false,
+   "views": 142,
+   "likes": 23,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 68567,
+   "multiple": 0.0
+  },
   {
    "id": "RfSwDtor5CU",
    "title": "손흥민 여전한 영국 위상과 반응 - 토트넘 팬들이 아직도  챔스 시절을 그리워하는 이유",
    "published": "2026-12-18T10:08:49+00:00",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
    "shorts": false,
-   "views": 78840,
-   "likes": 1196,
-   "viewsGain": 22171,
+   "views": 93517,
+   "likes": 1320,
+   "viewsGain": 14677,
    "isNew": false,
-   "median": 67355,
-   "multiple": 1.2
+   "median": 68567,
+   "multiple": 1.4
   },
   {
    "id": "wkucZM-RRW8",
@@ -24,11 +37,11 @@
    "published": "2026-12-17T10:03:15+00:00",
    "url": "https://www.youtube.com/watch?v=wkucZM-RRW8",
    "shorts": false,
-   "views": 67355,
-   "likes": 1254,
-   "viewsGain": 886,
+   "views": 68567,
+   "likes": 1263,
+   "viewsGain": 1212,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 1.0
   },
   {
@@ -37,11 +50,11 @@
    "published": "2026-12-16T10:32:24+00:00",
    "url": "https://www.youtube.com/watch?v=7tRd7_8tHVU",
    "shorts": false,
-   "views": 32832,
-   "likes": 740,
-   "viewsGain": 185,
+   "views": 33009,
+   "likes": 741,
+   "viewsGain": 177,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 0.5
   },
   {
@@ -50,11 +63,11 @@
    "published": "2026-12-15T10:27:25+00:00",
    "url": "https://www.youtube.com/watch?v=dxtaTI46H0w",
    "shorts": false,
-   "views": 73342,
-   "likes": 1462,
-   "viewsGain": 652,
+   "views": 74491,
+   "likes": 1470,
+   "viewsGain": 1149,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 1.1
   },
   {
@@ -63,11 +76,11 @@
    "published": "2026-12-14T10:11:41+00:00",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
    "shorts": false,
-   "views": 303055,
-   "likes": 2570,
-   "viewsGain": 4976,
+   "views": 311204,
+   "likes": 2586,
+   "viewsGain": 8149,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 4.5
   },
   {
@@ -76,11 +89,11 @@
    "published": "2026-12-13T09:21:29+00:00",
    "url": "https://www.youtube.com/watch?v=VK-F2COVjoQ",
    "shorts": false,
-   "views": 52586,
-   "likes": 1268,
-   "viewsGain": 312,
+   "views": 53147,
+   "likes": 1272,
+   "viewsGain": 561,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 0.8
   },
   {
@@ -89,11 +102,11 @@
    "published": "2026-12-12T10:10:52+00:00",
    "url": "https://www.youtube.com/watch?v=Gn-mchT84Bk",
    "shorts": false,
-   "views": 70388,
-   "likes": 1714,
-   "viewsGain": 543,
+   "views": 71601,
+   "likes": 1729,
+   "viewsGain": 1213,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 1.0
   },
   {
@@ -102,11 +115,11 @@
    "published": "2026-12-11T09:44:21+00:00",
    "url": "https://www.youtube.com/watch?v=WqdTGW0xN0U",
    "shorts": false,
-   "views": 21023,
+   "views": 21077,
    "likes": 455,
-   "viewsGain": 16,
+   "viewsGain": 54,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 0.3
   },
   {
@@ -115,11 +128,11 @@
    "published": "2026-12-10T09:29:41+00:00",
    "url": "https://www.youtube.com/watch?v=wWTTcelKkE0",
    "shorts": false,
-   "views": 21248,
-   "likes": 737,
-   "viewsGain": 41,
+   "views": 21273,
+   "likes": 738,
+   "viewsGain": 25,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 0.3
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-12-09T10:18:33+00:00",
    "url": "https://www.youtube.com/watch?v=NlUufh7DJPs",
    "shorts": false,
-   "views": 43158,
-   "likes": 953,
-   "viewsGain": 11,
+   "views": 43178,
+   "likes": 954,
+   "viewsGain": 20,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 0.6
   },
   {
@@ -141,12 +154,12 @@
    "published": "2026-12-08T10:19:15+00:00",
    "url": "https://www.youtube.com/watch?v=V-I7neqKHo8",
    "shorts": false,
-   "views": 77946,
-   "likes": 1119,
-   "viewsGain": 152,
+   "views": 78087,
+   "likes": 1120,
+   "viewsGain": 141,
    "isNew": false,
-   "median": 67355,
-   "multiple": 1.2
+   "median": 68567,
+   "multiple": 1.1
   },
   {
    "id": "Gp9IEDuEnUA",
@@ -154,11 +167,11 @@
    "published": "2026-12-07T09:40:07+00:00",
    "url": "https://www.youtube.com/watch?v=Gp9IEDuEnUA",
    "shorts": false,
-   "views": 189067,
-   "likes": 2360,
-   "viewsGain": 162,
+   "views": 189610,
+   "likes": 2364,
+   "viewsGain": 543,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 2.8
   },
   {
@@ -167,11 +180,11 @@
    "published": "2026-12-06T10:20:08+00:00",
    "url": "https://www.youtube.com/watch?v=6duQQdOjAmA",
    "shorts": false,
-   "views": 20192,
+   "views": 20200,
    "likes": 622,
-   "viewsGain": 0,
+   "viewsGain": 8,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 0.3
   },
   {
@@ -180,46 +193,33 @@
    "published": "2026-12-05T09:16:33+00:00",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
    "shorts": false,
-   "views": 297238,
-   "likes": 2654,
-   "viewsGain": 457,
+   "views": 298377,
+   "likes": 2658,
+   "viewsGain": 1139,
    "isNew": false,
-   "median": 67355,
+   "median": 68567,
    "multiple": 4.4
-  },
-  {
-   "id": "gCmVqh7CKiQ",
-   "title": "김예건 유럽 데뷔골 반응이 더 무서운 이유 - 성인 팀 상대로 득점이 당연해 보였던 18살 신성",
-   "published": "2026-12-04T10:09:01+00:00",
-   "url": "https://www.youtube.com/watch?v=gCmVqh7CKiQ",
-   "shorts": false,
-   "views": 31766,
-   "likes": 459,
-   "viewsGain": 16,
-   "isNew": false,
-   "median": 67355,
-   "multiple": 0.5
   }
  ],
  "viral": [
   {
    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
-   "views": 303055,
+   "views": 311204,
    "multiple": 4.5,
    "shorts": false
   },
   {
    "title": "손흥민 동상 부르짖는 영국 팬들 - 토트넘 문화 유산팀 구단의 역사적인 첫 동상 건립 확정",
    "url": "https://www.youtube.com/watch?v=ilJ3vj6JZ70",
-   "views": 297238,
+   "views": 298377,
    "multiple": 4.4,
    "shorts": false
   },
   {
    "title": "손흥민 동상 충격적인 영국 반응 - 토트넘 145년 역사의 첫 문화 유산과 압도적인 여론",
    "url": "https://www.youtube.com/watch?v=Gp9IEDuEnUA",
-   "views": 189067,
+   "views": 189610,
    "multiple": 2.8,
    "shorts": false
   }
