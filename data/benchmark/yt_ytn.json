@@ -3,33 +3,111 @@
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
  "channelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
- "checkedAt": "2026-12-20T00:09+09:00",
+ "checkedAt": "2026-12-20T02:15+09:00",
  "videos": [
   {
-   "id": "odk1-ehSxSc",
-   "title": "호르무즈 그토록 틀어쥐더니 갑자기 왜?...이란이 꺼낸 '반전 카드' [이슈픽] / YTN",
-   "published": "2026-12-19T07:42:52+00:00",
-   "url": "https://www.youtube.com/watch?v=odk1-ehSxSc",
+   "id": "JWxVsB12HrE",
+   "title": "[단독] 종로 금은방서 귀금속 훔쳐 달아나다 흉기 위협...50대 검거 / YTN",
+   "published": "2026-12-19T16:51:47+00:00",
+   "url": "https://www.youtube.com/watch?v=JWxVsB12HrE",
    "shorts": false,
-   "views": 4631,
-   "likes": 81,
+   "views": 335,
+   "likes": 8,
    "viewsGain": null,
    "isNew": true,
-   "median": 841,
-   "multiple": 5.5
+   "median": 1304,
+   "multiple": 0.3
   },
   {
-   "id": "PLW-kFp-Akg",
-   "title": "거부권 행사 하루도 안 돼 무력화...벼랑 끝으로 내몰리는 트럼프 [이슈픽] / YTN",
-   "published": "2026-12-19T05:54:01+00:00",
-   "url": "https://www.youtube.com/watch?v=PLW-kFp-Akg",
+   "id": "aGGfnjR9hv0",
+   "title": "12월 20일 시청자 비평 플러스 / YTN",
+   "published": "2026-12-19T16:50:51+00:00",
+   "url": "https://www.youtube.com/watch?v=aGGfnjR9hv0",
    "shorts": false,
-   "views": 1806,
-   "likes": 39,
+   "views": 22,
+   "likes": 0,
    "viewsGain": null,
    "isNew": true,
-   "median": 841,
-   "multiple": 2.1
+   "median": 1304,
+   "multiple": 0.0
+  },
+  {
+   "id": "O-E-3_eVSFI",
+   "title": "[날씨] \"이제 겨울답네\" 서울 체감 -9℃...오늘 추위 속 많은 눈 / YTN",
+   "published": "2026-12-19T16:47:00+00:00",
+   "url": "https://www.youtube.com/watch?v=O-E-3_eVSFI",
+   "shorts": false,
+   "views": 1304,
+   "likes": 19,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1304,
+   "multiple": 1.0
+  },
+  {
+   "id": "gEi2fviI7s4",
+   "title": "[12월 20일 시청자 비평 플러스] 시청자 톡톡Y / YTN",
+   "published": "2026-12-19T16:39:59+00:00",
+   "url": "https://www.youtube.com/watch?v=gEi2fviI7s4",
+   "shorts": false,
+   "views": 28,
+   "likes": 1,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1304,
+   "multiple": 0.0
+  },
+  {
+   "id": "xzoXzf6BG3A",
+   "title": "\"내년 김정은 만날 수도\"...북미 대화 재개되나? / YTN",
+   "published": "2026-12-19T16:37:06+00:00",
+   "url": "https://www.youtube.com/watch?v=xzoXzf6BG3A",
+   "shorts": false,
+   "views": 61,
+   "likes": 3,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1304,
+   "multiple": 0.0
+  },
+  {
+   "id": "5h377xFRFbg",
+   "title": "[12월 20일 시청자 비평 플러스] 뉴스 리뷰Y / YTN",
+   "published": "2026-12-19T16:36:57+00:00",
+   "url": "https://www.youtube.com/watch?v=5h377xFRFbg",
+   "shorts": false,
+   "views": 36,
+   "likes": 1,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1304,
+   "multiple": 0.0
+  },
+  {
+   "id": "CL8cbWaNblQ",
+   "title": "[단독] 한은, 이전 강행에 '충격'...지도부 회의에 전 직원 토론회 / YTN",
+   "published": "2026-12-19T15:47:09+00:00",
+   "url": "https://www.youtube.com/watch?v=CL8cbWaNblQ",
+   "shorts": false,
+   "views": 614,
+   "likes": 12,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1304,
+   "multiple": 0.5
+  },
+  {
+   "id": "bEK4kscZnb0",
+   "title": "'한은 이전' 논란, 정치 쟁점화?...이 대통령 \"국가정책 협조해라\" / YTN",
+   "published": "2026-12-19T15:41:46+00:00",
+   "url": "https://www.youtube.com/watch?v=bEK4kscZnb0",
+   "shorts": false,
+   "views": 863,
+   "likes": 18,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1304,
+   "multiple": 0.7
   },
   {
    "id": "eK0LVYjBsVs",
@@ -37,12 +115,12 @@
    "published": "2026-12-19T15:04:51+00:00",
    "url": "https://www.youtube.com/watch?v=eK0LVYjBsVs",
    "shorts": false,
-   "views": 5,
-   "likes": 0,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 0.0
+   "views": 2833,
+   "likes": 44,
+   "viewsGain": 2828,
+   "isNew": false,
+   "median": 1304,
+   "multiple": 2.2
   },
   {
    "id": "8qwdkBmGJ_M",
@@ -50,12 +128,12 @@
    "published": "2026-12-19T15:02:04+00:00",
    "url": "https://www.youtube.com/watch?v=8qwdkBmGJ_M",
    "shorts": false,
-   "views": 91,
-   "likes": 1,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 0.1
+   "views": 3092,
+   "likes": 35,
+   "viewsGain": 3001,
+   "isNew": false,
+   "median": 1304,
+   "multiple": 2.4
   },
   {
    "id": "rxpaOFTqviA",
@@ -63,12 +141,12 @@
    "published": "2026-12-19T14:37:32+00:00",
    "url": "https://www.youtube.com/watch?v=rxpaOFTqviA",
    "shorts": false,
-   "views": 123,
-   "likes": 1,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 0.1
+   "views": 2636,
+   "likes": 4,
+   "viewsGain": 2513,
+   "isNew": false,
+   "median": 1304,
+   "multiple": 2.0
   },
   {
    "id": "YpcRnhdxQQg",
@@ -76,12 +154,12 @@
    "published": "2026-12-19T14:32:42+00:00",
    "url": "https://www.youtube.com/watch?v=YpcRnhdxQQg",
    "shorts": false,
-   "views": 5177,
-   "likes": 62,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 6.2
+   "views": 35617,
+   "likes": 197,
+   "viewsGain": 30440,
+   "isNew": false,
+   "median": 1304,
+   "multiple": 27.3
   },
   {
    "id": "6oOiD8BLWqU",
@@ -89,12 +167,12 @@
    "published": "2026-12-19T14:32:13+00:00",
    "url": "https://www.youtube.com/watch?v=6oOiD8BLWqU",
    "shorts": false,
-   "views": 2156,
-   "likes": 25,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 2.6
+   "views": 14971,
+   "likes": 63,
+   "viewsGain": 12815,
+   "isNew": false,
+   "median": 1304,
+   "multiple": 11.5
   },
   {
    "id": "acHlgyPa2Zc",
@@ -102,12 +180,12 @@
    "published": "2026-12-19T14:27:11+00:00",
    "url": "https://www.youtube.com/watch?v=acHlgyPa2Zc",
    "shorts": false,
-   "views": 504,
-   "likes": 3,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 0.6
+   "views": 4119,
+   "likes": 12,
+   "viewsGain": 3615,
+   "isNew": false,
+   "median": 1304,
+   "multiple": 3.2
   },
   {
    "id": "ZzabUpVIFPY",
@@ -115,140 +193,62 @@
    "published": "2026-12-19T14:26:47+00:00",
    "url": "https://www.youtube.com/watch?v=ZzabUpVIFPY",
    "shorts": false,
-   "views": 841,
-   "likes": 16,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 1.0
-  },
-  {
-   "id": "jei6hWStPCc",
-   "title": "네타냐후 물러나면 끝인 줄 알았는데...트럼프 평화 구상에 닥친 '새로운 변수' [에디터픽] / YTN",
-   "published": "2026-12-19T14:04:55+00:00",
-   "url": "https://www.youtube.com/watch?v=jei6hWStPCc",
-   "shorts": false,
-   "views": 23709,
-   "likes": 46,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 28.2
-  },
-  {
-   "id": "_EQS6aOl2w0",
-   "title": "[단독] 한은, 이전 강행에 '충격'...지도부 회의에 전 직원 토론회 / YTN",
-   "published": "2026-12-19T13:42:52+00:00",
-   "url": "https://www.youtube.com/watch?v=_EQS6aOl2w0",
-   "shorts": false,
-   "views": 832,
+   "views": 3727,
    "likes": 29,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 1.0
-  },
-  {
-   "id": "_IIu-Ydoitc",
-   "title": "'한은 이전' 논란, 정치 쟁점화?...이 대통령 \"국가정책 협조해라\" / YTN",
-   "published": "2026-12-19T13:42:14+00:00",
-   "url": "https://www.youtube.com/watch?v=_IIu-Ydoitc",
-   "shorts": false,
-   "views": 1831,
-   "likes": 59,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 2.2
-  },
-  {
-   "id": "xHibEXXr18A",
-   "title": "'100일 시험대' 오른 한준호...조직 내 신뢰 회복 '급선무' / YTN",
-   "published": "2026-12-19T13:37:55+00:00",
-   "url": "https://www.youtube.com/watch?v=xHibEXXr18A",
-   "shorts": false,
-   "views": 524,
-   "likes": 16,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 0.6
-  },
-  {
-   "id": "GCTWqJszf4w",
-   "title": "'탄핵소추' 질문에 말 아낀 김상환...답변서 제출 임박 / YTN",
-   "published": "2026-12-19T13:33:48+00:00",
-   "url": "https://www.youtube.com/watch?v=GCTWqJszf4w",
-   "shorts": false,
-   "views": 279,
-   "likes": 5,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 0.3
-  },
-  {
-   "id": "wxcdJY2XkJs",
-   "title": "고등학생까지 시국선언...탄핵 관련 집회 잇따라 / YTN",
-   "published": "2026-12-19T13:32:56+00:00",
-   "url": "https://www.youtube.com/watch?v=wxcdJY2XkJs",
-   "shorts": false,
-   "views": 11956,
-   "likes": 774,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 841,
-   "multiple": 14.2
+   "viewsGain": 2886,
+   "isNew": false,
+   "median": 1304,
+   "multiple": 2.9
   }
  ],
  "viral": [
   {
-   "title": "네타냐후 물러나면 끝인 줄 알았는데...트럼프 평화 구상에 닥친 '새로운 변수' [에디터픽] / YTN",
-   "url": "https://www.youtube.com/watch?v=jei6hWStPCc",
-   "views": 23709,
-   "multiple": 28.2,
-   "shorts": false
-  },
-  {
-   "title": "고등학생까지 시국선언...탄핵 관련 집회 잇따라 / YTN",
-   "url": "https://www.youtube.com/watch?v=wxcdJY2XkJs",
-   "views": 11956,
-   "multiple": 14.2,
-   "shorts": false
-  },
-  {
    "title": "별똥별 쏟아지다 멈춘 듯...밀양·김해 밤하늘에 '빛 기둥' / YTN",
    "url": "https://www.youtube.com/watch?v=YpcRnhdxQQg",
-   "views": 5177,
-   "multiple": 6.2,
-   "shorts": false
-  },
-  {
-   "title": "호르무즈 그토록 틀어쥐더니 갑자기 왜?...이란이 꺼낸 '반전 카드' [이슈픽] / YTN",
-   "url": "https://www.youtube.com/watch?v=odk1-ehSxSc",
-   "views": 4631,
-   "multiple": 5.5,
+   "views": 35617,
+   "multiple": 27.3,
    "shorts": false
   },
   {
    "title": "술 마실 때 심장 핑계 그만...\"전자담배도 금연 권고\" / YTN",
    "url": "https://www.youtube.com/watch?v=6oOiD8BLWqU",
-   "views": 2156,
-   "multiple": 2.6,
+   "views": 14971,
+   "multiple": 11.5,
    "shorts": false
   },
   {
-   "title": "'한은 이전' 논란, 정치 쟁점화?...이 대통령 \"국가정책 협조해라\" / YTN",
-   "url": "https://www.youtube.com/watch?v=_IIu-Ydoitc",
-   "views": 1831,
+   "title": "[단독] 종로 금은방서 귀금속 훔쳐 달아나다 흉기 위협...50대 검거 / YTN",
+   "url": "https://www.youtube.com/watch?v=acHlgyPa2Zc",
+   "views": 4119,
+   "multiple": 3.2,
+   "shorts": false
+  },
+  {
+   "title": "\"살려주세요\" 이불 흔들며 구조 요청...대전 숙박업소 화재로 7명 다쳐 / YTN",
+   "url": "https://www.youtube.com/watch?v=ZzabUpVIFPY",
+   "views": 3727,
+   "multiple": 2.9,
+   "shorts": false
+  },
+  {
+   "title": "[돌발영상] 속전속결 임명 이제 한준호 장관입니다 / YTN",
+   "url": "https://www.youtube.com/watch?v=8qwdkBmGJ_M",
+   "views": 3092,
+   "multiple": 2.4,
+   "shorts": false
+  },
+  {
+   "title": "이 대통령, 원자력·핵잠 당부...주말 내내 '탄핵 여론전' 펼치는 여야 [뉴스와이드] / YTN",
+   "url": "https://www.youtube.com/watch?v=eK0LVYjBsVs",
+   "views": 2833,
    "multiple": 2.2,
    "shorts": false
   },
   {
-   "title": "거부권 행사 하루도 안 돼 무력화...벼랑 끝으로 내몰리는 트럼프 [이슈픽] / YTN",
-   "url": "https://www.youtube.com/watch?v=PLW-kFp-Akg",
-   "views": 1806,
-   "multiple": 2.1,
+   "title": "현대캐피탈, 하루 만에 1위 탈환...도로공사도 선두 / YTN",
+   "url": "https://www.youtube.com/watch?v=rxpaOFTqviA",
+   "views": 2636,
+   "multiple": 2.0,
    "shorts": false
   }
  ]

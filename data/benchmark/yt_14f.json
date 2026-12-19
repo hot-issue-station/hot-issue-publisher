@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-20T00:09+09:00",
+ "checkedAt": "2026-12-20T02:15+09:00",
  "videos": [
   {
    "id": "5yEhD_1kiZI",
@@ -11,12 +11,12 @@
    "published": "2026-12-19T04:00:24+00:00",
    "url": "https://www.youtube.com/shorts/5yEhD_1kiZI",
    "shorts": true,
-   "views": 5259,
-   "likes": 68,
-   "viewsGain": 1120,
+   "views": 5796,
+   "likes": 70,
+   "viewsGain": 537,
    "isNew": false,
-   "median": 7259.5,
-   "multiple": 0.7
+   "median": 7496.0,
+   "multiple": 0.8
   },
   {
    "id": "sEjStV3mLK4",
@@ -24,11 +24,11 @@
    "published": "2026-12-18T23:00:24+00:00",
    "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
    "shorts": true,
-   "views": 11457,
-   "likes": 114,
-   "viewsGain": 1288,
+   "views": 11964,
+   "likes": 119,
+   "viewsGain": 507,
    "isNew": false,
-   "median": 7259.5,
+   "median": 7496.0,
    "multiple": 1.6
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-18T12:38:27+00:00",
    "url": "https://www.youtube.com/shorts/3t0EOFXz770",
    "shorts": true,
-   "views": 5765,
-   "likes": 167,
-   "viewsGain": 383,
+   "views": 5963,
+   "likes": 172,
+   "viewsGain": 198,
    "isNew": false,
-   "median": 7259.5,
+   "median": 7496.0,
    "multiple": 0.8
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-18T08:59:43+00:00",
    "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
    "shorts": false,
-   "views": 57716,
-   "likes": 353,
-   "viewsGain": 6744,
+   "views": 59327,
+   "likes": 360,
+   "viewsGain": 1611,
    "isNew": false,
-   "median": 57716,
+   "median": 59327,
    "multiple": 1.0
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-18T07:00:17+00:00",
    "url": "https://www.youtube.com/watch?v=H36yPK9YjOw",
    "shorts": false,
-   "views": 40200,
-   "likes": 190,
-   "viewsGain": 2532,
+   "views": 40968,
+   "likes": 192,
+   "viewsGain": 768,
    "isNew": false,
-   "median": 57716,
+   "median": 59327,
    "multiple": 0.7
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-18T03:00:23+00:00",
    "url": "https://www.youtube.com/shorts/0GMD7QTJlxU",
    "shorts": true,
-   "views": 11918,
-   "likes": 70,
-   "viewsGain": 183,
+   "views": 12039,
+   "likes": 71,
+   "viewsGain": 121,
    "isNew": false,
-   "median": 7259.5,
+   "median": 7496.0,
    "multiple": 1.6
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-17T23:00:22+00:00",
    "url": "https://www.youtube.com/shorts/dDWS-uYku-U",
    "shorts": true,
-   "views": 8754,
+   "views": 9029,
    "likes": 75,
-   "viewsGain": 413,
+   "viewsGain": 275,
    "isNew": false,
-   "median": 7259.5,
+   "median": 7496.0,
    "multiple": 1.2
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-17T10:03:20+00:00",
    "url": "https://www.youtube.com/watch?v=1f3uqGx-OFc",
    "shorts": false,
-   "views": 33970,
+   "views": 34296,
    "likes": 191,
-   "viewsGain": 834,
+   "viewsGain": 326,
    "isNew": false,
-   "median": 57716,
+   "median": 59327,
    "multiple": 0.6
   },
   {
@@ -115,12 +115,12 @@
    "published": "2026-12-17T08:30:10+00:00",
    "url": "https://www.youtube.com/watch?v=XortXJvLCDg",
    "shorts": false,
-   "views": 61723,
-   "likes": 387,
-   "viewsGain": 2282,
+   "views": 62213,
+   "likes": 388,
+   "viewsGain": 490,
    "isNew": false,
-   "median": 57716,
-   "multiple": 1.1
+   "median": 59327,
+   "multiple": 1.0
   },
   {
    "id": "ohDyR7IeNzc",
@@ -128,12 +128,12 @@
    "published": "2026-12-16T23:00:35+00:00",
    "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
    "shorts": true,
-   "views": 14986,
-   "likes": 71,
-   "viewsGain": 497,
+   "views": 15252,
+   "likes": 72,
+   "viewsGain": 266,
    "isNew": false,
-   "median": 7259.5,
-   "multiple": 2.1
+   "median": 7496.0,
+   "multiple": 2.0
   },
   {
    "id": "slh69yQRuM8",
@@ -141,11 +141,11 @@
    "published": "2026-12-16T09:30:06+00:00",
    "url": "https://www.youtube.com/watch?v=slh69yQRuM8",
    "shorts": false,
-   "views": 92221,
-   "likes": 416,
-   "viewsGain": 1579,
+   "views": 92724,
+   "likes": 418,
+   "viewsGain": 503,
    "isNew": false,
-   "median": 57716,
+   "median": 59327,
    "multiple": 1.6
   },
   {
@@ -154,12 +154,12 @@
    "published": "2026-12-16T08:30:28+00:00",
    "url": "https://www.youtube.com/watch?v=DF_HqD50VVg",
    "shorts": false,
-   "views": 101705,
-   "likes": 430,
-   "viewsGain": 1316,
+   "views": 102295,
+   "likes": 432,
+   "viewsGain": 590,
    "isNew": false,
-   "median": 57716,
-   "multiple": 1.8
+   "median": 59327,
+   "multiple": 1.7
   },
   {
    "id": "gf2xAb6gvRA",
@@ -167,12 +167,12 @@
    "published": "2026-12-16T08:00:29+00:00",
    "url": "https://www.youtube.com/shorts/gf2xAb6gvRA",
    "shorts": true,
-   "views": 5479,
+   "views": 5480,
    "likes": 19,
-   "viewsGain": 22,
+   "viewsGain": 1,
    "isNew": false,
-   "median": 7259.5,
-   "multiple": 0.8
+   "median": 7496.0,
+   "multiple": 0.7
   },
   {
    "id": "Wygow1phu0s",
@@ -180,11 +180,11 @@
    "published": "2026-12-16T03:00:29+00:00",
    "url": "https://www.youtube.com/shorts/Wygow1phu0s",
    "shorts": true,
-   "views": 4904,
+   "views": 4970,
    "likes": 54,
-   "viewsGain": 35,
+   "viewsGain": 66,
    "isNew": false,
-   "median": 7259.5,
+   "median": 7496.0,
    "multiple": 0.7
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-15T09:34:25+00:00",
    "url": "https://www.youtube.com/watch?v=NHR6VORM5Wk",
    "shorts": false,
-   "views": 40901,
+   "views": 41025,
    "likes": 313,
-   "viewsGain": 90,
+   "viewsGain": 124,
    "isNew": false,
-   "median": 57716,
+   "median": 59327,
    "multiple": 0.7
   }
  ],
@@ -205,8 +205,8 @@
   {
    "title": "진주만 공습은 일본의 실수였다? #shorts",
    "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
-   "views": 14986,
-   "multiple": 2.1,
+   "views": 15252,
+   "multiple": 2.0,
    "shorts": true
   }
  ]
