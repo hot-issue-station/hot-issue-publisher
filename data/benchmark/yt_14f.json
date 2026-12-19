@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-19T19:31+09:00",
+ "checkedAt": "2026-12-20T00:09+09:00",
  "videos": [
   {
    "id": "5yEhD_1kiZI",
@@ -11,12 +11,12 @@
    "published": "2026-12-19T04:00:24+00:00",
    "url": "https://www.youtube.com/shorts/5yEhD_1kiZI",
    "shorts": true,
-   "views": 4139,
-   "likes": 52,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 6899.0,
-   "multiple": 0.6
+   "views": 5259,
+   "likes": 68,
+   "viewsGain": 1120,
+   "isNew": false,
+   "median": 7259.5,
+   "multiple": 0.7
   },
   {
    "id": "sEjStV3mLK4",
@@ -24,12 +24,12 @@
    "published": "2026-12-18T23:00:24+00:00",
    "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
    "shorts": true,
-   "views": 10169,
-   "likes": 102,
-   "viewsGain": 6682,
+   "views": 11457,
+   "likes": 114,
+   "viewsGain": 1288,
    "isNew": false,
-   "median": 6899.0,
-   "multiple": 1.5
+   "median": 7259.5,
+   "multiple": 1.6
   },
   {
    "id": "3t0EOFXz770",
@@ -37,11 +37,11 @@
    "published": "2026-12-18T12:38:27+00:00",
    "url": "https://www.youtube.com/shorts/3t0EOFXz770",
    "shorts": true,
-   "views": 5382,
-   "likes": 144,
-   "viewsGain": 1454,
+   "views": 5765,
+   "likes": 167,
+   "viewsGain": 383,
    "isNew": false,
-   "median": 6899.0,
+   "median": 7259.5,
    "multiple": 0.8
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-18T08:59:43+00:00",
    "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
    "shorts": false,
-   "views": 50972,
-   "likes": 321,
-   "viewsGain": 8589,
+   "views": 57716,
+   "likes": 353,
+   "viewsGain": 6744,
    "isNew": false,
-   "median": 50972,
+   "median": 57716,
    "multiple": 1.0
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-18T07:00:17+00:00",
    "url": "https://www.youtube.com/watch?v=H36yPK9YjOw",
    "shorts": false,
-   "views": 37668,
-   "likes": 183,
-   "viewsGain": 8013,
+   "views": 40200,
+   "likes": 190,
+   "viewsGain": 2532,
    "isNew": false,
-   "median": 50972,
+   "median": 57716,
    "multiple": 0.7
   },
   {
@@ -76,12 +76,12 @@
    "published": "2026-12-18T03:00:23+00:00",
    "url": "https://www.youtube.com/shorts/0GMD7QTJlxU",
    "shorts": true,
-   "views": 11735,
-   "likes": 69,
-   "viewsGain": 1201,
+   "views": 11918,
+   "likes": 70,
+   "viewsGain": 183,
    "isNew": false,
-   "median": 6899.0,
-   "multiple": 1.7
+   "median": 7259.5,
+   "multiple": 1.6
   },
   {
    "id": "dDWS-uYku-U",
@@ -89,11 +89,11 @@
    "published": "2026-12-17T23:00:22+00:00",
    "url": "https://www.youtube.com/shorts/dDWS-uYku-U",
    "shorts": true,
-   "views": 8341,
-   "likes": 70,
-   "viewsGain": 1293,
+   "views": 8754,
+   "likes": 75,
+   "viewsGain": 413,
    "isNew": false,
-   "median": 6899.0,
+   "median": 7259.5,
    "multiple": 1.2
   },
   {
@@ -102,12 +102,12 @@
    "published": "2026-12-17T10:03:20+00:00",
    "url": "https://www.youtube.com/watch?v=1f3uqGx-OFc",
    "shorts": false,
-   "views": 33136,
-   "likes": 188,
-   "viewsGain": 1990,
+   "views": 33970,
+   "likes": 191,
+   "viewsGain": 834,
    "isNew": false,
-   "median": 50972,
-   "multiple": 0.7
+   "median": 57716,
+   "multiple": 0.6
   },
   {
    "id": "XortXJvLCDg",
@@ -115,12 +115,12 @@
    "published": "2026-12-17T08:30:10+00:00",
    "url": "https://www.youtube.com/watch?v=XortXJvLCDg",
    "shorts": false,
-   "views": 59441,
-   "likes": 384,
-   "viewsGain": 7788,
+   "views": 61723,
+   "likes": 387,
+   "viewsGain": 2282,
    "isNew": false,
-   "median": 50972,
-   "multiple": 1.2
+   "median": 57716,
+   "multiple": 1.1
   },
   {
    "id": "ohDyR7IeNzc",
@@ -128,11 +128,11 @@
    "published": "2026-12-16T23:00:35+00:00",
    "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
    "shorts": true,
-   "views": 14489,
-   "likes": 67,
-   "viewsGain": 1922,
+   "views": 14986,
+   "likes": 71,
+   "viewsGain": 497,
    "isNew": false,
-   "median": 6899.0,
+   "median": 7259.5,
    "multiple": 2.1
   },
   {
@@ -141,12 +141,12 @@
    "published": "2026-12-16T09:30:06+00:00",
    "url": "https://www.youtube.com/watch?v=slh69yQRuM8",
    "shorts": false,
-   "views": 90642,
-   "likes": 413,
-   "viewsGain": 3229,
+   "views": 92221,
+   "likes": 416,
+   "viewsGain": 1579,
    "isNew": false,
-   "median": 50972,
-   "multiple": 1.8
+   "median": 57716,
+   "multiple": 1.6
   },
   {
    "id": "DF_HqD50VVg",
@@ -154,12 +154,12 @@
    "published": "2026-12-16T08:30:28+00:00",
    "url": "https://www.youtube.com/watch?v=DF_HqD50VVg",
    "shorts": false,
-   "views": 100389,
-   "likes": 420,
-   "viewsGain": 3193,
+   "views": 101705,
+   "likes": 430,
+   "viewsGain": 1316,
    "isNew": false,
-   "median": 50972,
-   "multiple": 2.0
+   "median": 57716,
+   "multiple": 1.8
   },
   {
    "id": "gf2xAb6gvRA",
@@ -167,11 +167,11 @@
    "published": "2026-12-16T08:00:29+00:00",
    "url": "https://www.youtube.com/shorts/gf2xAb6gvRA",
    "shorts": true,
-   "views": 5457,
+   "views": 5479,
    "likes": 19,
-   "viewsGain": 79,
+   "viewsGain": 22,
    "isNew": false,
-   "median": 6899.0,
+   "median": 7259.5,
    "multiple": 0.8
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-16T03:00:29+00:00",
    "url": "https://www.youtube.com/shorts/Wygow1phu0s",
    "shorts": true,
-   "views": 4869,
+   "views": 4904,
    "likes": 54,
-   "viewsGain": 214,
+   "viewsGain": 35,
    "isNew": false,
-   "median": 6899.0,
+   "median": 7259.5,
    "multiple": 0.7
   },
   {
@@ -193,28 +193,21 @@
    "published": "2026-12-15T09:34:25+00:00",
    "url": "https://www.youtube.com/watch?v=NHR6VORM5Wk",
    "shorts": false,
-   "views": 40811,
-   "likes": 312,
-   "viewsGain": 371,
+   "views": 40901,
+   "likes": 313,
+   "viewsGain": 90,
    "isNew": false,
-   "median": 50972,
-   "multiple": 0.8
+   "median": 57716,
+   "multiple": 0.7
   }
  ],
  "viral": [
   {
    "title": "진주만 공습은 일본의 실수였다? #shorts",
    "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
-   "views": 14489,
+   "views": 14986,
    "multiple": 2.1,
    "shorts": true
-  },
-  {
-   "title": "러시아의 위협에 달라진 스위스, 200년 중립은 계속될 수 있을까? / 14F",
-   "url": "https://www.youtube.com/watch?v=DF_HqD50VVg",
-   "views": 100389,
-   "multiple": 2.0,
-   "shorts": false
   }
  ]
 }
