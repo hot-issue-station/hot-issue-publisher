@@ -1,9 +1,17 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-21T21:44+09:00",
+ "checkedAt": "2026-12-22T04:24+09:00",
  "subscribers": "146만",
  "videos": [
+  {
+   "id": "EAkQCC8GRmk",
+   "title": "대한항공 직원도 낯부끄럽다는 '편 가르기' #항공사 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "EmzDlan2uoM",
    "title": "아마스빈 붐을 불러온 사람들의 정체 #shorts #스브스뉴스",
@@ -311,14 +319,6 @@
   {
    "id": "Q5uzS-kL1mo",
    "title": "만삭 사진은 추억이다 vs 돈 낭비다",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "b9xmv2lh5dE",
-   "title": "애 없는 사람만 손해라는 가족 여행?",
    "views": null,
    "viewsText": "",
    "published": "",
