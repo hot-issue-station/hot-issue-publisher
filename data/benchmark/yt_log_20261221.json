@@ -445,5 +445,161 @@
     "gain": 3741
    }
   ]
+ },
+ {
+  "at": "2026-12-21T21:45+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [
+   "AmHNkXJmGRA",
+   "SaoPCZH0SEs"
+  ],
+  "top": [
+   {
+    "id": "cQUAzrUIdnU",
+    "title": "초코파이 제쳤다... 중국인들이 푹 빠진 차세대 ‘K-간식’ / 14F",
+    "views": 77179,
+    "gain": 3455
+   },
+   {
+    "id": "H36yPK9YjOw",
+    "title": "우리 알바생 월급 절대 지켜~! 사장님도 알바생도 지원받는 ‘두루누리 지원사업’ / 14F",
+    "views": 52906,
+    "gain": 2576
+   },
+   {
+    "id": "XortXJvLCDg",
+    "title": "요즘 어른들이 다시 태권도장에 모이는 이유?! 과자 파티에 노란 버스 픽업까지 | 선발대 / 14F",
+    "views": 73234,
+    "gain": 2543
+   }
+  ]
+ },
+ {
+  "at": "2026-12-21T21:45+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 30652,
+    "gain": 1686
+   },
+   {
+    "id": "HVumFeDz9iQ",
+    "title": "[시즌2 마지막 화] 친누나가 유명 작가면 생기는 일ㅣ우리 사이엔 편지가 있다2 EP.16 이찬희",
+    "views": 54036,
+    "gain": 929
+   },
+   {
+    "id": "gLBgiNUhwnQ",
+    "title": "어허 저 자는 왜 용을 보고 잘난 체라 하지",
+    "views": 5487,
+    "gain": 670
+   }
+  ]
+ },
+ {
+  "at": "2026-12-21T21:45+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-21T21:45+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "7h0sL9CHy5U",
+    "title": "\"너희는 전혀 코스피하고 있지 않아\"",
+    "views": 502313,
+    "gain": 24814
+   },
+   {
+    "id": "k079ktZF5F8",
+    "title": "니니랑 미국 출장 갈 사람 구함",
+    "views": 268694,
+    "gain": 19720
+   },
+   {
+    "id": "6fOBESWz47E",
+    "title": "숫자로 이야기하시라고요",
+    "views": 514405,
+    "gain": 15729
+   }
+  ]
+ },
+ {
+  "at": "2026-12-21T21:45+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "jvA4khaB22s",
+   "w1vCIoo4r9Y",
+   "V_zjzhiqCjw",
+   "qNITq1FTmgo",
+   "1x0OelIJY2c",
+   "UEXQUfVNV7Y",
+   "uuvuxK-8oR8",
+   "K1P_Cc9fn5k",
+   "pKiH7ZwDxO0",
+   "rUVZFsPXW5s",
+   "0-uJhnxCFmU",
+   "hMnXon_P4C0",
+   "R3IWnGxDb_Y",
+   "osOxbUkp_2w",
+   "1Ea6c1usGj8"
+  ],
+  "top": [
+   {
+    "id": "w1vCIoo4r9Y",
+    "title": "\"좌파는 매도, 우파는 이용\"…대학생들 거리로 나서는 이유는? [YTN 실시간뉴스]",
+    "views": 5032,
+    "gain": null
+   },
+   {
+    "id": "jvA4khaB22s",
+    "title": "중국 마비시킨 65년 만의 '기현상'…'눈 폭탄' 쏟아지던 한반도, 또 다시 '초비상' [이슈픽] / YTN",
+    "views": 2883,
+    "gain": null
+   },
+   {
+    "id": "osOxbUkp_2w",
+    "title": "최민희, '당원권 2년 정지' 확정...민주 후보로 총선 못 나간다 / YTN",
+    "views": 2076,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-21T21:45+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "OCjNAmMWUNc",
+    "title": "김민수 또 원더골 영국 반응 폭발 - 레인저스 19경기 무패 BBC도 극찬한 에이스",
+    "views": 101021,
+    "gain": 90946
+   },
+   {
+    "id": "gwj08v1CWug",
+    "title": "김민수 치솟는 가치 영국 기자 반응 - 레인저스의 신입생에서 유럽의 폭격기가 되는 여정",
+    "views": 88750,
+    "gain": 10137
+   },
+   {
+    "id": "OR4X2I57MQs",
+    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
+    "views": 352890,
+    "gain": 6013
+   }
+  ]
  }
 ]
