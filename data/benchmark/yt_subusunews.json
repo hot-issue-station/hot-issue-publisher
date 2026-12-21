@@ -3,7 +3,7 @@
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
  "channelId": "UCxPClUl0bh7BgJajD5k483g",
- "checkedAt": "2026-12-22T04:25+09:00",
+ "checkedAt": "2026-12-22T06:16+09:00",
  "videos": [
   {
    "id": "uWh7OAFN_sc",
@@ -13,9 +13,9 @@
    "shorts": true,
    "views": 1569,
    "likes": 11,
-   "viewsGain": 37,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 0.3
   },
   {
@@ -26,9 +26,9 @@
    "shorts": true,
    "views": 5062,
    "likes": 34,
-   "viewsGain": 221,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 1.1
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-18T09:00:23+00:00",
    "url": "https://www.youtube.com/shorts/7Y7XAARYwYY",
    "shorts": true,
-   "views": 6716,
-   "likes": 38,
-   "viewsGain": 276,
+   "views": 6813,
+   "likes": 39,
+   "viewsGain": 97,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 1.5
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-18T09:00:02+00:00",
    "url": "https://www.youtube.com/shorts/gLBgiNUhwnQ",
    "shorts": true,
-   "views": 5826,
+   "views": 5913,
    "likes": 19,
-   "viewsGain": 339,
+   "viewsGain": 87,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 1.3
   },
   {
@@ -65,9 +65,9 @@
    "shorts": true,
    "views": 32455,
    "likes": 282,
-   "viewsGain": 1803,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 7.1
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-17T09:00:31+00:00",
    "url": "https://www.youtube.com/shorts/3rZ4jheBYRk",
    "shorts": true,
-   "views": 2017,
+   "views": 2020,
    "likes": 37,
-   "viewsGain": 4,
+   "viewsGain": 3,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 0.4
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-17T09:00:17+00:00",
    "url": "https://www.youtube.com/shorts/-0oxGFkaXfs",
    "shorts": true,
-   "views": 2644,
+   "views": 2652,
    "likes": 29,
-   "viewsGain": 9,
+   "viewsGain": 8,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 0.6
   },
   {
@@ -104,9 +104,9 @@
    "shorts": true,
    "views": 3697,
    "likes": 22,
-   "viewsGain": 35,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 0.8
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-16T09:02:32+00:00",
    "url": "https://www.youtube.com/shorts/VfFL0Vju4Ng",
    "shorts": true,
-   "views": 4900,
+   "views": 4909,
    "likes": 77,
-   "viewsGain": 44,
+   "viewsGain": 9,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 1.1
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-16T09:01:19+00:00",
    "url": "https://www.youtube.com/shorts/QnV3MvD4FD0",
    "shorts": true,
-   "views": 3012,
+   "views": 3013,
    "likes": 134,
-   "viewsGain": 7,
+   "viewsGain": 1,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 0.7
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-16T08:59:24+00:00",
    "url": "https://www.youtube.com/shorts/jOZRu6rbOns",
    "shorts": true,
-   "views": 5975,
+   "views": 5978,
    "likes": 61,
-   "viewsGain": 66,
+   "viewsGain": 3,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 1.3
   },
   {
@@ -156,9 +156,9 @@
    "shorts": true,
    "views": 3307,
    "likes": 60,
-   "viewsGain": 38,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 0.7
   },
   {
@@ -169,10 +169,10 @@
    "shorts": true,
    "views": 8875,
    "likes": 70,
-   "viewsGain": 94,
+   "viewsGain": 0,
    "isNew": false,
-   "median": 4551.0,
-   "multiple": 2.0
+   "median": 4563.5,
+   "multiple": 1.9
   },
   {
    "id": "wgIX_9HLIV0",
@@ -180,11 +180,11 @@
    "published": "2026-12-15T10:21:23+00:00",
    "url": "https://www.youtube.com/shorts/wgIX_9HLIV0",
    "shorts": true,
-   "views": 4202,
+   "views": 4218,
    "likes": 55,
-   "viewsGain": 15,
+   "viewsGain": 16,
    "isNew": false,
-   "median": 4551.0,
+   "median": 4563.5,
    "multiple": 0.9
   },
   {
@@ -195,7 +195,7 @@
    "shorts": false,
    "views": 54636,
    "likes": 692,
-   "viewsGain": 600,
+   "viewsGain": 0,
    "isNew": false,
    "median": null,
    "multiple": null
@@ -207,13 +207,6 @@
    "url": "https://www.youtube.com/shorts/Zdd65jcL2yE",
    "views": 32455,
    "multiple": 7.1,
-   "shorts": true
-  },
-  {
-   "title": "할아버지가 손주에게 주는 조건 없는 사랑",
-   "url": "https://www.youtube.com/shorts/N5ptUQgT1Xs",
-   "views": 8875,
-   "multiple": 2.0,
    "shorts": true
   }
  ]
