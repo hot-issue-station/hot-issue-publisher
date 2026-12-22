@@ -3,20 +3,111 @@
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
  "channelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
- "checkedAt": "2026-12-23T02:12+09:00",
+ "checkedAt": "2026-12-23T04:37+09:00",
  "videos": [
+  {
+   "id": "SsjiY6uNaDs",
+   "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결 / YTN",
+   "published": "2026-12-22T19:17:37+00:00",
+   "url": "https://www.youtube.com/watch?v=SsjiY6uNaDs",
+   "shorts": false,
+   "views": 579,
+   "likes": 21,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1390,
+   "multiple": 0.4
+  },
+  {
+   "id": "xiL4PpZL_2A",
+   "title": "\"통합해야\" 원로들 쓴소리에...장동혁 \"지금은 아냐\" / YTN",
+   "published": "2026-12-22T18:27:41+00:00",
+   "url": "https://www.youtube.com/watch?v=xiL4PpZL_2A",
+   "shorts": false,
+   "views": 338,
+   "likes": 13,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1390,
+   "multiple": 0.2
+  },
+  {
+   "id": "oL9N3XwELwA",
+   "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도 / YTN",
+   "published": "2026-12-22T18:17:09+00:00",
+   "url": "https://www.youtube.com/watch?v=oL9N3XwELwA",
+   "shorts": false,
+   "views": 674,
+   "likes": 18,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1390,
+   "multiple": 0.5
+  },
+  {
+   "id": "8I_A1ZFuRzc",
+   "title": "미국 의회발 '반도체 격랑'...트럼프·시진핑 '오월동주' / YTN",
+   "published": "2026-12-22T17:37:42+00:00",
+   "url": "https://www.youtube.com/watch?v=8I_A1ZFuRzc",
+   "shorts": false,
+   "views": 914,
+   "likes": 8,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1390,
+   "multiple": 0.7
+  },
+  {
+   "id": "ksCrzl_Ejm4",
+   "title": "탄핵정국에 본회의도 아수라장...한준호엔 \"거짓말\" 고성도 / YTN",
+   "published": "2026-12-22T17:37:15+00:00",
+   "url": "https://www.youtube.com/watch?v=ksCrzl_Ejm4",
+   "shorts": false,
+   "views": 457,
+   "likes": 11,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1390,
+   "multiple": 0.3
+  },
+  {
+   "id": "YytQ76b-A60",
+   "title": "비상계엄 규탄 2년 만에 총궐기...권력 비판 앞장 / YTN",
+   "published": "2026-12-22T17:32:51+00:00",
+   "url": "https://www.youtube.com/watch?v=YytQ76b-A60",
+   "shorts": false,
+   "views": 1812,
+   "likes": 39,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1390,
+   "multiple": 1.3
+  },
+  {
+   "id": "8-DDYoirBU0",
+   "title": "'100억 원 KIA맨' 홍창기...ABS 존 극복 대책은? / YTN",
+   "published": "2026-12-22T17:12:20+00:00",
+   "url": "https://www.youtube.com/watch?v=8-DDYoirBU0",
+   "shorts": false,
+   "views": 858,
+   "likes": 3,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 1390,
+   "multiple": 0.6
+  },
   {
    "id": "Hm1vIWD0H2Q",
    "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도 / YTN",
    "published": "2026-12-22T17:07:39+00:00",
    "url": "https://www.youtube.com/watch?v=Hm1vIWD0H2Q",
    "shorts": false,
-   "views": 38,
-   "likes": 3,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 0.2
+   "views": 2838,
+   "likes": 15,
+   "viewsGain": 2800,
+   "isNew": false,
+   "median": 1390,
+   "multiple": 2.0
   },
   {
    "id": "RDqUXc0QC5o",
@@ -24,12 +115,12 @@
    "published": "2026-12-22T17:02:48+00:00",
    "url": "https://www.youtube.com/watch?v=RDqUXc0QC5o",
    "shorts": false,
-   "views": 22,
-   "likes": 0,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 0.1
+   "views": 1390,
+   "likes": 2,
+   "viewsGain": 1368,
+   "isNew": false,
+   "median": 1390,
+   "multiple": 1.0
   },
   {
    "id": "7SOh9ZqAJSA",
@@ -37,12 +128,12 @@
    "published": "2026-12-22T16:56:54+00:00",
    "url": "https://www.youtube.com/watch?v=7SOh9ZqAJSA",
    "shorts": false,
-   "views": 37,
-   "likes": 2,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 0.2
+   "views": 1051,
+   "likes": 6,
+   "viewsGain": 1014,
+   "isNew": false,
+   "median": 1390,
+   "multiple": 0.8
   },
   {
    "id": "44dkU9uPGMk",
@@ -50,25 +141,12 @@
    "published": "2026-12-22T16:47:13+00:00",
    "url": "https://www.youtube.com/watch?v=44dkU9uPGMk",
    "shorts": false,
-   "views": 501,
-   "likes": 26,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 2.8
-  },
-  {
-   "id": "1G_lt9DQ9UA",
-   "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결 / YTN",
-   "published": "2026-12-22T16:27:02+00:00",
-   "url": "https://www.youtube.com/watch?v=1G_lt9DQ9UA",
-   "shorts": false,
-   "views": 2930,
-   "likes": 92,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 16.5
+   "views": 3352,
+   "likes": 49,
+   "viewsGain": 2851,
+   "isNew": false,
+   "median": 1390,
+   "multiple": 2.4
   },
   {
    "id": "qBQKP5zWBF8",
@@ -76,12 +154,12 @@
    "published": "2026-12-22T16:02:14+00:00",
    "url": "https://www.youtube.com/watch?v=qBQKP5zWBF8",
    "shorts": false,
-   "views": 55,
+   "views": 1794,
    "likes": 3,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 0.3
+   "viewsGain": 1739,
+   "isNew": false,
+   "median": 1390,
+   "multiple": 1.3
   },
   {
    "id": "OahFpuX1Xa4",
@@ -89,12 +167,12 @@
    "published": "2026-12-22T16:02:01+00:00",
    "url": "https://www.youtube.com/watch?v=OahFpuX1Xa4",
    "shorts": false,
-   "views": 302,
-   "likes": 8,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 1.7
+   "views": 2613,
+   "likes": 14,
+   "viewsGain": 2311,
+   "isNew": false,
+   "median": 1390,
+   "multiple": 1.9
   },
   {
    "id": "dQZGyZDpCO4",
@@ -102,12 +180,12 @@
    "published": "2026-12-22T16:01:58+00:00",
    "url": "https://www.youtube.com/watch?v=dQZGyZDpCO4",
    "shorts": false,
-   "views": 96,
-   "likes": 0,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 0.5
+   "views": 1842,
+   "likes": 2,
+   "viewsGain": 1746,
+   "isNew": false,
+   "median": 1390,
+   "multiple": 1.3
   },
   {
    "id": "4U80P8p_rfs",
@@ -115,133 +193,27 @@
    "published": "2026-12-22T16:01:52+00:00",
    "url": "https://www.youtube.com/watch?v=4U80P8p_rfs",
    "shorts": false,
-   "views": 65,
+   "views": 1620,
    "likes": 2,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 0.4
-  },
-  {
-   "id": "8XDigtwMX7Q",
-   "title": "[기업] 인천공항 발렛 협력 3사, 오피스 등으로 사업 확대 / YTN",
-   "published": "2026-12-22T16:01:52+00:00",
-   "url": "https://www.youtube.com/watch?v=8XDigtwMX7Q",
-   "shorts": false,
-   "views": 24,
-   "likes": 0,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 0.1
-  },
-  {
-   "id": "9OLhSRi_FRs",
-   "title": "네타냐후 \"새 정부 취임 직후 이란 공격 취소\"...아이젠코트 미국행 / YTN",
-   "published": "2026-12-22T15:57:02+00:00",
-   "url": "https://www.youtube.com/watch?v=9OLhSRi_FRs",
-   "shorts": false,
-   "views": 1518,
-   "likes": 18,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 8.5
-  },
-  {
-   "id": "HJ2o1w_SMpk",
-   "title": "\"새해 미 의회 바뀌어도 AI 투자는 OK...한국 수출엔 호재\" / YTN",
-   "published": "2026-12-22T15:52:09+00:00",
-   "url": "https://www.youtube.com/watch?v=HJ2o1w_SMpk",
-   "shorts": false,
-   "views": 178,
-   "likes": 5,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 1.0
-  },
-  {
-   "id": "2ufg1to4ky0",
-   "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 표결 / YTN",
-   "published": "2026-12-22T15:15:10+00:00",
-   "url": "https://www.youtube.com/watch?v=2ufg1to4ky0",
-   "shorts": false,
-   "views": 5782,
-   "likes": 176,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 32.5
-  },
-  {
-   "id": "SBqKe0BFIkE",
-   "title": "[돌발영상] 이 시국에 한목소리 못 내는 국민의힘 / YTN",
-   "published": "2026-12-22T15:02:17+00:00",
-   "url": "https://www.youtube.com/watch?v=SBqKe0BFIkE",
-   "shorts": false,
-   "views": 1691,
-   "likes": 21,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 9.5
-  },
-  {
-   "id": "IfQaDiKETmE",
-   "title": "KIA 전상현 \"내년엔 KS 마지막 공을 던질래요\" / YTN",
-   "published": "2026-12-22T14:47:25+00:00",
-   "url": "https://www.youtube.com/watch?v=IfQaDiKETmE",
-   "shorts": false,
-   "views": 2439,
-   "likes": 13,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 178,
-   "multiple": 13.7
+   "viewsGain": 1555,
+   "isNew": false,
+   "median": 1390,
+   "multiple": 1.2
   }
  ],
  "viral": [
   {
-   "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 표결 / YTN",
-   "url": "https://www.youtube.com/watch?v=2ufg1to4ky0",
-   "views": 5782,
-   "multiple": 32.5,
-   "shorts": false
-  },
-  {
-   "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결 / YTN",
-   "url": "https://www.youtube.com/watch?v=1G_lt9DQ9UA",
-   "views": 2930,
-   "multiple": 16.5,
-   "shorts": false
-  },
-  {
-   "title": "KIA 전상현 \"내년엔 KS 마지막 공을 던질래요\" / YTN",
-   "url": "https://www.youtube.com/watch?v=IfQaDiKETmE",
-   "views": 2439,
-   "multiple": 13.7,
-   "shorts": false
-  },
-  {
-   "title": "[돌발영상] 이 시국에 한목소리 못 내는 국민의힘 / YTN",
-   "url": "https://www.youtube.com/watch?v=SBqKe0BFIkE",
-   "views": 1691,
-   "multiple": 9.5,
-   "shorts": false
-  },
-  {
-   "title": "네타냐후 \"새 정부 취임 직후 이란 공격 취소\"...아이젠코트 미국행 / YTN",
-   "url": "https://www.youtube.com/watch?v=9OLhSRi_FRs",
-   "views": 1518,
-   "multiple": 8.5,
-   "shorts": false
-  },
-  {
    "title": "\"정치논리 아닌 헌법 가치\"...대학생들, 거리로 나서는 이유는? / YTN",
    "url": "https://www.youtube.com/watch?v=44dkU9uPGMk",
-   "views": 501,
-   "multiple": 2.8,
+   "views": 3352,
+   "multiple": 2.4,
+   "shorts": false
+  },
+  {
+   "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도 / YTN",
+   "url": "https://www.youtube.com/watch?v=Hm1vIWD0H2Q",
+   "views": 2838,
+   "multiple": 2.0,
    "shorts": false
   }
  ]
