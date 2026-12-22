@@ -297,5 +297,157 @@
     "gain": 193
    }
   ]
+ },
+ {
+  "at": "2026-12-22T12:40+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "AmHNkXJmGRA",
+    "title": "하인즈만 잘 되면 저 정말 바라는 거 없어요🥄ㅣ돈슐랭 / 14F",
+    "views": 130585,
+    "gain": 25144
+   },
+   {
+    "id": "SaoPCZH0SEs",
+    "title": "이제 어디서 만나?... 만남의 장소로 통하던 ‘1세대 커피 매장’ 줄폐업 / 14F",
+    "views": 77602,
+    "gain": 7132
+   },
+   {
+    "id": "H36yPK9YjOw",
+    "title": "우리 알바생 월급 절대 지켜~! 사장님도 알바생도 지원받는 ‘두루누리 지원사업’ / 14F",
+    "views": 63461,
+    "gain": 1016
+   }
+  ]
+ },
+ {
+  "at": "2026-12-22T12:40+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 32897,
+    "gain": 442
+   },
+   {
+    "id": "HVumFeDz9iQ",
+    "title": "[시즌2 마지막 화] 친누나가 유명 작가면 생기는 일ㅣ우리 사이엔 편지가 있다2 EP.16 이찬희",
+    "views": 54962,
+    "gain": 326
+   },
+   {
+    "id": "7Y7XAARYwYY",
+    "title": "바닥에 드러누워도 사랑받던 어린 시절",
+    "views": 7000,
+    "gain": 187
+   }
+  ]
+ },
+ {
+  "at": "2026-12-22T12:40+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-22T12:40+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "7h0sL9CHy5U",
+    "title": "\"너희는 전혀 코스피하고 있지 않아\"",
+    "views": 516975,
+    "gain": 6625
+   },
+   {
+    "id": "6fOBESWz47E",
+    "title": "숫자로 이야기하시라고요",
+    "views": 524100,
+    "gain": 5697
+   },
+   {
+    "id": "Lkgq_3S1I0I",
+    "title": "금 떨어졌는데 사요?",
+    "views": 582502,
+    "gain": 5675
+   }
+  ]
+ },
+ {
+  "at": "2026-12-22T12:40+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "NQYzPQom3CA",
+   "1k4VovqZ_y0",
+   "8u6n2KGc5Lw",
+   "zdkvcTf1Ig4",
+   "N8YmMhJJ5Xs",
+   "3vO0Q9GHokI",
+   "P6NmEDopVRk",
+   "7DZtp2VUkqw",
+   "-Kiw76nTERo",
+   "YCkZ30hjqgw",
+   "vuuEMGSmnSI",
+   "w0F5Aypk24Q",
+   "N2bs3tlPAZI",
+   "R0PF2WY1lQQ"
+  ],
+  "top": [
+   {
+    "id": "hy02qqU1HPE",
+    "title": "\"주한미군 철수 시 전 세계, 뜻밖의 신호탄\"…끝내 미국 향할 '초대형 후폭풍' [이슈픽] / YTN",
+    "views": 121166,
+    "gain": 88771
+   },
+   {
+    "id": "zdkvcTf1Ig4",
+    "title": "돌연 '기밀 해제' 예고 미국 뒤집히나…트럼프, 벼랑 끝에서 '발버둥' [에디터픽] / YTN",
+    "views": 16864,
+    "gain": null
+   },
+   {
+    "id": "8u6n2KGc5Lw",
+    "title": "평화는커녕 더 거세지는 전쟁 불길...트럼프 중재 물거품 되나 [에디터픽] / YTN",
+    "views": 2049,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-22T12:40+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "OCjNAmMWUNc",
+    "title": "김민수 또 원더골 영국 반응 폭발 - 레인저스 19경기 무패 BBC도 극찬한 에이스",
+    "views": 114912,
+    "gain": 2856
+   },
+   {
+    "id": "OR4X2I57MQs",
+    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
+    "views": 356839,
+    "gain": 1820
+   },
+   {
+    "id": "gwj08v1CWug",
+    "title": "김민수 치솟는 가치 영국 기자 반응 - 레인저스의 신입생에서 유럽의 폭격기가 되는 여정",
+    "views": 92991,
+    "gain": 1529
+   }
+  ]
  }
 ]

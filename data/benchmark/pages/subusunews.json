@@ -1,9 +1,17 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-22T06:16+09:00",
+ "checkedAt": "2026-12-22T12:40+09:00",
  "subscribers": "146만",
  "videos": [
+  {
+   "id": "BNSwUDa_BIs",
+   "title": "얼마나 사랑하는 건지 감도 안 옴 #아마스빈되살리기 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "EAkQCC8GRmk",
    "title": "대한항공 직원도 낯부끄럽다는 '편 가르기' #항공사 #shorts #스브스뉴스",
@@ -311,14 +319,6 @@
   {
    "id": "AXnrJCJZ7Uw",
    "title": "생활비, 집안일, 육아… 뭐든 다 반반씩 하자는 남편 이해 가능?",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "Q5uzS-kL1mo",
-   "title": "만삭 사진은 추억이다 vs 돈 낭비다",
    "views": null,
    "viewsText": "",
    "published": "",
