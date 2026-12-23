@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-23T04:37+09:00",
+ "checkedAt": "2026-12-23T12:03+09:00",
  "videos": [
   {
    "id": "l_ncmGAbK0I",
@@ -11,12 +11,12 @@
    "published": "2026-12-22T09:24:57+00:00",
    "url": "https://www.youtube.com/watch?v=l_ncmGAbK0I",
    "shorts": false,
-   "views": 58340,
-   "likes": 312,
-   "viewsGain": 4092,
+   "views": 70051,
+   "likes": 369,
+   "viewsGain": 11711,
    "isNew": false,
-   "median": 76708,
-   "multiple": 0.8
+   "median": 76859,
+   "multiple": 0.9
   },
   {
    "id": "SScSklnPTdk",
@@ -24,11 +24,11 @@
    "published": "2026-12-22T08:30:24+00:00",
    "url": "https://www.youtube.com/watch?v=SScSklnPTdk",
    "shorts": false,
-   "views": 15717,
-   "likes": 76,
-   "viewsGain": 1479,
+   "views": 19040,
+   "likes": 99,
+   "viewsGain": 3323,
    "isNew": false,
-   "median": 76708,
+   "median": 76859,
    "multiple": 0.2
   },
   {
@@ -37,12 +37,12 @@
    "published": "2026-12-21T10:00:11+00:00",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
    "shorts": false,
-   "views": 171574,
-   "likes": 609,
-   "viewsGain": 1570,
+   "views": 177152,
+   "likes": 634,
+   "viewsGain": 5578,
    "isNew": false,
-   "median": 76708,
-   "multiple": 2.2
+   "median": 76859,
+   "multiple": 2.3
   },
   {
    "id": "SaoPCZH0SEs",
@@ -50,11 +50,11 @@
    "published": "2026-12-21T09:25:09+00:00",
    "url": "https://www.youtube.com/watch?v=SaoPCZH0SEs",
    "shorts": false,
-   "views": 97426,
-   "likes": 289,
-   "viewsGain": 894,
+   "views": 99488,
+   "likes": 291,
+   "viewsGain": 2062,
    "isNew": false,
-   "median": 76708,
+   "median": 76859,
    "multiple": 1.3
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-19T04:00:24+00:00",
    "url": "https://www.youtube.com/shorts/5yEhD_1kiZI",
    "shorts": true,
-   "views": 9708,
+   "views": 9731,
    "likes": 85,
-   "viewsGain": 35,
+   "viewsGain": 23,
    "isNew": false,
-   "median": 15924.5,
+   "median": 15998.0,
    "multiple": 0.6
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-18T23:00:24+00:00",
    "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
    "shorts": true,
-   "views": 21560,
-   "likes": 174,
-   "viewsGain": 128,
+   "views": 21759,
+   "likes": 175,
+   "viewsGain": 199,
    "isNew": false,
-   "median": 15924.5,
+   "median": 15998.0,
    "multiple": 1.4
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-18T12:38:27+00:00",
    "url": "https://www.youtube.com/shorts/3t0EOFXz770",
    "shorts": true,
-   "views": 8927,
-   "likes": 298,
-   "viewsGain": 28,
+   "views": 8947,
+   "likes": 299,
+   "viewsGain": 20,
    "isNew": false,
-   "median": 15924.5,
+   "median": 15998.0,
    "multiple": 0.6
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-18T08:59:43+00:00",
    "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
    "shorts": false,
-   "views": 83382,
-   "likes": 444,
-   "viewsGain": 270,
+   "views": 84097,
+   "likes": 447,
+   "viewsGain": 715,
    "isNew": false,
-   "median": 76708,
+   "median": 76859,
    "multiple": 1.1
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-18T07:00:17+00:00",
    "url": "https://www.youtube.com/watch?v=H36yPK9YjOw",
    "shorts": false,
-   "views": 67544,
+   "views": 68422,
    "likes": 234,
-   "viewsGain": 270,
+   "viewsGain": 878,
    "isNew": false,
-   "median": 76708,
+   "median": 76859,
    "multiple": 0.9
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-18T03:00:23+00:00",
    "url": "https://www.youtube.com/shorts/0GMD7QTJlxU",
    "shorts": true,
-   "views": 14676,
+   "views": 14749,
    "likes": 82,
-   "viewsGain": 0,
+   "viewsGain": 73,
    "isNew": false,
-   "median": 15924.5,
+   "median": 15998.0,
    "multiple": 0.9
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-17T23:00:22+00:00",
    "url": "https://www.youtube.com/shorts/dDWS-uYku-U",
    "shorts": true,
-   "views": 17173,
+   "views": 17247,
    "likes": 104,
-   "viewsGain": 14,
+   "viewsGain": 74,
    "isNew": false,
-   "median": 15924.5,
+   "median": 15998.0,
    "multiple": 1.1
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-17T10:03:20+00:00",
    "url": "https://www.youtube.com/watch?v=1f3uqGx-OFc",
    "shorts": false,
-   "views": 38783,
+   "views": 38888,
    "likes": 206,
-   "viewsGain": 13,
+   "viewsGain": 105,
    "isNew": false,
-   "median": 76708,
+   "median": 76859,
    "multiple": 0.5
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-17T08:30:10+00:00",
    "url": "https://www.youtube.com/watch?v=XortXJvLCDg",
    "shorts": false,
-   "views": 76708,
+   "views": 76859,
    "likes": 436,
-   "viewsGain": 244,
+   "viewsGain": 151,
    "isNew": false,
-   "median": 76708,
+   "median": 76859,
    "multiple": 1.0
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-16T23:00:35+00:00",
    "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
    "shorts": true,
-   "views": 19338,
+   "views": 19359,
    "likes": 84,
-   "viewsGain": 11,
+   "viewsGain": 21,
    "isNew": false,
-   "median": 15924.5,
+   "median": 15998.0,
    "multiple": 1.2
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-16T09:30:06+00:00",
    "url": "https://www.youtube.com/watch?v=slh69yQRuM8",
    "shorts": false,
-   "views": 98755,
+   "views": 98857,
    "likes": 435,
-   "viewsGain": 0,
+   "viewsGain": 102,
    "isNew": false,
-   "median": 76708,
+   "median": 76859,
    "multiple": 1.3
   }
  ],
@@ -205,8 +205,8 @@
   {
    "title": "하인즈만 잘 되면 저 정말 바라는 거 없어요🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
-   "views": 171574,
-   "multiple": 2.2,
+   "views": 177152,
+   "multiple": 2.3,
    "shorts": false
   }
  ]
