@@ -3,7 +3,7 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-24T01:51+09:00",
+ "checkedAt": "2026-12-24T04:16+09:00",
  "videos": [
   {
    "id": "VsjTqfbL088",
@@ -11,12 +11,12 @@
    "published": "2026-12-23T09:00:16+00:00",
    "url": "https://www.youtube.com/watch?v=VsjTqfbL088",
    "shorts": false,
-   "views": 114495,
-   "likes": 697,
-   "viewsGain": 76831,
+   "views": 127151,
+   "likes": 718,
+   "viewsGain": 12656,
    "isNew": false,
-   "median": 113215,
-   "multiple": 1.0
+   "median": 113239,
+   "multiple": 1.1
   },
   {
    "id": "Ijjj6KPtX8o",
@@ -24,11 +24,11 @@
    "published": "2026-12-23T06:36:57+00:00",
    "url": "https://www.youtube.com/watch?v=Ijjj6KPtX8o",
    "shorts": false,
-   "views": 78807,
-   "likes": 899,
-   "viewsGain": 5159,
+   "views": 80084,
+   "likes": 904,
+   "viewsGain": 1277,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 0.7
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-22T09:30:08+00:00",
    "url": "https://www.youtube.com/watch?v=YxV4qT9rdVo",
    "shorts": false,
-   "views": 103303,
-   "likes": 729,
-   "viewsGain": 6366,
+   "views": 105512,
+   "likes": 738,
+   "viewsGain": 2209,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 0.9
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-22T06:47:42+00:00",
    "url": "https://www.youtube.com/watch?v=AAospl4faeA",
    "shorts": false,
-   "views": 92334,
+   "views": 92529,
    "likes": 655,
-   "viewsGain": 309,
+   "viewsGain": 195,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 0.8
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-19T09:00:39+00:00",
    "url": "https://www.youtube.com/watch?v=k079ktZF5F8",
    "shorts": false,
-   "views": 294536,
+   "views": 294839,
    "likes": 1580,
-   "viewsGain": 1084,
+   "viewsGain": 303,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 2.6
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-19T03:05:52+00:00",
    "url": "https://www.youtube.com/shorts/48TMFAWNBJk",
    "shorts": true,
-   "views": 148639,
+   "views": 149128,
    "likes": 1053,
-   "viewsGain": 1792,
+   "viewsGain": 489,
    "isNew": false,
-   "median": 127870.0,
+   "median": 128179.5,
    "multiple": 1.2
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-18T09:00:23+00:00",
    "url": "https://www.youtube.com/watch?v=7h0sL9CHy5U",
    "shorts": false,
-   "views": 549573,
-   "likes": 3447,
-   "viewsGain": 1832,
+   "views": 550207,
+   "likes": 3448,
+   "viewsGain": 634,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 4.9
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-18T08:00:04+00:00",
    "url": "https://www.youtube.com/shorts/w54ZD4kM8A0",
    "shorts": true,
-   "views": 274622,
-   "likes": 4285,
-   "viewsGain": 3007,
+   "views": 275393,
+   "likes": 4290,
+   "viewsGain": 771,
    "isNew": false,
-   "median": 127870.0,
+   "median": 128179.5,
    "multiple": 2.1
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-18T05:33:14+00:00",
    "url": "https://www.youtube.com/watch?v=msE5_O2ezRY",
    "shorts": false,
-   "views": 78827,
+   "views": 78857,
    "likes": 436,
-   "viewsGain": 71,
+   "viewsGain": 30,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 0.7
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-18T03:35:17+00:00",
    "url": "https://www.youtube.com/shorts/YhRvHWYcsEU",
    "shorts": true,
-   "views": 107101,
+   "views": 107231,
    "likes": 871,
-   "viewsGain": 964,
+   "viewsGain": 130,
    "isNew": false,
-   "median": 127870.0,
+   "median": 128179.5,
    "multiple": 0.8
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-17T09:00:36+00:00",
    "url": "https://www.youtube.com/watch?v=zCU2QmHdnbE",
    "shorts": false,
-   "views": 208602,
+   "views": 208671,
    "likes": 1204,
-   "viewsGain": 374,
+   "viewsGain": 69,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 1.8
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-17T06:40:18+00:00",
    "url": "https://www.youtube.com/watch?v=_8A0Vpe-oRM",
    "shorts": false,
-   "views": 103741,
+   "views": 103757,
    "likes": 704,
-   "viewsGain": 130,
+   "viewsGain": 16,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 0.9
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-17T03:04:02+00:00",
    "url": "https://www.youtube.com/shorts/xkK3kImxh74",
    "shorts": true,
-   "views": 90279,
+   "views": 90406,
    "likes": 740,
-   "viewsGain": 220,
+   "viewsGain": 127,
    "isNew": false,
-   "median": 127870.0,
+   "median": 128179.5,
    "multiple": 0.7
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-16T09:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=Lkgq_3S1I0I",
    "shorts": false,
-   "views": 611045,
-   "likes": 2279,
-   "viewsGain": 3911,
+   "views": 611890,
+   "likes": 2281,
+   "viewsGain": 845,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 5.4
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-16T06:43:36+00:00",
    "url": "https://www.youtube.com/watch?v=FKLnAiVpDt0",
    "shorts": false,
-   "views": 113215,
+   "views": 113239,
    "likes": 721,
-   "viewsGain": 12,
+   "viewsGain": 24,
    "isNew": false,
-   "median": 113215,
+   "median": 113239,
    "multiple": 1.0
   }
  ],
@@ -205,28 +205,28 @@
   {
    "title": "금 떨어졌는데 사요?",
    "url": "https://www.youtube.com/watch?v=Lkgq_3S1I0I",
-   "views": 611045,
+   "views": 611890,
    "multiple": 5.4,
    "shorts": false
   },
   {
    "title": "\"너희는 전혀 코스피하고 있지 않아\"",
    "url": "https://www.youtube.com/watch?v=7h0sL9CHy5U",
-   "views": 549573,
+   "views": 550207,
    "multiple": 4.9,
    "shorts": false
   },
   {
    "title": "니니랑 미국 출장 갈 사람 구함",
    "url": "https://www.youtube.com/watch?v=k079ktZF5F8",
-   "views": 294536,
+   "views": 294839,
    "multiple": 2.6,
    "shorts": false
   },
   {
    "title": "이삭토스트 피해자",
    "url": "https://www.youtube.com/shorts/w54ZD4kM8A0",
-   "views": 274622,
+   "views": 275393,
    "multiple": 2.1,
    "shorts": true
   }
