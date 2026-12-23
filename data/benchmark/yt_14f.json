@@ -3,20 +3,46 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-23T12:03+09:00",
+ "checkedAt": "2026-12-23T21:03+09:00",
  "videos": [
+  {
+   "id": "NzP7rA5ofjo",
+   "title": "당신이 놀이에서 항상 지는 이유… ‘과학’으로 보여주는 필승 전략 / 14F",
+   "published": "2026-12-23T09:56:38+00:00",
+   "url": "https://www.youtube.com/watch?v=NzP7rA5ofjo",
+   "shorts": false,
+   "views": 1899,
+   "likes": 47,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 73441.5,
+   "multiple": 0.0
+  },
+  {
+   "id": "imbqzcZn7dk",
+   "title": "전국 157개 이마트·트레이더스 총집계! 2026 인기 위스키 TOP 10 | 주락이월드 / 14F",
+   "published": "2026-12-23T08:30:04+00:00",
+   "url": "https://www.youtube.com/watch?v=imbqzcZn7dk",
+   "shorts": false,
+   "views": 31664,
+   "likes": 602,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 73441.5,
+   "multiple": 0.4
+  },
   {
    "id": "l_ncmGAbK0I",
    "title": "임신부 혜택 꼼수에 ‘성심당’이 내놓은 특단의 조치? / 14F",
    "published": "2026-12-22T09:24:57+00:00",
    "url": "https://www.youtube.com/watch?v=l_ncmGAbK0I",
    "shorts": false,
-   "views": 70051,
-   "likes": 369,
-   "viewsGain": 11711,
+   "views": 86927,
+   "likes": 420,
+   "viewsGain": 16876,
    "isNew": false,
-   "median": 76859,
-   "multiple": 0.9
+   "median": 73441.5,
+   "multiple": 1.2
   },
   {
    "id": "SScSklnPTdk",
@@ -24,12 +50,12 @@
    "published": "2026-12-22T08:30:24+00:00",
    "url": "https://www.youtube.com/watch?v=SScSklnPTdk",
    "shorts": false,
-   "views": 19040,
-   "likes": 99,
-   "viewsGain": 3323,
+   "views": 22950,
+   "likes": 124,
+   "viewsGain": 3910,
    "isNew": false,
-   "median": 76859,
-   "multiple": 0.2
+   "median": 73441.5,
+   "multiple": 0.3
   },
   {
    "id": "AmHNkXJmGRA",
@@ -37,12 +63,12 @@
    "published": "2026-12-21T10:00:11+00:00",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
    "shorts": false,
-   "views": 177152,
-   "likes": 634,
-   "viewsGain": 5578,
+   "views": 187196,
+   "likes": 681,
+   "viewsGain": 10044,
    "isNew": false,
-   "median": 76859,
-   "multiple": 2.3
+   "median": 73441.5,
+   "multiple": 2.5
   },
   {
    "id": "SaoPCZH0SEs",
@@ -50,12 +76,12 @@
    "published": "2026-12-21T09:25:09+00:00",
    "url": "https://www.youtube.com/watch?v=SaoPCZH0SEs",
    "shorts": false,
-   "views": 99488,
-   "likes": 291,
-   "viewsGain": 2062,
+   "views": 102607,
+   "likes": 295,
+   "viewsGain": 3119,
    "isNew": false,
-   "median": 76859,
-   "multiple": 1.3
+   "median": 73441.5,
+   "multiple": 1.4
   },
   {
    "id": "5yEhD_1kiZI",
@@ -63,12 +89,12 @@
    "published": "2026-12-19T04:00:24+00:00",
    "url": "https://www.youtube.com/shorts/5yEhD_1kiZI",
    "shorts": true,
-   "views": 9731,
+   "views": 9783,
    "likes": 85,
-   "viewsGain": 23,
+   "viewsGain": 52,
    "isNew": false,
-   "median": 15998.0,
-   "multiple": 0.6
+   "median": 14794,
+   "multiple": 0.7
   },
   {
    "id": "sEjStV3mLK4",
@@ -76,12 +102,12 @@
    "published": "2026-12-18T23:00:24+00:00",
    "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
    "shorts": true,
-   "views": 21759,
-   "likes": 175,
-   "viewsGain": 199,
+   "views": 21922,
+   "likes": 176,
+   "viewsGain": 163,
    "isNew": false,
-   "median": 15998.0,
-   "multiple": 1.4
+   "median": 14794,
+   "multiple": 1.5
   },
   {
    "id": "3t0EOFXz770",
@@ -89,11 +115,11 @@
    "published": "2026-12-18T12:38:27+00:00",
    "url": "https://www.youtube.com/shorts/3t0EOFXz770",
    "shorts": true,
-   "views": 8947,
+   "views": 8965,
    "likes": 299,
-   "viewsGain": 20,
+   "viewsGain": 18,
    "isNew": false,
-   "median": 15998.0,
+   "median": 14794,
    "multiple": 0.6
   },
   {
@@ -102,12 +128,12 @@
    "published": "2026-12-18T08:59:43+00:00",
    "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
    "shorts": false,
-   "views": 84097,
-   "likes": 447,
-   "viewsGain": 715,
+   "views": 85677,
+   "likes": 450,
+   "viewsGain": 1580,
    "isNew": false,
-   "median": 76859,
-   "multiple": 1.1
+   "median": 73441.5,
+   "multiple": 1.2
   },
   {
    "id": "H36yPK9YjOw",
@@ -115,11 +141,11 @@
    "published": "2026-12-18T07:00:17+00:00",
    "url": "https://www.youtube.com/watch?v=H36yPK9YjOw",
    "shorts": false,
-   "views": 68422,
-   "likes": 234,
-   "viewsGain": 878,
+   "views": 69456,
+   "likes": 236,
+   "viewsGain": 1034,
    "isNew": false,
-   "median": 76859,
+   "median": 73441.5,
    "multiple": 0.9
   },
   {
@@ -128,12 +154,12 @@
    "published": "2026-12-18T03:00:23+00:00",
    "url": "https://www.youtube.com/shorts/0GMD7QTJlxU",
    "shorts": true,
-   "views": 14749,
+   "views": 14794,
    "likes": 82,
-   "viewsGain": 73,
+   "viewsGain": 45,
    "isNew": false,
-   "median": 15998.0,
-   "multiple": 0.9
+   "median": 14794,
+   "multiple": 1.0
   },
   {
    "id": "dDWS-uYku-U",
@@ -141,12 +167,12 @@
    "published": "2026-12-17T23:00:22+00:00",
    "url": "https://www.youtube.com/shorts/dDWS-uYku-U",
    "shorts": true,
-   "views": 17247,
+   "views": 17273,
    "likes": 104,
-   "viewsGain": 74,
+   "viewsGain": 26,
    "isNew": false,
-   "median": 15998.0,
-   "multiple": 1.1
+   "median": 14794,
+   "multiple": 1.2
   },
   {
    "id": "1f3uqGx-OFc",
@@ -154,11 +180,11 @@
    "published": "2026-12-17T10:03:20+00:00",
    "url": "https://www.youtube.com/watch?v=1f3uqGx-OFc",
    "shorts": false,
-   "views": 38888,
-   "likes": 206,
-   "viewsGain": 105,
+   "views": 39007,
+   "likes": 205,
+   "viewsGain": 119,
    "isNew": false,
-   "median": 76859,
+   "median": 73441.5,
    "multiple": 0.5
   },
   {
@@ -167,46 +193,20 @@
    "published": "2026-12-17T08:30:10+00:00",
    "url": "https://www.youtube.com/watch?v=XortXJvLCDg",
    "shorts": false,
-   "views": 76859,
-   "likes": 436,
-   "viewsGain": 151,
+   "views": 77427,
+   "likes": 438,
+   "viewsGain": 568,
    "isNew": false,
-   "median": 76859,
-   "multiple": 1.0
-  },
-  {
-   "id": "ohDyR7IeNzc",
-   "title": "진주만 공습은 일본의 실수였다? #shorts",
-   "published": "2026-12-16T23:00:35+00:00",
-   "url": "https://www.youtube.com/shorts/ohDyR7IeNzc",
-   "shorts": true,
-   "views": 19359,
-   "likes": 84,
-   "viewsGain": 21,
-   "isNew": false,
-   "median": 15998.0,
-   "multiple": 1.2
-  },
-  {
-   "id": "slh69yQRuM8",
-   "title": "볶음너구리에 미니쉘까지?... 단종됐다 재출시한 ‘소비자 픽’ 맛도리 제품들 / 14F",
-   "published": "2026-12-16T09:30:06+00:00",
-   "url": "https://www.youtube.com/watch?v=slh69yQRuM8",
-   "shorts": false,
-   "views": 98857,
-   "likes": 435,
-   "viewsGain": 102,
-   "isNew": false,
-   "median": 76859,
-   "multiple": 1.3
+   "median": 73441.5,
+   "multiple": 1.1
   }
  ],
  "viral": [
   {
    "title": "하인즈만 잘 되면 저 정말 바라는 거 없어요🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
-   "views": 177152,
-   "multiple": 2.3,
+   "views": 187196,
+   "multiple": 2.5,
    "shorts": false
   }
  ]

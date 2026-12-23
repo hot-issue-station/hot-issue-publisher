@@ -1,20 +1,188 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-23T12:03+09:00",
+ "checkedAt": "2026-12-23T21:03+09:00",
  "subscribers": "544만",
  "videos": [
   {
-   "id": "a-f-CkiTazQ",
-   "title": "김무성, 장동혁 향해 '직격' #shorts / YTN",
+   "id": "t_M-HeyUlq8",
+   "title": "오픈AI가 경악한 실험 #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",
    "kind": "short"
   },
   {
-   "id": "LFIYrTWMDFQ",
-   "title": "이란 전쟁 취재하려다가 잡혀감 [사건영수증] #shorts / YTN",
+   "id": "oiGhPbyYvdE",
+   "title": "카리나·좌이유 밑 조희대 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "5IF7E1FbDhI",
+   "title": "차은우로 돈 벌기 어렵다? #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "brCoyLPLckI",
+   "title": "\"그 돈 엄마가 잘 모아놓을게\" #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "-yWq0ts7CVs",
+   "title": "\"왜 만져요?\" #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "N2X9I7yXEHM",
+   "title": "日, 3년 만에 '재탈환' #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "T8rKC7U0KYk",
+   "title": "트럭 발견하고도 잠잠... #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "WF2_74JnVzA",
+   "title": "엔비디아가 30% 올랐는데도 본전이 아니라고? #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "kCGPumwuAMU",
+   "title": "아이돌 데뷔용 아니었다 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "de_MEA3NzJk",
+   "title": "축구 영웅의 '마지막 순간' #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "v2Fx9ix4_H8",
+   "title": "남양주 군부대 '악마의 선임들' #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "J4RJpS3HccU",
+   "title": "\"진짜 나쁜 어른들\" #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "KNoeerNFOc4",
+   "title": "인터뷰 완전 테토남 재질 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "VDIzwcmrpgI",
+   "title": "엄마 나랑 평생 살아 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "mH1Zl5TRxeQ",
+   "title": "이제야 말이 통하네 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "FU47PDQDll8",
+   "title": "\"정부와의 전면전 선포\" #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "B78QgNPYTxU",
+   "title": "\"이건 진짜 큰일 나겠다\" [사건영수증] #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "qGRNomQ197w",
+   "title": "5·18 광장서 열리는 전남대 학생총회 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "qIJO1f-d4YQ",
+   "title": "후쿠오카 여행 시 주의 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "uh53xngqNSE",
+   "title": "\"일본 전체가 공격 대상\" #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "-7BcKXszHBo",
+   "title": "진짜 '스쿨'에 연락하면 어떡해 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "9IO_Uq5sLOs",
+   "title": "이란 전쟁 취재하려다 '돌발 상황' [사건영수증] #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "a-f-CkiTazQ",
+   "title": "김무성, 장동혁 향해 '직격' #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",
@@ -151,174 +319,6 @@
   {
    "id": "AAGaN8wjTNk",
    "title": "온난화에 발길 뚝 끊긴 곳 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "2WpTFn_MX2Y",
-   "title": "한국인의 '민폐스타일' #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "liGNIiq4Sec",
-   "title": "'간식 후원' 소환된 아이유 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "B7amyzPGb2U",
-   "title": "잊지 못할 결혼식 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "s0WIKsUezUk",
-   "title": "\"기부금품법 위반 아니냐\" #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "meRMdzh8aEY",
-   "title": "1년 치 폭설이 '하루 만에' #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "efuDKR6j3wo",
-   "title": "황제 사택 털었더니... #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "PmuzDVP_wUc",
-   "title": "바다 위 도피처가 '악몽'으로 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "sWnds4bykLI",
-   "title": "금호타이어 '그 팀장' #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "HWlQa0jv1gM",
-   "title": "난리 난 트럼프 핏줄 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "jLpRfF96ptA",
-   "title": "유재석의 남다른 단골 행보 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "kUkAM9ASaOs",
-   "title": "누가 안방마님 할래 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "Iqw2hcF9AA8",
-   "title": "'우리는 일하고 싶다' #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "cx0c0b0VUeQ",
-   "title": "월급이 400만 원이라고? #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "O4TljGofIXw",
-   "title": "현대차 사랑은 못 말려 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "IZSTT9gq3xw",
-   "title": "고려대 교수님의 '큰 그림' #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "As020mXHwck",
-   "title": "화면만 가리면 끝? #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "vvnqAjz-gtM",
-   "title": "한미관계 \"신뢰 부족\" #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "5suYQJwZlrw",
-   "title": "저 미국 어린이 할래요 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "0Zm_vUMwBhc",
-   "title": "내년부터 금주하겠습니다. #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "R4Zb1EdEm6Y",
-   "title": "어벤져스 그만 모여도 될 듯 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "Of3-w-ulbFY",
-   "title": "엘니뇨가 유럽에 수백 년 기아를 불렀다? [사건영수증] #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",
