@@ -3,20 +3,20 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-23T21:03+09:00",
+ "checkedAt": "2026-12-24T01:51+09:00",
  "videos": [
   {
    "id": "VsjTqfbL088",
-   "title": "사지도 못하는데 청약 해지할까요",
+   "title": "미래를 위해 해지하지 마세요",
    "published": "2026-12-23T09:00:16+00:00",
    "url": "https://www.youtube.com/watch?v=VsjTqfbL088",
    "shorts": false,
-   "views": 37664,
-   "likes": 490,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 103611,
-   "multiple": 0.4
+   "views": 114495,
+   "likes": 697,
+   "viewsGain": 76831,
+   "isNew": false,
+   "median": 113215,
+   "multiple": 1.0
   },
   {
    "id": "Ijjj6KPtX8o",
@@ -24,11 +24,11 @@
    "published": "2026-12-23T06:36:57+00:00",
    "url": "https://www.youtube.com/watch?v=Ijjj6KPtX8o",
    "shorts": false,
-   "views": 73648,
-   "likes": 873,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 103611,
+   "views": 78807,
+   "likes": 899,
+   "viewsGain": 5159,
+   "isNew": false,
+   "median": 113215,
    "multiple": 0.7
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-22T09:30:08+00:00",
    "url": "https://www.youtube.com/watch?v=YxV4qT9rdVo",
    "shorts": false,
-   "views": 96937,
-   "likes": 702,
-   "viewsGain": 23120,
+   "views": 103303,
+   "likes": 729,
+   "viewsGain": 6366,
    "isNew": false,
-   "median": 103611,
+   "median": 113215,
    "multiple": 0.9
   },
   {
@@ -50,12 +50,12 @@
    "published": "2026-12-22T06:47:42+00:00",
    "url": "https://www.youtube.com/watch?v=AAospl4faeA",
    "shorts": false,
-   "views": 92025,
-   "likes": 654,
-   "viewsGain": 2344,
+   "views": 92334,
+   "likes": 655,
+   "viewsGain": 309,
    "isNew": false,
-   "median": 103611,
-   "multiple": 0.9
+   "median": 113215,
+   "multiple": 0.8
   },
   {
    "id": "k079ktZF5F8",
@@ -63,12 +63,12 @@
    "published": "2026-12-19T09:00:39+00:00",
    "url": "https://www.youtube.com/watch?v=k079ktZF5F8",
    "shorts": false,
-   "views": 293452,
-   "likes": 1576,
-   "viewsGain": 2999,
+   "views": 294536,
+   "likes": 1580,
+   "viewsGain": 1084,
    "isNew": false,
-   "median": 103611,
-   "multiple": 2.8
+   "median": 113215,
+   "multiple": 2.6
   },
   {
    "id": "48TMFAWNBJk",
@@ -76,11 +76,11 @@
    "published": "2026-12-19T03:05:52+00:00",
    "url": "https://www.youtube.com/shorts/48TMFAWNBJk",
    "shorts": true,
-   "views": 146847,
-   "likes": 1049,
-   "viewsGain": 2748,
+   "views": 148639,
+   "likes": 1053,
+   "viewsGain": 1792,
    "isNew": false,
-   "median": 126492.0,
+   "median": 127870.0,
    "multiple": 1.2
   },
   {
@@ -89,12 +89,12 @@
    "published": "2026-12-18T09:00:23+00:00",
    "url": "https://www.youtube.com/watch?v=7h0sL9CHy5U",
    "shorts": false,
-   "views": 547741,
-   "likes": 3444,
-   "viewsGain": 7422,
+   "views": 549573,
+   "likes": 3447,
+   "viewsGain": 1832,
    "isNew": false,
-   "median": 103611,
-   "multiple": 5.3
+   "median": 113215,
+   "multiple": 4.9
   },
   {
    "id": "w54ZD4kM8A0",
@@ -102,11 +102,11 @@
    "published": "2026-12-18T08:00:04+00:00",
    "url": "https://www.youtube.com/shorts/w54ZD4kM8A0",
    "shorts": true,
-   "views": 271615,
-   "likes": 4266,
-   "viewsGain": 5452,
+   "views": 274622,
+   "likes": 4285,
+   "viewsGain": 3007,
    "isNew": false,
-   "median": 126492.0,
+   "median": 127870.0,
    "multiple": 2.1
   },
   {
@@ -115,12 +115,12 @@
    "published": "2026-12-18T05:33:14+00:00",
    "url": "https://www.youtube.com/watch?v=msE5_O2ezRY",
    "shorts": false,
-   "views": 78756,
+   "views": 78827,
    "likes": 436,
-   "viewsGain": 130,
+   "viewsGain": 71,
    "isNew": false,
-   "median": 103611,
-   "multiple": 0.8
+   "median": 113215,
+   "multiple": 0.7
   },
   {
    "id": "YhRvHWYcsEU",
@@ -128,11 +128,11 @@
    "published": "2026-12-18T03:35:17+00:00",
    "url": "https://www.youtube.com/shorts/YhRvHWYcsEU",
    "shorts": true,
-   "views": 106137,
-   "likes": 869,
-   "viewsGain": 1316,
+   "views": 107101,
+   "likes": 871,
+   "viewsGain": 964,
    "isNew": false,
-   "median": 126492.0,
+   "median": 127870.0,
    "multiple": 0.8
   },
   {
@@ -141,12 +141,12 @@
    "published": "2026-12-17T09:00:36+00:00",
    "url": "https://www.youtube.com/watch?v=zCU2QmHdnbE",
    "shorts": false,
-   "views": 208228,
+   "views": 208602,
    "likes": 1204,
-   "viewsGain": 945,
+   "viewsGain": 374,
    "isNew": false,
-   "median": 103611,
-   "multiple": 2.0
+   "median": 113215,
+   "multiple": 1.8
   },
   {
    "id": "_8A0Vpe-oRM",
@@ -154,12 +154,12 @@
    "published": "2026-12-17T06:40:18+00:00",
    "url": "https://www.youtube.com/watch?v=_8A0Vpe-oRM",
    "shorts": false,
-   "views": 103611,
-   "likes": 703,
-   "viewsGain": 224,
+   "views": 103741,
+   "likes": 704,
+   "viewsGain": 130,
    "isNew": false,
-   "median": 103611,
-   "multiple": 1.0
+   "median": 113215,
+   "multiple": 0.9
   },
   {
    "id": "xkK3kImxh74",
@@ -167,11 +167,11 @@
    "published": "2026-12-17T03:04:02+00:00",
    "url": "https://www.youtube.com/shorts/xkK3kImxh74",
    "shorts": true,
-   "views": 90059,
-   "likes": 739,
-   "viewsGain": 282,
+   "views": 90279,
+   "likes": 740,
+   "viewsGain": 220,
    "isNew": false,
-   "median": 126492.0,
+   "median": 127870.0,
    "multiple": 0.7
   },
   {
@@ -180,12 +180,12 @@
    "published": "2026-12-16T09:00:13+00:00",
    "url": "https://www.youtube.com/watch?v=Lkgq_3S1I0I",
    "shorts": false,
-   "views": 607134,
-   "likes": 2263,
-   "viewsGain": 6348,
+   "views": 611045,
+   "likes": 2279,
+   "viewsGain": 3911,
    "isNew": false,
-   "median": 103611,
-   "multiple": 5.9
+   "median": 113215,
+   "multiple": 5.4
   },
   {
    "id": "FKLnAiVpDt0",
@@ -193,49 +193,42 @@
    "published": "2026-12-16T06:43:36+00:00",
    "url": "https://www.youtube.com/watch?v=FKLnAiVpDt0",
    "shorts": false,
-   "views": 113203,
+   "views": 113215,
    "likes": 721,
-   "viewsGain": 33,
+   "viewsGain": 12,
    "isNew": false,
-   "median": 103611,
-   "multiple": 1.1
+   "median": 113215,
+   "multiple": 1.0
   }
  ],
  "viral": [
   {
    "title": "금 떨어졌는데 사요?",
    "url": "https://www.youtube.com/watch?v=Lkgq_3S1I0I",
-   "views": 607134,
-   "multiple": 5.9,
+   "views": 611045,
+   "multiple": 5.4,
    "shorts": false
   },
   {
    "title": "\"너희는 전혀 코스피하고 있지 않아\"",
    "url": "https://www.youtube.com/watch?v=7h0sL9CHy5U",
-   "views": 547741,
-   "multiple": 5.3,
+   "views": 549573,
+   "multiple": 4.9,
    "shorts": false
   },
   {
    "title": "니니랑 미국 출장 갈 사람 구함",
    "url": "https://www.youtube.com/watch?v=k079ktZF5F8",
-   "views": 293452,
-   "multiple": 2.8,
+   "views": 294536,
+   "multiple": 2.6,
    "shorts": false
   },
   {
    "title": "이삭토스트 피해자",
    "url": "https://www.youtube.com/shorts/w54ZD4kM8A0",
-   "views": 271615,
+   "views": 274622,
    "multiple": 2.1,
    "shorts": true
-  },
-  {
-   "title": "미장의 시대가 온다 I 여의도 엿듣기",
-   "url": "https://www.youtube.com/watch?v=zCU2QmHdnbE",
-   "views": 208228,
-   "multiple": 2.0,
-   "shorts": false
   }
  ]
 }
