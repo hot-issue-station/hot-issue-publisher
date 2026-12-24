@@ -1,9 +1,17 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-24T21:12+09:00",
+ "checkedAt": "2026-12-25T01:49+09:00",
  "subscribers": "146만",
  "videos": [
+  {
+   "id": "0zm5nl_YdOo",
+   "title": "세종 이전 확정되자 분노 폭발한 한국은행 노조 #한국은행 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "UloacjejKnA",
    "title": "총학생회장 후보도 못 구하던 대학가, 대법원장 탄핵에는 왜 수천 명이 나섰을까? #학생총회 #shorts #스브스뉴스",
@@ -311,14 +319,6 @@
   {
    "id": "4Mei7AIeTT0",
    "title": "막차 타야 하는 사람 vs 좀만 더 마시자는 사람",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "ru0NSg26MAg",
-   "title": "결혼식에서 말 나오는 ‘이 행동’",
    "views": null,
    "viewsText": "",
    "published": "",
