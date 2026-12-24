@@ -3,19 +3,32 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-24T04:16+09:00",
+ "checkedAt": "2026-12-24T21:12+09:00",
  "videos": [
+  {
+   "id": "I8zH4EEINNo",
+   "title": "손흥민 광신도 캐러거는 영국 최고의 독설가 - 다른 팀 선수가 아니라 토트넘 레전드로 존중",
+   "published": "2026-12-24T10:23:01+00:00",
+   "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
+   "shorts": false,
+   "views": 3116,
+   "likes": 385,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 77447,
+   "multiple": 0.0
+  },
   {
    "id": "3mqjze-UVq0",
    "title": "옌스 분데스리가 전체 1위에 오른 미친 지표 - 한국 대표팀에 나타날 뜨거운 4개의 심장",
    "published": "2026-12-23T10:09:55+00:00",
    "url": "https://www.youtube.com/watch?v=3mqjze-UVq0",
    "shorts": false,
-   "views": 29291,
-   "likes": 587,
-   "viewsGain": 3103,
+   "views": 34789,
+   "likes": 687,
+   "viewsGain": 5498,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 0.4
   },
   {
@@ -24,11 +37,11 @@
    "published": "2026-12-22T09:53:26+00:00",
    "url": "https://www.youtube.com/watch?v=r7Oz6pb-rzs",
    "shorts": false,
-   "views": 111486,
-   "likes": 1581,
-   "viewsGain": 913,
+   "views": 117242,
+   "likes": 1627,
+   "viewsGain": 5756,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 1.5
   },
   {
@@ -37,11 +50,11 @@
    "published": "2026-12-20T23:17:34+00:00",
    "url": "https://www.youtube.com/watch?v=OCjNAmMWUNc",
    "shorts": false,
-   "views": 120614,
-   "likes": 2018,
-   "viewsGain": 86,
+   "views": 121605,
+   "likes": 2026,
+   "viewsGain": 991,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 1.6
   },
   {
@@ -50,11 +63,11 @@
    "published": "2026-12-19T23:18:19+00:00",
    "url": "https://www.youtube.com/watch?v=wNXoMeXCUnE",
    "shorts": false,
-   "views": 33023,
+   "views": 33181,
    "likes": 631,
-   "viewsGain": 0,
+   "viewsGain": 158,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 0.4
   },
   {
@@ -63,11 +76,11 @@
    "published": "2026-12-19T10:24:29+00:00",
    "url": "https://www.youtube.com/watch?v=gwj08v1CWug",
    "shorts": false,
-   "views": 101053,
-   "likes": 1166,
-   "viewsGain": 287,
+   "views": 103327,
+   "likes": 1177,
+   "viewsGain": 2274,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 1.3
   },
   {
@@ -76,11 +89,11 @@
    "published": "2026-12-18T10:08:49+00:00",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
    "shorts": false,
-   "views": 143174,
-   "likes": 1585,
-   "viewsGain": 429,
+   "views": 146904,
+   "likes": 1602,
+   "viewsGain": 3730,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 1.9
   },
   {
@@ -89,11 +102,11 @@
    "published": "2026-12-17T10:03:15+00:00",
    "url": "https://www.youtube.com/watch?v=wkucZM-RRW8",
    "shorts": false,
-   "views": 75670,
-   "likes": 1327,
-   "viewsGain": 140,
+   "views": 77447,
+   "likes": 1339,
+   "viewsGain": 1777,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 1.0
   },
   {
@@ -102,12 +115,12 @@
    "published": "2026-12-16T10:32:24+00:00",
    "url": "https://www.youtube.com/watch?v=7tRd7_8tHVU",
    "shorts": false,
-   "views": 34299,
-   "likes": 757,
-   "viewsGain": 10,
+   "views": 34358,
+   "likes": 758,
+   "viewsGain": 59,
    "isNew": false,
-   "median": 75670,
-   "multiple": 0.5
+   "median": 77447,
+   "multiple": 0.4
   },
   {
    "id": "dxtaTI46H0w",
@@ -115,11 +128,11 @@
    "published": "2026-12-15T10:27:25+00:00",
    "url": "https://www.youtube.com/watch?v=dxtaTI46H0w",
    "shorts": false,
-   "views": 83953,
-   "likes": 1520,
-   "viewsGain": 28,
+   "views": 84956,
+   "likes": 1528,
+   "viewsGain": 1003,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 1.1
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-12-14T10:11:41+00:00",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
    "shorts": false,
-   "views": 364718,
-   "likes": 2717,
-   "viewsGain": 301,
+   "views": 368803,
+   "likes": 2731,
+   "viewsGain": 4085,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 4.8
   },
   {
@@ -141,12 +154,12 @@
    "published": "2026-12-13T09:21:29+00:00",
    "url": "https://www.youtube.com/watch?v=VK-F2COVjoQ",
    "shorts": false,
-   "views": 57495,
-   "likes": 1296,
-   "viewsGain": 42,
+   "views": 57771,
+   "likes": 1299,
+   "viewsGain": 276,
    "isNew": false,
-   "median": 75670,
-   "multiple": 0.8
+   "median": 77447,
+   "multiple": 0.7
   },
   {
    "id": "Gn-mchT84Bk",
@@ -154,11 +167,11 @@
    "published": "2026-12-12T10:10:52+00:00",
    "url": "https://www.youtube.com/watch?v=Gn-mchT84Bk",
    "shorts": false,
-   "views": 79105,
-   "likes": 1818,
-   "viewsGain": 90,
+   "views": 79558,
+   "likes": 1824,
+   "viewsGain": 453,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 1.0
   },
   {
@@ -167,11 +180,11 @@
    "published": "2026-12-11T09:44:21+00:00",
    "url": "https://www.youtube.com/watch?v=WqdTGW0xN0U",
    "shorts": false,
-   "views": 21385,
+   "views": 21394,
    "likes": 456,
-   "viewsGain": 5,
+   "viewsGain": 9,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 0.3
   },
   {
@@ -180,32 +193,19 @@
    "published": "2026-12-10T09:29:41+00:00",
    "url": "https://www.youtube.com/watch?v=wWTTcelKkE0",
    "shorts": false,
-   "views": 21638,
+   "views": 21656,
    "likes": 740,
-   "viewsGain": 0,
+   "viewsGain": 18,
    "isNew": false,
-   "median": 75670,
+   "median": 77447,
    "multiple": 0.3
-  },
-  {
-   "id": "NlUufh7DJPs",
-   "title": "손흥민 이번에도 뜨거운 거취설 - 계약 종료 1년을 남기면 어김없이 찾아오는 연례 행사",
-   "published": "2026-12-09T10:18:33+00:00",
-   "url": "https://www.youtube.com/watch?v=NlUufh7DJPs",
-   "shorts": false,
-   "views": 43405,
-   "likes": 954,
-   "viewsGain": 12,
-   "isNew": false,
-   "median": 75670,
-   "multiple": 0.6
   }
  ],
  "viral": [
   {
    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
-   "views": 364718,
+   "views": 368803,
    "multiple": 4.8,
    "shorts": false
   }
