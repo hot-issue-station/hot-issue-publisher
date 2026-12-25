@@ -3,20 +3,33 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-25T04:13+09:00",
+ "checkedAt": "2026-12-25T20:59+09:00",
  "videos": [
+  {
+   "id": "6Tvh-8o7JDA",
+   "title": "“과자 하나에 웃돈까지?” 없어서 못판다는 ‘맛피아 감자스틱’... 대체 뭐가 다를까?",
+   "published": "2026-12-25T08:00:19+00:00",
+   "url": "https://www.youtube.com/watch?v=6Tvh-8o7JDA",
+   "shorts": false,
+   "views": 11988,
+   "likes": 143,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 82559.5,
+   "multiple": 0.1
+  },
   {
    "id": "hcM68HTkMoU",
    "title": "2030세대 ‘거지맵’ 열풍… 지자체의 ‘청년 밥 먹이기 대작전’ / 14F",
    "published": "2026-12-24T09:15:57+00:00",
    "url": "https://www.youtube.com/watch?v=hcM68HTkMoU",
    "shorts": false,
-   "views": 22501,
-   "likes": 163,
-   "viewsGain": 2632,
+   "views": 32785,
+   "likes": 221,
+   "viewsGain": 10284,
    "isNew": false,
-   "median": 81867.5,
-   "multiple": 0.3
+   "median": 82559.5,
+   "multiple": 0.4
   },
   {
    "id": "NzP7rA5ofjo",
@@ -24,11 +37,11 @@
    "published": "2026-12-23T09:56:38+00:00",
    "url": "https://www.youtube.com/watch?v=NzP7rA5ofjo",
    "shorts": false,
-   "views": 22769,
-   "likes": 109,
-   "viewsGain": 341,
+   "views": 24317,
+   "likes": 121,
+   "viewsGain": 1548,
    "isNew": false,
-   "median": 81867.5,
+   "median": 82559.5,
    "multiple": 0.3
   },
   {
@@ -37,12 +50,12 @@
    "published": "2026-12-23T08:30:04+00:00",
    "url": "https://www.youtube.com/watch?v=imbqzcZn7dk",
    "shorts": false,
-   "views": 274684,
-   "likes": 1383,
-   "viewsGain": 6971,
+   "views": 309522,
+   "likes": 1504,
+   "viewsGain": 34838,
    "isNew": false,
-   "median": 81867.5,
-   "multiple": 3.4
+   "median": 82559.5,
+   "multiple": 3.7
   },
   {
    "id": "l_ncmGAbK0I",
@@ -50,12 +63,12 @@
    "published": "2026-12-22T09:24:57+00:00",
    "url": "https://www.youtube.com/watch?v=l_ncmGAbK0I",
    "shorts": false,
-   "views": 101753,
-   "likes": 457,
-   "viewsGain": 686,
+   "views": 104606,
+   "likes": 464,
+   "viewsGain": 2853,
    "isNew": false,
-   "median": 81867.5,
-   "multiple": 1.2
+   "median": 82559.5,
+   "multiple": 1.3
   },
   {
    "id": "SScSklnPTdk",
@@ -63,11 +76,11 @@
    "published": "2026-12-22T08:30:24+00:00",
    "url": "https://www.youtube.com/watch?v=SScSklnPTdk",
    "shorts": false,
-   "views": 30165,
-   "likes": 162,
-   "viewsGain": 642,
+   "views": 32544,
+   "likes": 171,
+   "viewsGain": 2379,
    "isNew": false,
-   "median": 81867.5,
+   "median": 82559.5,
    "multiple": 0.4
   },
   {
@@ -76,11 +89,11 @@
    "published": "2026-12-21T10:00:11+00:00",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
    "shorts": false,
-   "views": 202629,
-   "likes": 716,
-   "viewsGain": 545,
+   "views": 206221,
+   "likes": 734,
+   "viewsGain": 3592,
    "isNew": false,
-   "median": 81867.5,
+   "median": 82559.5,
    "multiple": 2.5
   },
   {
@@ -89,11 +102,11 @@
    "published": "2026-12-21T09:25:09+00:00",
    "url": "https://www.youtube.com/watch?v=SaoPCZH0SEs",
    "shorts": false,
-   "views": 106883,
-   "likes": 308,
-   "viewsGain": 108,
+   "views": 107479,
+   "likes": 312,
+   "viewsGain": 596,
    "isNew": false,
-   "median": 81867.5,
+   "median": 82559.5,
    "multiple": 1.3
   },
   {
@@ -102,11 +115,11 @@
    "published": "2026-12-19T04:00:24+00:00",
    "url": "https://www.youtube.com/shorts/5yEhD_1kiZI",
    "shorts": true,
-   "views": 9998,
-   "likes": 85,
-   "viewsGain": 35,
+   "views": 10064,
+   "likes": 87,
+   "viewsGain": 66,
    "isNew": false,
-   "median": 14942,
+   "median": 14989,
    "multiple": 0.7
   },
   {
@@ -115,11 +128,11 @@
    "published": "2026-12-18T23:00:24+00:00",
    "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
    "shorts": true,
-   "views": 22144,
+   "views": 22200,
    "likes": 176,
-   "viewsGain": 26,
+   "viewsGain": 56,
    "isNew": false,
-   "median": 14942,
+   "median": 14989,
    "multiple": 1.5
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-12-18T12:38:27+00:00",
    "url": "https://www.youtube.com/shorts/3t0EOFXz770",
    "shorts": true,
-   "views": 9032,
-   "likes": 299,
-   "viewsGain": 0,
+   "views": 9067,
+   "likes": 300,
+   "viewsGain": 35,
    "isNew": false,
-   "median": 14942,
+   "median": 14989,
    "multiple": 0.6
   },
   {
@@ -141,11 +154,11 @@
    "published": "2026-12-18T08:59:43+00:00",
    "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
    "shorts": false,
-   "views": 87066,
+   "views": 87524,
    "likes": 457,
-   "viewsGain": 30,
+   "viewsGain": 458,
    "isNew": false,
-   "median": 81867.5,
+   "median": 82559.5,
    "multiple": 1.1
   },
   {
@@ -154,11 +167,11 @@
    "published": "2026-12-18T07:00:17+00:00",
    "url": "https://www.youtube.com/watch?v=H36yPK9YjOw",
    "shorts": false,
-   "views": 76669,
-   "likes": 242,
-   "viewsGain": 0,
+   "views": 77595,
+   "likes": 245,
+   "viewsGain": 926,
    "isNew": false,
-   "median": 81867.5,
+   "median": 82559.5,
    "multiple": 0.9
   },
   {
@@ -167,11 +180,11 @@
    "published": "2026-12-18T03:00:23+00:00",
    "url": "https://www.youtube.com/shorts/0GMD7QTJlxU",
    "shorts": true,
-   "views": 14942,
+   "views": 14989,
    "likes": 82,
-   "viewsGain": 17,
+   "viewsGain": 47,
    "isNew": false,
-   "median": 14942,
+   "median": 14989,
    "multiple": 1.0
   },
   {
@@ -180,39 +193,26 @@
    "published": "2026-12-17T23:00:22+00:00",
    "url": "https://www.youtube.com/shorts/dDWS-uYku-U",
    "shorts": true,
-   "views": 17373,
+   "views": 17399,
    "likes": 104,
-   "viewsGain": 11,
+   "viewsGain": 26,
    "isNew": false,
-   "median": 14942,
+   "median": 14989,
    "multiple": 1.2
-  },
-  {
-   "id": "1f3uqGx-OFc",
-   "title": "지자체까지 출동!... 전국 곳곳 달리는 각양각색 ‘산타 버스’ / 14F",
-   "published": "2026-12-17T10:03:20+00:00",
-   "url": "https://www.youtube.com/watch?v=1f3uqGx-OFc",
-   "shorts": false,
-   "views": 39552,
-   "likes": 207,
-   "viewsGain": 82,
-   "isNew": false,
-   "median": 81867.5,
-   "multiple": 0.5
   }
  ],
  "viral": [
   {
    "title": "전국 157개 이마트·트레이더스 총집계! 2026 인기 위스키 TOP 10 | 주락이월드 / 14F",
    "url": "https://www.youtube.com/watch?v=imbqzcZn7dk",
-   "views": 274684,
-   "multiple": 3.4,
+   "views": 309522,
+   "multiple": 3.7,
    "shorts": false
   },
   {
    "title": "하인즈만 잘 되면 저 정말 바라는 거 없어요🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
-   "views": 202629,
+   "views": 206221,
    "multiple": 2.5,
    "shorts": false
   }

@@ -1,9 +1,25 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-25T11:53+09:00",
+ "checkedAt": "2026-12-25T20:59+09:00",
  "subscribers": "545만",
  "videos": [
+  {
+   "id": "zBM1VhYUY6E",
+   "title": "홍나현이 '콩팥'들에게 / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "7U597J3JXvk",
+   "title": "누가 제일 땀 많이 흘려요? #shorts  / 이슈의 서재",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "7FURmMyuXIY",
    "title": "영화만 본 사람? #shorts  / 이슈의 서재",
@@ -303,22 +319,6 @@
   {
    "id": "oiGhPbyYvdE",
    "title": "카리나·좌이유 밑 조희대 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "5IF7E1FbDhI",
-   "title": "차은우로 돈 벌기 어렵다? #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "brCoyLPLckI",
-   "title": "\"그 돈 엄마가 잘 모아놓을게\" #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",
