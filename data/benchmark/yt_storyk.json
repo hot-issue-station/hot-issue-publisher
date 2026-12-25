@@ -3,7 +3,7 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-25T20:59+09:00",
+ "checkedAt": "2026-12-26T01:49+09:00",
  "videos": [
   {
    "id": "OblETbaK1GE",
@@ -11,12 +11,12 @@
    "published": "2026-12-25T10:25:35+00:00",
    "url": "https://www.youtube.com/watch?v=OblETbaK1GE",
    "shorts": false,
-   "views": 2788,
-   "likes": 479,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 80849,
-   "multiple": 0.0
+   "views": 33722,
+   "likes": 883,
+   "viewsGain": 30934,
+   "isNew": false,
+   "median": 81380,
+   "multiple": 0.4
   },
   {
    "id": "I8zH4EEINNo",
@@ -24,12 +24,12 @@
    "published": "2026-12-24T10:23:01+00:00",
    "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
    "shorts": false,
-   "views": 120702,
-   "likes": 1213,
-   "viewsGain": 40945,
+   "views": 140347,
+   "likes": 1276,
+   "viewsGain": 19645,
    "isNew": false,
-   "median": 80849,
-   "multiple": 1.5
+   "median": 81380,
+   "multiple": 1.7
   },
   {
    "id": "3mqjze-UVq0",
@@ -37,11 +37,11 @@
    "published": "2026-12-23T10:09:55+00:00",
    "url": "https://www.youtube.com/watch?v=3mqjze-UVq0",
    "shorts": false,
-   "views": 35861,
-   "likes": 708,
-   "viewsGain": 445,
+   "views": 35955,
+   "likes": 710,
+   "viewsGain": 94,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 0.4
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-22T09:53:26+00:00",
    "url": "https://www.youtube.com/watch?v=r7Oz6pb-rzs",
    "shorts": false,
-   "views": 120874,
-   "likes": 1657,
-   "viewsGain": 1446,
+   "views": 121546,
+   "likes": 1660,
+   "viewsGain": 672,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 1.5
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-20T23:17:34+00:00",
    "url": "https://www.youtube.com/watch?v=OCjNAmMWUNc",
    "shorts": false,
-   "views": 122854,
-   "likes": 2029,
-   "viewsGain": 501,
+   "views": 123089,
+   "likes": 2030,
+   "viewsGain": 235,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 1.5
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-19T23:18:19+00:00",
    "url": "https://www.youtube.com/watch?v=wNXoMeXCUnE",
    "shorts": false,
-   "views": 33450,
+   "views": 33576,
    "likes": 632,
-   "viewsGain": 161,
+   "viewsGain": 126,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 0.4
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-19T10:24:29+00:00",
    "url": "https://www.youtube.com/watch?v=gwj08v1CWug",
    "shorts": false,
-   "views": 106642,
-   "likes": 1192,
-   "viewsGain": 1431,
+   "views": 107220,
+   "likes": 1193,
+   "viewsGain": 578,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 1.3
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-18T10:08:49+00:00",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
    "shorts": false,
-   "views": 153350,
-   "likes": 1628,
-   "viewsGain": 2498,
+   "views": 154629,
+   "likes": 1632,
+   "viewsGain": 1279,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 1.9
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-17T10:03:15+00:00",
    "url": "https://www.youtube.com/watch?v=wkucZM-RRW8",
    "shorts": false,
-   "views": 78943,
-   "likes": 1348,
-   "viewsGain": 512,
+   "views": 79363,
+   "likes": 1352,
+   "viewsGain": 420,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 1.0
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-16T10:32:24+00:00",
    "url": "https://www.youtube.com/watch?v=7tRd7_8tHVU",
    "shorts": false,
-   "views": 34460,
-   "likes": 759,
-   "viewsGain": 49,
+   "views": 34493,
+   "likes": 760,
+   "viewsGain": 33,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 0.4
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-15T10:27:25+00:00",
    "url": "https://www.youtube.com/watch?v=dxtaTI46H0w",
    "shorts": false,
-   "views": 86465,
-   "likes": 1533,
-   "viewsGain": 586,
+   "views": 86737,
+   "likes": 1535,
+   "viewsGain": 272,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 1.1
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-14T10:11:41+00:00",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
    "shorts": false,
-   "views": 372959,
-   "likes": 2742,
-   "viewsGain": 1756,
+   "views": 373288,
+   "likes": 2747,
+   "viewsGain": 329,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 4.6
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-13T09:21:29+00:00",
    "url": "https://www.youtube.com/watch?v=VK-F2COVjoQ",
    "shorts": false,
-   "views": 58583,
-   "likes": 1305,
-   "viewsGain": 383,
+   "views": 58756,
+   "likes": 1306,
+   "viewsGain": 173,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 0.7
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-12T10:10:52+00:00",
    "url": "https://www.youtube.com/watch?v=Gn-mchT84Bk",
    "shorts": false,
-   "views": 80849,
-   "likes": 1843,
-   "viewsGain": 654,
+   "views": 81380,
+   "likes": 1846,
+   "viewsGain": 531,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 1.0
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-11T09:44:21+00:00",
    "url": "https://www.youtube.com/watch?v=WqdTGW0xN0U",
    "shorts": false,
-   "views": 21410,
-   "likes": 457,
-   "viewsGain": 10,
+   "views": 21417,
+   "likes": 458,
+   "viewsGain": 7,
    "isNew": false,
-   "median": 80849,
+   "median": 81380,
    "multiple": 0.3
   }
  ],
@@ -205,7 +205,7 @@
   {
    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
-   "views": 372959,
+   "views": 373288,
    "multiple": 4.6,
    "shorts": false
   }

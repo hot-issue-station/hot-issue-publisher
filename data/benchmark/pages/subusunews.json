@@ -1,9 +1,17 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-25T20:59+09:00",
+ "checkedAt": "2026-12-26T01:49+09:00",
  "subscribers": "146만",
  "videos": [
+  {
+   "id": "O9G-do6TBr4",
+   "title": "산타가 산타가 아님 #크리스마스 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "aU95pODdo7M",
    "title": "메리 크리스마스! #크리스마스 #shorts #스브스뉴스",
@@ -311,14 +319,6 @@
   {
    "id": "CfOLsdnetWM",
    "title": "결혼식에 애인 데리고 온 민폐 하객 썰",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "94oA6EYLDus",
-   "title": "경조사비 정리하는 게 맞을까 아닐까",
    "views": null,
    "viewsText": "",
    "published": "",
