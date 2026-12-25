@@ -1,9 +1,17 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2026-12-25T04:13+09:00",
+ "checkedAt": "2026-12-25T11:53+09:00",
  "subscribers": "545만",
  "videos": [
+  {
+   "id": "7FURmMyuXIY",
+   "title": "영화만 본 사람? #shorts  / 이슈의 서재",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "QH9OkAc7Tso",
    "title": "'불꽃처럼 타오르고 싶어' / YTN",
@@ -311,14 +319,6 @@
   {
    "id": "brCoyLPLckI",
    "title": "\"그 돈 엄마가 잘 모아놓을게\" #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "-yWq0ts7CVs",
-   "title": "\"왜 만져요?\" #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",
