@@ -3,33 +3,59 @@
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
  "channelId": "UChlgI3UHCOnwUGzWzbJ3H5w",
- "checkedAt": "2026-12-27T00:53+09:00",
+ "checkedAt": "2026-12-27T02:49+09:00",
  "videos": [
   {
-   "id": "CLFoFzNphjo",
-   "title": "올겨울 최강 한파도 모자라 또?...전문가의 '청천벽력' 예고 [이슈픽] / YTN",
-   "published": "2026-12-26T07:42:34+00:00",
-   "url": "https://www.youtube.com/watch?v=CLFoFzNphjo",
+   "id": "kdcK7Fpcyg0",
+   "title": "'공공 앱'에도 당근과 채찍...'누수 예산' 막아라! / YTN",
+   "published": "2026-12-26T17:27:56+00:00",
+   "url": "https://www.youtube.com/watch?v=kdcK7Fpcyg0",
    "shorts": false,
-   "views": 6311,
-   "likes": 128,
+   "views": 20,
+   "likes": 0,
    "viewsGain": null,
    "isNew": true,
-   "median": 1136,
-   "multiple": 5.6
+   "median": 4664,
+   "multiple": 0.0
   },
   {
-   "id": "i9I4x3Mbki8",
-   "title": "\"미국 모든 책임져야 할 것\"...트럼프 결정에 중국 '대반격' 예고 [이슈픽] / YTN",
-   "published": "2026-12-26T06:52:28+00:00",
-   "url": "https://www.youtube.com/watch?v=i9I4x3Mbki8",
+   "id": "YC_MAbS6OEA",
+   "title": "참사 2년 만에 3번째 장례...유족, 정부 추모식 거부 / YTN",
+   "published": "2026-12-26T17:17:29+00:00",
+   "url": "https://www.youtube.com/watch?v=YC_MAbS6OEA",
    "shorts": false,
-   "views": 6965,
-   "likes": 55,
+   "views": 250,
+   "likes": 7,
    "viewsGain": null,
    "isNew": true,
-   "median": 1136,
-   "multiple": 6.1
+   "median": 4664,
+   "multiple": 0.1
+  },
+  {
+   "id": "_p-9j4Hr-sY",
+   "title": "희토류 광산에서 쏟아지는 중금속...죽어가는 메콩강 유역 / YTN",
+   "published": "2026-12-26T17:17:19+00:00",
+   "url": "https://www.youtube.com/watch?v=_p-9j4Hr-sY",
+   "shorts": false,
+   "views": 504,
+   "likes": 10,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 4664,
+   "multiple": 0.1
+  },
+  {
+   "id": "1JNi31G0yOM",
+   "title": "트럼프 관세 장벽 뚫은 K-푸드, 새해엔 미국인 일상 공략...\"가짜 한식 추방\" / YTN",
+   "published": "2026-12-26T16:17:14+00:00",
+   "url": "https://www.youtube.com/watch?v=1JNi31G0yOM",
+   "shorts": false,
+   "views": 1242,
+   "likes": 25,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 4664,
+   "multiple": 0.3
   },
   {
    "id": "JNx8xpZvSCw",
@@ -37,11 +63,11 @@
    "published": "2026-12-26T15:07:15+00:00",
    "url": "https://www.youtube.com/watch?v=JNx8xpZvSCw",
    "shorts": false,
-   "views": 1136,
-   "likes": 33,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
+   "views": 4664,
+   "likes": 53,
+   "viewsGain": 3528,
+   "isNew": false,
+   "median": 4664,
    "multiple": 1.0
   },
   {
@@ -50,12 +76,12 @@
    "published": "2026-12-26T15:02:42+00:00",
    "url": "https://www.youtube.com/watch?v=s506oY1iWUs",
    "shorts": false,
-   "views": 591,
-   "likes": 15,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 0.5
+   "views": 3534,
+   "likes": 24,
+   "viewsGain": 2943,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 0.8
   },
   {
    "id": "LD3pJ6fUqa0",
@@ -63,12 +89,12 @@
    "published": "2026-12-26T15:02:30+00:00",
    "url": "https://www.youtube.com/watch?v=LD3pJ6fUqa0",
    "shorts": false,
-   "views": 6511,
-   "likes": 426,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 5.7
+   "views": 26910,
+   "likes": 976,
+   "viewsGain": 20399,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 5.8
   },
   {
    "id": "N6zDsYYVSXA",
@@ -76,12 +102,12 @@
    "published": "2026-12-26T14:50:54+00:00",
    "url": "https://www.youtube.com/watch?v=N6zDsYYVSXA",
    "shorts": false,
-   "views": 26006,
-   "likes": 48,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 22.9
+   "views": 29617,
+   "likes": 51,
+   "viewsGain": 3611,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 6.4
   },
   {
    "id": "gyKfx-rPDTA",
@@ -89,12 +115,12 @@
    "published": "2026-12-26T14:32:01+00:00",
    "url": "https://www.youtube.com/watch?v=gyKfx-rPDTA",
    "shorts": false,
-   "views": 6804,
-   "likes": 332,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 6.0
+   "views": 20533,
+   "likes": 461,
+   "viewsGain": 13729,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 4.4
   },
   {
    "id": "M4XZ1tsgZ00",
@@ -102,12 +128,12 @@
    "published": "2026-12-26T14:27:08+00:00",
    "url": "https://www.youtube.com/watch?v=M4XZ1tsgZ00",
    "shorts": false,
-   "views": 199,
-   "likes": 2,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 0.2
+   "views": 5240,
+   "likes": 3,
+   "viewsGain": 5041,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 1.1
   },
   {
    "id": "4SROdNQvTzc",
@@ -115,12 +141,12 @@
    "published": "2026-12-26T14:22:12+00:00",
    "url": "https://www.youtube.com/watch?v=4SROdNQvTzc",
    "shorts": false,
-   "views": 1011,
-   "likes": 25,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 0.9
+   "views": 10966,
+   "likes": 29,
+   "viewsGain": 9955,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 2.4
   },
   {
    "id": "28eZsllRvOE",
@@ -128,12 +154,12 @@
    "published": "2026-12-26T14:17:07+00:00",
    "url": "https://www.youtube.com/watch?v=28eZsllRvOE",
    "shorts": false,
-   "views": 773,
-   "likes": 24,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 0.7
+   "views": 4465,
+   "likes": 32,
+   "viewsGain": 3692,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 1.0
   },
   {
    "id": "g8LyZysOVuU",
@@ -141,12 +167,12 @@
    "published": "2026-12-26T14:14:24+00:00",
    "url": "https://www.youtube.com/watch?v=g8LyZysOVuU",
    "shorts": false,
-   "views": 616,
-   "likes": 24,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 0.5
+   "views": 4799,
+   "likes": 29,
+   "viewsGain": 4183,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 1.0
   },
   {
    "id": "V2D7Txn9mrU",
@@ -154,12 +180,12 @@
    "published": "2026-12-26T14:12:33+00:00",
    "url": "https://www.youtube.com/watch?v=V2D7Txn9mrU",
    "shorts": false,
-   "views": 5317,
-   "likes": 346,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 4.7
+   "views": 17412,
+   "likes": 369,
+   "viewsGain": 12095,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 3.7
   },
   {
    "id": "cK7WCf3otS8",
@@ -167,88 +193,48 @@
    "published": "2026-12-26T14:07:19+00:00",
    "url": "https://www.youtube.com/watch?v=cK7WCf3otS8",
    "shorts": false,
-   "views": 265,
+   "views": 3818,
    "likes": 3,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 0.2
-  },
-  {
-   "id": "xYYq0H5Ou20",
-   "title": "거부권마저 무력화되고 내각까지 분열...트럼프에 닥친 최대 고비 [에디터픽] / YTN",
-   "published": "2026-12-26T14:04:43+00:00",
-   "url": "https://www.youtube.com/watch?v=xYYq0H5Ou20",
-   "shorts": false,
-   "views": 120461,
-   "likes": 261,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 106.0
-  },
-  {
-   "id": "WJqm89KLTj0",
-   "title": "\"굴 안 먹어도 전파 가능\"...겨울철 노로바이러스 기승 / YTN",
-   "published": "2026-12-26T14:03:26+00:00",
-   "url": "https://www.youtube.com/watch?v=WJqm89KLTj0",
-   "shorts": false,
-   "views": 651,
-   "likes": 15,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 1136,
-   "multiple": 0.6
+   "viewsGain": 3553,
+   "isNew": false,
+   "median": 4664,
+   "multiple": 0.8
   }
  ],
  "viral": [
   {
-   "title": "거부권마저 무력화되고 내각까지 분열...트럼프에 닥친 최대 고비 [에디터픽] / YTN",
-   "url": "https://www.youtube.com/watch?v=xYYq0H5Ou20",
-   "views": 120461,
-   "multiple": 106.0,
-   "shorts": false
-  },
-  {
    "title": "하루 만에 기온 10도 넘게 곤두박질...최강 추위에 엎친 데 덮친 '눈폭탄' [에디터픽] / YTN",
    "url": "https://www.youtube.com/watch?v=N6zDsYYVSXA",
-   "views": 26006,
-   "multiple": 22.9,
-   "shorts": false
-  },
-  {
-   "title": "\"미국 모든 책임져야 할 것\"...트럼프 결정에 중국 '대반격' 예고 [이슈픽] / YTN",
-   "url": "https://www.youtube.com/watch?v=i9I4x3Mbki8",
-   "views": 6965,
-   "multiple": 6.1,
-   "shorts": false
-  },
-  {
-   "title": "중고교생까지 거리로...'탄핵 침묵' 대통령 의중은? / YTN",
-   "url": "https://www.youtube.com/watch?v=gyKfx-rPDTA",
-   "views": 6804,
-   "multiple": 6.0,
+   "views": 29617,
+   "multiple": 6.4,
    "shorts": false
   },
   {
    "title": "동국대 학생총회, 대법원장 탄핵소추 규탄안 가결 / YTN",
    "url": "https://www.youtube.com/watch?v=LD3pJ6fUqa0",
-   "views": 6511,
-   "multiple": 5.7,
+   "views": 26910,
+   "multiple": 5.8,
    "shorts": false
   },
   {
-   "title": "올겨울 최강 한파도 모자라 또?...전문가의 '청천벽력' 예고 [이슈픽] / YTN",
-   "url": "https://www.youtube.com/watch?v=CLFoFzNphjo",
-   "views": 6311,
-   "multiple": 5.6,
+   "title": "중고교생까지 거리로...'탄핵 침묵' 대통령 의중은? / YTN",
+   "url": "https://www.youtube.com/watch?v=gyKfx-rPDTA",
+   "views": 20533,
+   "multiple": 4.4,
    "shorts": false
   },
   {
    "title": "한파에도 거리 나선 학생들...동국대 학생총회 / YTN",
    "url": "https://www.youtube.com/watch?v=V2D7Txn9mrU",
-   "views": 5317,
-   "multiple": 4.7,
+   "views": 17412,
+   "multiple": 3.7,
+   "shorts": false
+  },
+  {
+   "title": "칩 막고 민간기술 군 투입...미, '중국 조준' 사이버 전략 / YTN",
+   "url": "https://www.youtube.com/watch?v=4SROdNQvTzc",
+   "views": 10966,
+   "multiple": 2.4,
    "shorts": false
   }
  ]
