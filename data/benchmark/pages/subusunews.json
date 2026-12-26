@@ -1,9 +1,17 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-26T20:30+09:00",
+ "checkedAt": "2026-12-27T00:53+09:00",
  "subscribers": "146만",
  "videos": [
+  {
+   "id": "LCaZreRRFUU",
+   "title": "스케이트+스키=? #스키 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "QxBBeFj6hms",
    "title": "AI야 넌 진짜 다 아는구나. #CES #shorts #스브스뉴스",
@@ -311,14 +319,6 @@
   {
    "id": "1rhdKb3ef10",
    "title": "명작 동화가 로봇&AI를 만나 현실 세계로? #로봇 #shorts #스브스뉴스",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "JXwDPtLyd1I",
-   "title": "관장님 퇴근길에 데리러 와주시면 안 됩니까? #성인태권도 #shorts #스브스뉴스",
    "views": null,
    "viewsText": "",
    "published": "",

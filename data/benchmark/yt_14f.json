@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-26T20:30+09:00",
+ "checkedAt": "2026-12-27T00:53+09:00",
  "videos": [
   {
    "id": "qaBVJWPqVPU",
@@ -11,12 +11,12 @@
    "published": "2026-12-26T03:00:09+00:00",
    "url": "https://www.youtube.com/shorts/qaBVJWPqVPU",
    "shorts": true,
-   "views": 8120,
-   "likes": 44,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 10136,
-   "multiple": 0.8
+   "views": 10081,
+   "likes": 49,
+   "viewsGain": 1961,
+   "isNew": false,
+   "median": 10162,
+   "multiple": 1.0
   },
   {
    "id": "6Tvh-8o7JDA",
@@ -24,11 +24,11 @@
    "published": "2026-12-25T08:00:19+00:00",
    "url": "https://www.youtube.com/watch?v=6Tvh-8o7JDA",
    "shorts": false,
-   "views": 34648,
-   "likes": 239,
-   "viewsGain": 4859,
+   "views": 36743,
+   "likes": 236,
+   "viewsGain": 2095,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 0.4
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-24T09:15:57+00:00",
    "url": "https://www.youtube.com/watch?v=hcM68HTkMoU",
    "shorts": false,
-   "views": 39553,
-   "likes": 248,
-   "viewsGain": 2957,
+   "views": 41040,
+   "likes": 251,
+   "viewsGain": 1487,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 0.5
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-23T09:56:38+00:00",
    "url": "https://www.youtube.com/watch?v=NzP7rA5ofjo",
    "shorts": false,
-   "views": 26037,
-   "likes": 130,
-   "viewsGain": 775,
+   "views": 26351,
+   "likes": 128,
+   "viewsGain": 314,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 0.3
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-23T08:30:04+00:00",
    "url": "https://www.youtube.com/watch?v=imbqzcZn7dk",
    "shorts": false,
-   "views": 347160,
-   "likes": 1629,
-   "viewsGain": 15437,
+   "views": 354780,
+   "likes": 1656,
+   "viewsGain": 7620,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 4.1
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-22T09:24:57+00:00",
    "url": "https://www.youtube.com/watch?v=l_ncmGAbK0I",
    "shorts": false,
-   "views": 107092,
+   "views": 107826,
    "likes": 472,
-   "viewsGain": 1049,
+   "viewsGain": 734,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 1.3
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-22T08:30:24+00:00",
    "url": "https://www.youtube.com/watch?v=SScSklnPTdk",
    "shorts": false,
-   "views": 35396,
-   "likes": 186,
-   "viewsGain": 1054,
+   "views": 35994,
+   "likes": 190,
+   "viewsGain": 598,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 0.4
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-21T10:00:11+00:00",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
    "shorts": false,
-   "views": 209590,
-   "likes": 757,
-   "viewsGain": 1959,
+   "views": 210362,
+   "likes": 758,
+   "viewsGain": 772,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 2.5
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-21T09:25:09+00:00",
    "url": "https://www.youtube.com/watch?v=SaoPCZH0SEs",
    "shorts": false,
-   "views": 108110,
+   "views": 108232,
    "likes": 314,
-   "viewsGain": 308,
+   "viewsGain": 122,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 1.3
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-19T04:00:24+00:00",
    "url": "https://www.youtube.com/shorts/5yEhD_1kiZI",
    "shorts": true,
-   "views": 10136,
+   "views": 10162,
    "likes": 87,
    "viewsGain": 26,
    "isNew": false,
-   "median": 10136,
+   "median": 10162,
    "multiple": 1.0
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-18T23:00:24+00:00",
    "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
    "shorts": true,
-   "views": 22263,
+   "views": 22326,
    "likes": 176,
-   "viewsGain": 28,
+   "viewsGain": 63,
    "isNew": false,
-   "median": 10136,
+   "median": 10162,
    "multiple": 2.2
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-18T12:38:27+00:00",
    "url": "https://www.youtube.com/shorts/3t0EOFXz770",
    "shorts": true,
-   "views": 9113,
+   "views": 9126,
    "likes": 300,
-   "viewsGain": 17,
+   "viewsGain": 13,
    "isNew": false,
-   "median": 10136,
+   "median": 10162,
    "multiple": 0.9
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-18T08:59:43+00:00",
    "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
    "shorts": false,
-   "views": 87959,
+   "views": 88018,
    "likes": 459,
-   "viewsGain": 173,
+   "viewsGain": 59,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 1.0
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-18T07:00:17+00:00",
    "url": "https://www.youtube.com/watch?v=H36yPK9YjOw",
    "shorts": false,
-   "views": 82728,
+   "views": 83006,
    "likes": 245,
-   "viewsGain": 646,
+   "viewsGain": 278,
    "isNew": false,
-   "median": 85343.5,
+   "median": 85512.0,
    "multiple": 1.0
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-18T03:00:23+00:00",
    "url": "https://www.youtube.com/shorts/0GMD7QTJlxU",
    "shorts": true,
-   "views": 15087,
+   "views": 15134,
    "likes": 82,
-   "viewsGain": 56,
+   "viewsGain": 47,
    "isNew": false,
-   "median": 10136,
+   "median": 10162,
    "multiple": 1.5
   }
  ],
@@ -205,21 +205,21 @@
   {
    "title": "전국 157개 이마트·트레이더스 총집계! 2026 인기 위스키 TOP 10 | 주락이월드 / 14F",
    "url": "https://www.youtube.com/watch?v=imbqzcZn7dk",
-   "views": 347160,
+   "views": 354780,
    "multiple": 4.1,
    "shorts": false
   },
   {
    "title": "하인즈만 잘 되면 저 정말 바라는 거 없어요🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
-   "views": 209590,
+   "views": 210362,
    "multiple": 2.5,
    "shorts": false
   },
   {
    "title": "미국 과학자들이 원폭 반대한 이유 #shorts",
    "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
-   "views": 22263,
+   "views": 22326,
    "multiple": 2.2,
    "shorts": true
   }
