@@ -301,5 +301,121 @@
     "gain": 422
    }
   ]
+ },
+ {
+  "at": "2026-12-26T11:44+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "imbqzcZn7dk",
+    "title": "전국 157개 이마트·트레이더스 총집계! 2026 인기 위스키 TOP 10 | 주락이월드 / 14F",
+    "views": 331723,
+    "gain": 8329
+   },
+   {
+    "id": "6Tvh-8o7JDA",
+    "title": "“과자 하나에 웃돈까지?” 없어서 못판다는 ‘맛피아 감자스틱’... 대체 뭐가 다를까?",
+    "views": 29789,
+    "gain": 3642
+   },
+   {
+    "id": "hcM68HTkMoU",
+    "title": "2030세대 ‘거지맵’ 열풍… 지자체의 ‘청년 밥 먹이기 대작전’ / 14F",
+    "views": 36596,
+    "gain": 1140
+   }
+  ]
+ },
+ {
+  "at": "2026-12-26T11:44+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "HVumFeDz9iQ",
+    "title": "[시즌2 마지막 화] 친누나가 유명 작가면 생기는 일ㅣ우리 사이엔 편지가 있다2 EP.16 이찬희",
+    "views": 58495,
+    "gain": 141
+   },
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 34897,
+    "gain": 15
+   },
+   {
+    "id": "7Y7XAARYwYY",
+    "title": "바닥에 드러누워도 사랑받던 어린 시절",
+    "views": 7915,
+    "gain": 15
+   }
+  ]
+ },
+ {
+  "at": "2026-12-26T11:44+09:00",
+  "key": "vstudio",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "at": "2026-12-26T11:44+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "vCNuWrmPPKU",
+    "title": "너 요즘 이상하다",
+    "views": 233474,
+    "gain": 24149
+   },
+   {
+    "id": "VsjTqfbL088",
+    "title": "미래를 위해 해지하지 마세요",
+    "views": 371624,
+    "gain": 10484
+   },
+   {
+    "id": "NZeiisiXLU4",
+    "title": "청약통장 유지하세요",
+    "views": 139315,
+    "gain": 5947
+   }
+  ]
+ },
+ {
+  "at": "2026-12-26T11:44+09:00",
+  "key": "ytn",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-26T11:44+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "I8zH4EEINNo",
+    "title": "손흥민 광신도 캐러거는 영국 최고의 독설가 - 다른 팀 선수가 아니라 토트넘 레전드로 존중",
+    "views": 160464,
+    "gain": 14833
+   },
+   {
+    "id": "OblETbaK1GE",
+    "title": "손흥민 영국 아이들의 우상 그 자체 -  토트넘 레전드이자 소년들의 추억이 된 동화",
+    "views": 46308,
+    "gain": 7821
+   },
+   {
+    "id": "RfSwDtor5CU",
+    "title": "손흥민 여전한 영국 위상과 반응 - 토트넘 팬들이 아직도  챔스 시절을 그리워하는 이유",
+    "views": 156206,
+    "gain": 1155
+   }
+  ]
  }
 ]
