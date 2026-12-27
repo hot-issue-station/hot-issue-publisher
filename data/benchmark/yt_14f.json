@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-27T02:49+09:00",
+ "checkedAt": "2026-12-27T11:14+09:00",
  "videos": [
   {
    "id": "qaBVJWPqVPU",
@@ -11,11 +11,11 @@
    "published": "2026-12-26T03:00:09+00:00",
    "url": "https://www.youtube.com/shorts/qaBVJWPqVPU",
    "shorts": true,
-   "views": 10917,
-   "likes": 52,
-   "viewsGain": 836,
+   "views": 13390,
+   "likes": 61,
+   "viewsGain": 2473,
    "isNew": false,
-   "median": 10917,
+   "median": 13390,
    "multiple": 1.0
   },
   {
@@ -24,11 +24,11 @@
    "published": "2026-12-25T08:00:19+00:00",
    "url": "https://www.youtube.com/watch?v=6Tvh-8o7JDA",
    "shorts": false,
-   "views": 37545,
-   "likes": 240,
-   "viewsGain": 802,
+   "views": 38737,
+   "likes": 241,
+   "viewsGain": 1192,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 0.4
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-24T09:15:57+00:00",
    "url": "https://www.youtube.com/watch?v=hcM68HTkMoU",
    "shorts": false,
-   "views": 41486,
-   "likes": 255,
-   "viewsGain": 446,
+   "views": 42469,
+   "likes": 258,
+   "viewsGain": 983,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 0.5
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-23T09:56:38+00:00",
    "url": "https://www.youtube.com/watch?v=NzP7rA5ofjo",
    "shorts": false,
-   "views": 26468,
-   "likes": 128,
-   "viewsGain": 117,
+   "views": 26608,
+   "likes": 127,
+   "viewsGain": 140,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 0.3
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-23T08:30:04+00:00",
    "url": "https://www.youtube.com/watch?v=imbqzcZn7dk",
    "shorts": false,
-   "views": 357871,
-   "likes": 1659,
-   "viewsGain": 3091,
+   "views": 362727,
+   "likes": 1677,
+   "viewsGain": 4856,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 4.1
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-22T09:24:57+00:00",
    "url": "https://www.youtube.com/watch?v=l_ncmGAbK0I",
    "shorts": false,
-   "views": 108015,
-   "likes": 473,
-   "viewsGain": 189,
+   "views": 108477,
+   "likes": 472,
+   "viewsGain": 462,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 1.2
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-22T08:30:24+00:00",
    "url": "https://www.youtube.com/watch?v=SScSklnPTdk",
    "shorts": false,
-   "views": 36378,
-   "likes": 192,
-   "viewsGain": 384,
+   "views": 37637,
+   "likes": 197,
+   "viewsGain": 1259,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 0.4
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-21T10:00:11+00:00",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
    "shorts": false,
-   "views": 210580,
-   "likes": 761,
-   "viewsGain": 218,
+   "views": 211106,
+   "likes": 760,
+   "viewsGain": 526,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 2.4
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-21T09:25:09+00:00",
    "url": "https://www.youtube.com/watch?v=SaoPCZH0SEs",
    "shorts": false,
-   "views": 108379,
+   "views": 108528,
    "likes": 314,
-   "viewsGain": 147,
+   "viewsGain": 149,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 1.2
   },
   {
@@ -128,12 +128,12 @@
    "published": "2026-12-19T04:00:24+00:00",
    "url": "https://www.youtube.com/shorts/5yEhD_1kiZI",
    "shorts": true,
-   "views": 10163,
+   "views": 10179,
    "likes": 87,
-   "viewsGain": 1,
+   "viewsGain": 16,
    "isNew": false,
-   "median": 10917,
-   "multiple": 0.9
+   "median": 13390,
+   "multiple": 0.8
   },
   {
    "id": "sEjStV3mLK4",
@@ -141,12 +141,12 @@
    "published": "2026-12-18T23:00:24+00:00",
    "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
    "shorts": true,
-   "views": 22329,
-   "likes": 176,
-   "viewsGain": 3,
+   "views": 22357,
+   "likes": 175,
+   "viewsGain": 28,
    "isNew": false,
-   "median": 10917,
-   "multiple": 2.0
+   "median": 13390,
+   "multiple": 1.7
   },
   {
    "id": "3t0EOFXz770",
@@ -154,12 +154,12 @@
    "published": "2026-12-18T12:38:27+00:00",
    "url": "https://www.youtube.com/shorts/3t0EOFXz770",
    "shorts": true,
-   "views": 9132,
+   "views": 9142,
    "likes": 300,
-   "viewsGain": 6,
+   "viewsGain": 10,
    "isNew": false,
-   "median": 10917,
-   "multiple": 0.8
+   "median": 13390,
+   "multiple": 0.7
   },
   {
    "id": "cQUAzrUIdnU",
@@ -167,11 +167,11 @@
    "published": "2026-12-18T08:59:43+00:00",
    "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
    "shorts": false,
-   "views": 88083,
-   "likes": 459,
-   "viewsGain": 65,
+   "views": 88140,
+   "likes": 458,
+   "viewsGain": 57,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 1.0
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-18T07:00:17+00:00",
    "url": "https://www.youtube.com/watch?v=H36yPK9YjOw",
    "shorts": false,
-   "views": 87423,
-   "likes": 245,
-   "viewsGain": 4417,
+   "views": 87470,
+   "likes": 244,
+   "viewsGain": 47,
    "isNew": false,
-   "median": 87753.0,
+   "median": 87805.0,
    "multiple": 1.0
   },
   {
@@ -193,35 +193,28 @@
    "published": "2026-12-18T03:00:23+00:00",
    "url": "https://www.youtube.com/shorts/0GMD7QTJlxU",
    "shorts": true,
-   "views": 15142,
-   "likes": 82,
-   "viewsGain": 8,
+   "views": 15168,
+   "likes": 81,
+   "viewsGain": 26,
    "isNew": false,
-   "median": 10917,
-   "multiple": 1.4
+   "median": 13390,
+   "multiple": 1.1
   }
  ],
  "viral": [
   {
    "title": "전국 157개 이마트·트레이더스 총집계! 2026 인기 위스키 TOP 10 | 주락이월드 / 14F",
    "url": "https://www.youtube.com/watch?v=imbqzcZn7dk",
-   "views": 357871,
+   "views": 362727,
    "multiple": 4.1,
    "shorts": false
   },
   {
    "title": "하인즈만 잘 되면 저 정말 바라는 거 없어요🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
-   "views": 210580,
+   "views": 211106,
    "multiple": 2.4,
    "shorts": false
-  },
-  {
-   "title": "미국 과학자들이 원폭 반대한 이유 #shorts",
-   "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
-   "views": 22329,
-   "multiple": 2.0,
-   "shorts": true
   }
  ]
 }
