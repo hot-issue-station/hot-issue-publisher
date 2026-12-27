@@ -3,7 +3,7 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-27T20:39+09:00",
+ "checkedAt": "2026-12-28T01:36+09:00",
  "videos": [
   {
    "id": "kvq7ePLZPeo",
@@ -11,12 +11,12 @@
    "published": "2026-12-27T09:17:21+00:00",
    "url": "https://www.youtube.com/watch?v=kvq7ePLZPeo",
    "shorts": false,
-   "views": 8360,
-   "likes": 607,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 81688,
-   "multiple": 0.1
+   "views": 46632,
+   "likes": 935,
+   "viewsGain": 38272,
+   "isNew": false,
+   "median": 81990,
+   "multiple": 0.6
   },
   {
    "id": "UVfbvqsLv8g",
@@ -24,12 +24,12 @@
    "published": "2026-12-26T08:49:18+00:00",
    "url": "https://www.youtube.com/watch?v=UVfbvqsLv8g",
    "shorts": false,
-   "views": 69135,
-   "likes": 1027,
-   "viewsGain": 7378,
+   "views": 69913,
+   "likes": 1036,
+   "viewsGain": 778,
    "isNew": false,
-   "median": 81688,
-   "multiple": 0.8
+   "median": 81990,
+   "multiple": 0.9
   },
   {
    "id": "OblETbaK1GE",
@@ -37,11 +37,11 @@
    "published": "2026-12-25T10:25:35+00:00",
    "url": "https://www.youtube.com/watch?v=OblETbaK1GE",
    "shorts": false,
-   "views": 64990,
-   "likes": 1274,
-   "viewsGain": 2454,
+   "views": 66109,
+   "likes": 1278,
+   "viewsGain": 1119,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 0.8
   },
   {
@@ -50,12 +50,12 @@
    "published": "2026-12-24T10:23:01+00:00",
    "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
    "shorts": false,
-   "views": 211911,
-   "likes": 1448,
-   "viewsGain": 8905,
+   "views": 217480,
+   "likes": 1458,
+   "viewsGain": 5569,
    "isNew": false,
-   "median": 81688,
-   "multiple": 2.6
+   "median": 81990,
+   "multiple": 2.7
   },
   {
    "id": "3mqjze-UVq0",
@@ -63,11 +63,11 @@
    "published": "2026-12-23T10:09:55+00:00",
    "url": "https://www.youtube.com/watch?v=3mqjze-UVq0",
    "shorts": false,
-   "views": 36710,
+   "views": 36753,
    "likes": 716,
-   "viewsGain": 141,
+   "viewsGain": 43,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 0.4
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-22T09:53:26+00:00",
    "url": "https://www.youtube.com/watch?v=r7Oz6pb-rzs",
    "shorts": false,
-   "views": 130202,
-   "likes": 1694,
-   "viewsGain": 3590,
+   "views": 131135,
+   "likes": 1697,
+   "viewsGain": 933,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 1.6
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-20T23:17:34+00:00",
    "url": "https://www.youtube.com/watch?v=OCjNAmMWUNc",
    "shorts": false,
-   "views": 125001,
+   "views": 125177,
    "likes": 2040,
-   "viewsGain": 368,
+   "viewsGain": 176,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 1.5
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-19T23:18:19+00:00",
    "url": "https://www.youtube.com/watch?v=wNXoMeXCUnE",
    "shorts": false,
-   "views": 34138,
-   "likes": 634,
-   "viewsGain": 138,
+   "views": 34208,
+   "likes": 636,
+   "viewsGain": 70,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 0.4
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-19T10:24:29+00:00",
    "url": "https://www.youtube.com/watch?v=gwj08v1CWug",
    "shorts": false,
-   "views": 114221,
+   "views": 114933,
    "likes": 1236,
-   "viewsGain": 2679,
+   "viewsGain": 712,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 1.4
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-18T10:08:49+00:00",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
    "shorts": false,
-   "views": 161913,
-   "likes": 1666,
-   "viewsGain": 1328,
+   "views": 162745,
+   "likes": 1668,
+   "viewsGain": 832,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 2.0
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-17T10:03:15+00:00",
    "url": "https://www.youtube.com/watch?v=wkucZM-RRW8",
    "shorts": false,
-   "views": 81688,
+   "views": 81990,
    "likes": 1371,
-   "viewsGain": 714,
+   "viewsGain": 302,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 1.0
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-16T10:32:24+00:00",
    "url": "https://www.youtube.com/watch?v=7tRd7_8tHVU",
    "shorts": false,
-   "views": 34650,
+   "views": 34679,
    "likes": 761,
-   "viewsGain": 33,
+   "viewsGain": 29,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 0.4
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-15T10:27:25+00:00",
    "url": "https://www.youtube.com/watch?v=dxtaTI46H0w",
    "shorts": false,
-   "views": 88838,
+   "views": 89180,
    "likes": 1549,
-   "viewsGain": 734,
+   "viewsGain": 342,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 1.1
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-14T10:11:41+00:00",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
    "shorts": false,
-   "views": 377406,
-   "likes": 2760,
-   "viewsGain": 830,
+   "views": 377853,
+   "likes": 2761,
+   "viewsGain": 447,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 4.6
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-13T09:21:29+00:00",
    "url": "https://www.youtube.com/watch?v=VK-F2COVjoQ",
    "shorts": false,
-   "views": 59751,
+   "views": 59877,
    "likes": 1309,
-   "viewsGain": 104,
+   "viewsGain": 126,
    "isNew": false,
-   "median": 81688,
+   "median": 81990,
    "multiple": 0.7
   }
  ],
@@ -205,21 +205,21 @@
   {
    "title": "김민수 레인저스 우승 원맨쇼 현지 반응 - 이적 후 18경기 무패 끝에 경이로운 여정",
    "url": "https://www.youtube.com/watch?v=OR4X2I57MQs",
-   "views": 377406,
+   "views": 377853,
    "multiple": 4.6,
    "shorts": false
   },
   {
    "title": "손흥민 광신도 캐러거는 영국 최고의 독설가 - 다른 팀 선수가 아니라 토트넘 레전드로 존중",
    "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
-   "views": 211911,
-   "multiple": 2.6,
+   "views": 217480,
+   "multiple": 2.7,
    "shorts": false
   },
   {
    "title": "손흥민 여전한 영국 위상과 반응 - 토트넘 팬들이 아직도  챔스 시절을 그리워하는 이유",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
-   "views": 161913,
+   "views": 162745,
    "multiple": 2.0,
    "shorts": false
   }
