@@ -445,5 +445,165 @@
     "gain": 863
    }
   ]
+ },
+ {
+  "at": "2026-12-28T22:58+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [
+   "WNJ_OfjLpZ8",
+   "6txyN9newJo"
+  ],
+  "top": [
+   {
+    "id": "imbqzcZn7dk",
+    "title": "전국 157개 이마트·트레이더스 총집계! 2026 인기 위스키 TOP 10 | 주락이월드 / 14F",
+    "views": 401554,
+    "gain": 10665
+   },
+   {
+    "id": "hcM68HTkMoU",
+    "title": "2030세대 ‘거지맵’ 열풍… 지자체의 ‘청년 밥 먹이기 대작전’ / 14F",
+    "views": 49657,
+    "gain": 2458
+   },
+   {
+    "id": "AmHNkXJmGRA",
+    "title": "하인즈만 잘 되면 저 정말 바라는 거 없어요🥄ㅣ돈슐랭 / 14F",
+    "views": 217600,
+    "gain": 2256
+   }
+  ]
+ },
+ {
+  "at": "2026-12-28T22:58+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "HVumFeDz9iQ",
+    "title": "[시즌2 마지막 화] 친누나가 유명 작가면 생기는 일ㅣ우리 사이엔 편지가 있다2 EP.16 이찬희",
+    "views": 59751,
+    "gain": 287
+   },
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 35653,
+    "gain": 61
+   },
+   {
+    "id": "-PHLEpuwB3U",
+    "title": "운문형 인간이 가지고 있는 특징",
+    "views": 6279,
+    "gain": 29
+   }
+  ]
+ },
+ {
+  "at": "2026-12-28T22:58+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-28T22:58+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [
+   "nj37kUh2XR0"
+  ],
+  "top": [
+   {
+    "id": "qkhqxY8GHXA",
+    "title": "산타 카리나 차렷",
+    "views": 249281,
+    "gain": 13370
+   },
+   {
+    "id": "vCNuWrmPPKU",
+    "title": "너 요즘 이상하다",
+    "views": 310869,
+    "gain": 12960
+   },
+   {
+    "id": "VsjTqfbL088",
+    "title": "미래를 위해 해지하지 마세요",
+    "views": 472262,
+    "gain": 12680
+   }
+  ]
+ },
+ {
+  "at": "2026-12-28T22:58+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "LfquyQTEmM8",
+   "Kb17CniJ9sE",
+   "EIg5IaODJtQ",
+   "2SmyngFMYKA",
+   "KwKTi0ArsxE",
+   "8WUOUgYesWo",
+   "T1UzZHgl0-s",
+   "Ryi3XXRe4OE",
+   "OFZ9yNrmigc",
+   "IO6wfCUjnw8",
+   "84sRVTCm_zk",
+   "eV88kM0fSKc",
+   "2wDIyDvmteY",
+   "VnM8tOG-JmE",
+   "z1vz0nQJeHs"
+  ],
+  "top": [
+   {
+    "id": "z1vz0nQJeHs",
+    "title": "[속보] 트럼프 \"쿠바 공습, 완전히 성공적\" / YTN",
+    "views": 199699,
+    "gain": null
+   },
+   {
+    "id": "OFZ9yNrmigc",
+    "title": "미국, 쿠바 전격 공습...쿠바 \"확전 피할 것\" / YTN",
+    "views": 5871,
+    "gain": null
+   },
+   {
+    "id": "Kb17CniJ9sE",
+    "title": "미군, 쿠바 군사시설·조선소 파괴…중국 겨냥한 칼 빼들었나 '폭풍전야' [이슈픽] / YTN",
+    "views": 2083,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-28T22:58+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [
+   "ADEDh00y3Hg"
+  ],
+  "top": [
+   {
+    "id": "I8zH4EEINNo",
+    "title": "손흥민 광신도 캐러거는 영국 최고의 독설가 - 다른 팀 선수가 아니라 토트넘 레전드로 존중",
+    "views": 228773,
+    "gain": 6780
+   },
+   {
+    "id": "kvq7ePLZPeo",
+    "title": "김민수 5경기 4골 미친 득점력 현지 반응 - 레인저스 팬의 상상을 초월하는 극찬",
+    "views": 59202,
+    "gain": 4694
+   },
+   {
+    "id": "gwj08v1CWug",
+    "title": "김민수 치솟는 가치 영국 기자 반응 - 레인저스의 신입생에서 유럽의 폭격기가 되는 여정",
+    "views": 117499,
+    "gain": 1522
+   }
+  ]
  }
 ]

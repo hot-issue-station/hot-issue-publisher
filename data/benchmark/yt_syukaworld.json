@@ -3,19 +3,32 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-28T11:39+09:00",
+ "checkedAt": "2026-12-28T22:58+09:00",
  "videos": [
+  {
+   "id": "nj37kUh2XR0",
+   "title": "킬각도기",
+   "published": "2026-12-28T08:00:18+00:00",
+   "url": "https://www.youtube.com/shorts/nj37kUh2XR0",
+   "shorts": true,
+   "views": 39976,
+   "likes": 636,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 174631,
+   "multiple": 0.2
+  },
   {
    "id": "qkhqxY8GHXA",
    "title": "산타 카리나 차렷",
    "published": "2026-12-26T09:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=qkhqxY8GHXA",
    "shorts": false,
-   "views": 235911,
-   "likes": 1911,
-   "viewsGain": 6003,
+   "views": 249281,
+   "likes": 1955,
+   "viewsGain": 13370,
    "isNew": false,
-   "median": 174485.0,
+   "median": 180890.0,
    "multiple": 1.4
   },
   {
@@ -24,11 +37,11 @@
    "published": "2026-12-26T08:00:36+00:00",
    "url": "https://www.youtube.com/shorts/pqq8pvb1WOg",
    "shorts": true,
-   "views": 238062,
-   "likes": 1723,
-   "viewsGain": 4448,
+   "views": 246210,
+   "likes": 1754,
+   "viewsGain": 8148,
    "isNew": false,
-   "median": 169648,
+   "median": 174631,
    "multiple": 1.4
   },
   {
@@ -37,11 +50,11 @@
    "published": "2026-12-26T03:00:28+00:00",
    "url": "https://www.youtube.com/shorts/7E7MLpAIIxk",
    "shorts": true,
-   "views": 256261,
-   "likes": 2445,
-   "viewsGain": 1900,
+   "views": 259821,
+   "likes": 2473,
+   "viewsGain": 3560,
    "isNew": false,
-   "median": 169648,
+   "median": 174631,
    "multiple": 1.5
   },
   {
@@ -50,11 +63,11 @@
    "published": "2026-12-25T08:00:34+00:00",
    "url": "https://www.youtube.com/shorts/vCNuWrmPPKU",
    "shorts": true,
-   "views": 297909,
-   "likes": 3633,
-   "viewsGain": 4780,
+   "views": 310869,
+   "likes": 3758,
+   "viewsGain": 12960,
    "isNew": false,
-   "median": 169648,
+   "median": 174631,
    "multiple": 1.8
   },
   {
@@ -63,11 +76,11 @@
    "published": "2026-12-24T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=LftRTVSG0-Q",
    "shorts": false,
-   "views": 178961,
-   "likes": 1747,
-   "viewsGain": 1505,
+   "views": 183861,
+   "likes": 1781,
+   "viewsGain": 4900,
    "isNew": false,
-   "median": 174485.0,
+   "median": 180890.0,
    "multiple": 1.0
   },
   {
@@ -76,11 +89,11 @@
    "published": "2026-12-24T08:41:25+00:00",
    "url": "https://www.youtube.com/shorts/3A0_K8TygvA",
    "shorts": true,
-   "views": 83078,
-   "likes": 685,
-   "viewsGain": 1040,
+   "views": 84903,
+   "likes": 702,
+   "viewsGain": 1825,
    "isNew": false,
-   "median": 169648,
+   "median": 174631,
    "multiple": 0.5
   },
   {
@@ -89,11 +102,11 @@
    "published": "2026-12-24T07:17:10+00:00",
    "url": "https://www.youtube.com/shorts/hHdptwYBs7M",
    "shorts": true,
-   "views": 89624,
-   "likes": 752,
-   "viewsGain": 1090,
+   "views": 91518,
+   "likes": 770,
+   "viewsGain": 1894,
    "isNew": false,
-   "median": 169648,
+   "median": 174631,
    "multiple": 0.5
   },
   {
@@ -102,11 +115,11 @@
    "published": "2026-12-24T06:39:09+00:00",
    "url": "https://www.youtube.com/watch?v=iYNCyZ3GGY0",
    "shorts": false,
-   "views": 100420,
-   "likes": 822,
-   "viewsGain": 210,
+   "views": 101183,
+   "likes": 827,
+   "viewsGain": 763,
    "isNew": false,
-   "median": 174485.0,
+   "median": 180890.0,
    "multiple": 0.6
   },
   {
@@ -115,11 +128,11 @@
    "published": "2026-12-24T03:30:23+00:00",
    "url": "https://www.youtube.com/shorts/NZeiisiXLU4",
    "shorts": true,
-   "views": 169648,
-   "likes": 1160,
-   "viewsGain": 2533,
+   "views": 174631,
+   "likes": 1194,
+   "viewsGain": 4983,
    "isNew": false,
-   "median": 169648,
+   "median": 174631,
    "multiple": 1.0
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-12-23T09:00:16+00:00",
    "url": "https://www.youtube.com/watch?v=VsjTqfbL088",
    "shorts": false,
-   "views": 459582,
-   "likes": 1751,
-   "viewsGain": 5975,
+   "views": 472262,
+   "likes": 1785,
+   "viewsGain": 12680,
    "isNew": false,
-   "median": 174485.0,
+   "median": 180890.0,
    "multiple": 2.6
   },
   {
@@ -141,11 +154,11 @@
    "published": "2026-12-23T06:36:57+00:00",
    "url": "https://www.youtube.com/watch?v=Ijjj6KPtX8o",
    "shorts": false,
-   "views": 87700,
-   "likes": 915,
-   "viewsGain": 101,
+   "views": 87995,
+   "likes": 918,
+   "viewsGain": 295,
    "isNew": false,
-   "median": 174485.0,
+   "median": 180890.0,
    "multiple": 0.5
   },
   {
@@ -154,11 +167,11 @@
    "published": "2026-12-22T09:30:08+00:00",
    "url": "https://www.youtube.com/watch?v=YxV4qT9rdVo",
    "shorts": false,
-   "views": 170009,
-   "likes": 1053,
-   "viewsGain": 3259,
+   "views": 177919,
+   "likes": 1081,
+   "viewsGain": 7910,
    "isNew": false,
-   "median": 174485.0,
+   "median": 180890.0,
    "multiple": 1.0
   },
   {
@@ -167,11 +180,11 @@
    "published": "2026-12-22T06:47:42+00:00",
    "url": "https://www.youtube.com/watch?v=AAospl4faeA",
    "shorts": false,
-   "views": 94735,
-   "likes": 661,
-   "viewsGain": 74,
+   "views": 94905,
+   "likes": 663,
+   "viewsGain": 170,
    "isNew": false,
-   "median": 174485.0,
+   "median": 180890.0,
    "multiple": 0.5
   },
   {
@@ -180,32 +193,19 @@
    "published": "2026-12-19T09:00:39+00:00",
    "url": "https://www.youtube.com/watch?v=k079ktZF5F8",
    "shorts": false,
-   "views": 313591,
-   "likes": 1641,
-   "viewsGain": 477,
+   "views": 315132,
+   "likes": 1646,
+   "viewsGain": 1541,
    "isNew": false,
-   "median": 174485.0,
-   "multiple": 1.8
-  },
-  {
-   "id": "48TMFAWNBJk",
-   "title": "미국 출장 앞둔 PD들 영어 수준",
-   "published": "2026-12-19T03:05:52+00:00",
-   "url": "https://www.youtube.com/shorts/48TMFAWNBJk",
-   "shorts": true,
-   "views": 162730,
-   "likes": 1144,
-   "viewsGain": 153,
-   "isNew": false,
-   "median": 169648,
-   "multiple": 1.0
+   "median": 180890.0,
+   "multiple": 1.7
   }
  ],
  "viral": [
   {
    "title": "미래를 위해 해지하지 마세요",
    "url": "https://www.youtube.com/watch?v=VsjTqfbL088",
-   "views": 459582,
+   "views": 472262,
    "multiple": 2.6,
    "shorts": false
   }
