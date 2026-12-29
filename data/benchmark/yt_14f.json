@@ -3,20 +3,59 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-29T07:56+09:00",
+ "checkedAt": "2026-12-29T22:22+09:00",
  "videos": [
+  {
+   "id": "iYQlUI--iLY",
+   "title": "사주 봐주고 뽑기까지 하는 요즘 편의점 근황 / 14F",
+   "published": "2026-12-29T09:35:26+00:00",
+   "url": "https://www.youtube.com/watch?v=iYQlUI--iLY",
+   "shorts": false,
+   "views": 8796,
+   "likes": 92,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 52737,
+   "multiple": 0.2
+  },
+  {
+   "id": "9zxMLC4h0sc",
+   "title": "벚꽃 피고 폭우 쏟아지는 겨울?! 기상청이 밝힌 이상기후의 진짜 원인 | 선발대 / 14F",
+   "published": "2026-12-29T09:00:14+00:00",
+   "url": "https://www.youtube.com/watch?v=9zxMLC4h0sc",
+   "shorts": false,
+   "views": 11234,
+   "likes": 133,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 52737,
+   "multiple": 0.2
+  },
+  {
+   "id": "Ufp85RTlQNc",
+   "title": "반도체 호황이라는데… 왜 내 지갑은 그대로일까? (김광석X김덕진) ㅣ10분 토론",
+   "published": "2026-12-29T08:30:05+00:00",
+   "url": "https://www.youtube.com/watch?v=Ufp85RTlQNc",
+   "shorts": false,
+   "views": 10361,
+   "likes": 74,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 52737,
+   "multiple": 0.2
+  },
   {
    "id": "WNJ_OfjLpZ8",
    "title": "진짜 AI 맞아?... GPT 테마 뒤에 숨은 ‘가짜 AI’ 정체 / 14F",
    "published": "2026-12-28T09:30:22+00:00",
    "url": "https://www.youtube.com/watch?v=WNJ_OfjLpZ8",
    "shorts": false,
-   "views": 26305,
-   "likes": 142,
-   "viewsGain": 1130,
+   "views": 37127,
+   "likes": 177,
+   "viewsGain": 10822,
    "isNew": false,
-   "median": 88655,
-   "multiple": 0.3
+   "median": 52737,
+   "multiple": 0.7
   },
   {
    "id": "6txyN9newJo",
@@ -24,12 +63,12 @@
    "published": "2026-12-28T09:00:00+00:00",
    "url": "https://www.youtube.com/watch?v=6txyN9newJo",
    "shorts": false,
-   "views": 91538,
-   "likes": 533,
-   "viewsGain": 3170,
+   "views": 147457,
+   "likes": 740,
+   "viewsGain": 55919,
    "isNew": false,
-   "median": 88655,
-   "multiple": 1.0
+   "median": 52737,
+   "multiple": 2.8
   },
   {
    "id": "qaBVJWPqVPU",
@@ -37,12 +76,12 @@
    "published": "2026-12-26T03:00:09+00:00",
    "url": "https://www.youtube.com/shorts/qaBVJWPqVPU",
    "shorts": true,
-   "views": 18739,
-   "likes": 76,
-   "viewsGain": 145,
+   "views": 20000,
+   "likes": 78,
+   "viewsGain": 1261,
    "isNew": false,
-   "median": 14526.0,
-   "multiple": 1.3
+   "median": null,
+   "multiple": null
   },
   {
    "id": "6Tvh-8o7JDA",
@@ -50,12 +89,12 @@
    "published": "2026-12-25T08:00:19+00:00",
    "url": "https://www.youtube.com/watch?v=6Tvh-8o7JDA",
    "shorts": false,
-   "views": 49154,
-   "likes": 260,
-   "viewsGain": 76,
+   "views": 52737,
+   "likes": 263,
+   "viewsGain": 3583,
    "isNew": false,
-   "median": 88655,
-   "multiple": 0.6
+   "median": 52737,
+   "multiple": 1.0
   },
   {
    "id": "hcM68HTkMoU",
@@ -63,12 +102,12 @@
    "published": "2026-12-24T09:15:57+00:00",
    "url": "https://www.youtube.com/watch?v=hcM68HTkMoU",
    "shorts": false,
-   "views": 50654,
-   "likes": 293,
-   "viewsGain": 62,
+   "views": 53384,
+   "likes": 308,
+   "viewsGain": 2730,
    "isNew": false,
-   "median": 88655,
-   "multiple": 0.6
+   "median": 52737,
+   "multiple": 1.0
   },
   {
    "id": "NzP7rA5ofjo",
@@ -76,12 +115,12 @@
    "published": "2026-12-23T09:56:38+00:00",
    "url": "https://www.youtube.com/watch?v=NzP7rA5ofjo",
    "shorts": false,
-   "views": 27985,
-   "likes": 136,
-   "viewsGain": 34,
+   "views": 28261,
+   "likes": 139,
+   "viewsGain": 276,
    "isNew": false,
-   "median": 88655,
-   "multiple": 0.3
+   "median": 52737,
+   "multiple": 0.5
   },
   {
    "id": "imbqzcZn7dk",
@@ -89,12 +128,12 @@
    "published": "2026-12-23T08:30:04+00:00",
    "url": "https://www.youtube.com/watch?v=imbqzcZn7dk",
    "shorts": false,
-   "views": 410155,
-   "likes": 1803,
-   "viewsGain": 428,
+   "views": 418964,
+   "likes": 1827,
+   "viewsGain": 8809,
    "isNew": false,
-   "median": 88655,
-   "multiple": 4.6
+   "median": 52737,
+   "multiple": 7.9
   },
   {
    "id": "l_ncmGAbK0I",
@@ -102,12 +141,12 @@
    "published": "2026-12-22T09:24:57+00:00",
    "url": "https://www.youtube.com/watch?v=l_ncmGAbK0I",
    "shorts": false,
-   "views": 112001,
-   "likes": 479,
-   "viewsGain": 22,
+   "views": 112349,
+   "likes": 482,
+   "viewsGain": 348,
    "isNew": false,
-   "median": 88655,
-   "multiple": 1.3
+   "median": 52737,
+   "multiple": 2.1
   },
   {
    "id": "SScSklnPTdk",
@@ -115,12 +154,12 @@
    "published": "2026-12-22T08:30:24+00:00",
    "url": "https://www.youtube.com/watch?v=SScSklnPTdk",
    "shorts": false,
-   "views": 46842,
-   "likes": 243,
-   "viewsGain": 529,
+   "views": 49118,
+   "likes": 252,
+   "viewsGain": 2276,
    "isNew": false,
-   "median": 88655,
-   "multiple": 0.5
+   "median": 52737,
+   "multiple": 0.9
   },
   {
    "id": "AmHNkXJmGRA",
@@ -128,12 +167,12 @@
    "published": "2026-12-21T10:00:11+00:00",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
    "shorts": false,
-   "views": 218432,
-   "likes": 789,
-   "viewsGain": 118,
+   "views": 220252,
+   "likes": 800,
+   "viewsGain": 1820,
    "isNew": false,
-   "median": 88655,
-   "multiple": 2.5
+   "median": 52737,
+   "multiple": 4.2
   },
   {
    "id": "SaoPCZH0SEs",
@@ -141,12 +180,12 @@
    "published": "2026-12-21T09:25:09+00:00",
    "url": "https://www.youtube.com/watch?v=SaoPCZH0SEs",
    "shorts": false,
-   "views": 109537,
+   "views": 109702,
    "likes": 321,
-   "viewsGain": 22,
+   "viewsGain": 165,
    "isNew": false,
-   "median": 88655,
-   "multiple": 1.2
+   "median": 52737,
+   "multiple": 2.1
   },
   {
    "id": "5yEhD_1kiZI",
@@ -154,66 +193,48 @@
    "published": "2026-12-19T04:00:24+00:00",
    "url": "https://www.youtube.com/shorts/5yEhD_1kiZI",
    "shorts": true,
-   "views": 10313,
-   "likes": 88,
-   "viewsGain": 2,
+   "views": 10342,
+   "likes": 90,
+   "viewsGain": 29,
    "isNew": false,
-   "median": 14526.0,
-   "multiple": 0.7
-  },
-  {
-   "id": "sEjStV3mLK4",
-   "title": "미국 과학자들이 원폭 반대한 이유 #shorts",
-   "published": "2026-12-18T23:00:24+00:00",
-   "url": "https://www.youtube.com/shorts/sEjStV3mLK4",
-   "shorts": true,
-   "views": 22567,
-   "likes": 175,
-   "viewsGain": -1,
-   "isNew": false,
-   "median": 14526.0,
-   "multiple": 1.6
-  },
-  {
-   "id": "3t0EOFXz770",
-   "title": "??: 태권도 하면 집까지 데려다 주시나요? 🥋: 네 #shorts",
-   "published": "2026-12-18T12:38:27+00:00",
-   "url": "https://www.youtube.com/shorts/3t0EOFXz770",
-   "shorts": true,
-   "views": 9237,
-   "likes": 301,
-   "viewsGain": 3,
-   "isNew": false,
-   "median": 14526.0,
-   "multiple": 0.6
-  },
-  {
-   "id": "cQUAzrUIdnU",
-   "title": "초코파이 제쳤다... 중국인들이 푹 빠진 차세대 ‘K-간식’ / 14F",
-   "published": "2026-12-18T08:59:43+00:00",
-   "url": "https://www.youtube.com/watch?v=cQUAzrUIdnU",
-   "shorts": false,
-   "views": 88655,
-   "likes": 459,
-   "viewsGain": 16,
-   "isNew": false,
-   "median": 88655,
-   "multiple": 1.0
+   "median": null,
+   "multiple": null
   }
  ],
  "viral": [
   {
    "title": "전국 157개 이마트·트레이더스 총집계! 2026 인기 위스키 TOP 10 | 주락이월드 / 14F",
    "url": "https://www.youtube.com/watch?v=imbqzcZn7dk",
-   "views": 410155,
-   "multiple": 4.6,
+   "views": 418964,
+   "multiple": 7.9,
    "shorts": false
   },
   {
    "title": "하인즈만 잘 되면 저 정말 바라는 거 없어요🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=AmHNkXJmGRA",
-   "views": 218432,
-   "multiple": 2.5,
+   "views": 220252,
+   "multiple": 4.2,
+   "shorts": false
+  },
+  {
+   "title": "한정선 매각 3,000억 거론되는 시점에 해보는 찹쌀떡 이름 정리🥄ㅣ돈슐랭 / 14F",
+   "url": "https://www.youtube.com/watch?v=6txyN9newJo",
+   "views": 147457,
+   "multiple": 2.8,
+   "shorts": false
+  },
+  {
+   "title": "임신부 혜택 꼼수에 ‘성심당’이 내놓은 특단의 조치? / 14F",
+   "url": "https://www.youtube.com/watch?v=l_ncmGAbK0I",
+   "views": 112349,
+   "multiple": 2.1,
+   "shorts": false
+  },
+  {
+   "title": "이제 어디서 만나?... 만남의 장소로 통하던 ‘1세대 커피 매장’ 줄폐업 / 14F",
+   "url": "https://www.youtube.com/watch?v=SaoPCZH0SEs",
+   "views": 109702,
+   "multiple": 2.1,
    "shorts": false
   }
  ]
