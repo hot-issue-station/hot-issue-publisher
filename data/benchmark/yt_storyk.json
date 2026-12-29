@@ -3,7 +3,7 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-29T22:22+09:00",
+ "checkedAt": "2026-12-30T02:30+09:00",
  "videos": [
   {
    "id": "d0GGwj29StM",
@@ -11,12 +11,12 @@
    "published": "2026-12-29T09:35:38+00:00",
    "url": "https://www.youtube.com/watch?v=d0GGwj29StM",
    "shorts": false,
-   "views": 6794,
-   "likes": 448,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 72174,
-   "multiple": 0.1
+   "views": 19228,
+   "likes": 583,
+   "viewsGain": 12434,
+   "isNew": false,
+   "median": 72214,
+   "multiple": 0.3
   },
   {
    "id": "ADEDh00y3Hg",
@@ -24,11 +24,11 @@
    "published": "2026-12-28T10:18:10+00:00",
    "url": "https://www.youtube.com/watch?v=ADEDh00y3Hg",
    "shorts": false,
-   "views": 56042,
-   "likes": 1000,
-   "viewsGain": 12995,
+   "views": 57405,
+   "likes": 1010,
+   "viewsGain": 1363,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 0.8
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-27T09:17:21+00:00",
    "url": "https://www.youtube.com/watch?v=kvq7ePLZPeo",
    "shorts": false,
-   "views": 60951,
+   "views": 61034,
    "likes": 1128,
-   "viewsGain": 933,
+   "viewsGain": 83,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 0.8
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-26T08:49:18+00:00",
    "url": "https://www.youtube.com/watch?v=UVfbvqsLv8g",
    "shorts": false,
-   "views": 72174,
-   "likes": 1058,
-   "viewsGain": 349,
+   "views": 72214,
+   "likes": 1059,
+   "viewsGain": 40,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 1.0
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-25T10:25:35+00:00",
    "url": "https://www.youtube.com/watch?v=OblETbaK1GE",
    "shorts": false,
-   "views": 69714,
-   "likes": 1323,
-   "viewsGain": 1047,
+   "views": 70088,
+   "likes": 1328,
+   "viewsGain": 374,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 1.0
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-24T10:23:01+00:00",
    "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
    "shorts": false,
-   "views": 239222,
-   "likes": 1500,
-   "viewsGain": 6399,
+   "views": 241908,
+   "likes": 1505,
+   "viewsGain": 2686,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 3.3
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-23T10:09:55+00:00",
    "url": "https://www.youtube.com/watch?v=3mqjze-UVq0",
    "shorts": false,
-   "views": 36993,
+   "views": 37028,
    "likes": 719,
-   "viewsGain": 63,
+   "viewsGain": 35,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 0.5
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-22T09:53:26+00:00",
    "url": "https://www.youtube.com/watch?v=r7Oz6pb-rzs",
    "shorts": false,
-   "views": 135165,
-   "likes": 1722,
-   "viewsGain": 1312,
+   "views": 135342,
+   "likes": 1723,
+   "viewsGain": 177,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 1.9
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-20T23:17:34+00:00",
    "url": "https://www.youtube.com/watch?v=OCjNAmMWUNc",
    "shorts": false,
-   "views": 126236,
+   "views": 126336,
    "likes": 2047,
-   "viewsGain": 338,
+   "viewsGain": 100,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 1.7
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-19T23:18:19+00:00",
    "url": "https://www.youtube.com/watch?v=wNXoMeXCUnE",
    "shorts": false,
-   "views": 34419,
+   "views": 34432,
    "likes": 639,
-   "viewsGain": 89,
+   "viewsGain": 13,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 0.5
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-19T10:24:29+00:00",
    "url": "https://www.youtube.com/watch?v=gwj08v1CWug",
    "shorts": false,
-   "views": 119159,
-   "likes": 1249,
-   "viewsGain": 1085,
+   "views": 119906,
+   "likes": 1250,
+   "viewsGain": 747,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 1.7
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-18T10:08:49+00:00",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
    "shorts": false,
-   "views": 167197,
-   "likes": 1686,
-   "viewsGain": 1859,
+   "views": 167860,
+   "likes": 1689,
+   "viewsGain": 663,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 2.3
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-17T10:03:15+00:00",
    "url": "https://www.youtube.com/watch?v=wkucZM-RRW8",
    "shorts": false,
-   "views": 83403,
+   "views": 83476,
    "likes": 1379,
-   "viewsGain": 357,
+   "viewsGain": 73,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 1.2
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-16T10:32:24+00:00",
    "url": "https://www.youtube.com/watch?v=7tRd7_8tHVU",
    "shorts": false,
-   "views": 34780,
+   "views": 34792,
    "likes": 763,
-   "viewsGain": 29,
+   "viewsGain": 12,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 0.5
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-15T10:27:25+00:00",
    "url": "https://www.youtube.com/watch?v=dxtaTI46H0w",
    "shorts": false,
-   "views": 90444,
+   "views": 90798,
    "likes": 1555,
-   "viewsGain": 479,
+   "viewsGain": 354,
    "isNew": false,
-   "median": 72174,
+   "median": 72214,
    "multiple": 1.3
   }
  ],
@@ -205,14 +205,14 @@
   {
    "title": "손흥민 광신도 캐러거는 영국 최고의 독설가 - 다른 팀 선수가 아니라 토트넘 레전드로 존중",
    "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
-   "views": 239222,
+   "views": 241908,
    "multiple": 3.3,
    "shorts": false
   },
   {
    "title": "손흥민 여전한 영국 위상과 반응 - 토트넘 팬들이 아직도  챔스 시절을 그리워하는 이유",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
-   "views": 167197,
+   "views": 167860,
    "multiple": 2.3,
    "shorts": false
   }
