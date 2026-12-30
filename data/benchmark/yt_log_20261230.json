@@ -299,5 +299,143 @@
     "gain": 348
    }
   ]
+ },
+ {
+  "at": "2026-12-30T12:14+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [
+   "obH3xlZ8-cM",
+   "zYOVDRqaAZQ"
+  ],
+  "top": [
+   {
+    "id": "9zxMLC4h0sc",
+    "title": "벚꽃 피고 폭우 쏟아지는 겨울?! 기상청이 밝힌 이상기후의 진짜 원인 | 선발대 / 14F",
+    "views": 47395,
+    "gain": 8891
+   },
+   {
+    "id": "6txyN9newJo",
+    "title": "한정선 매각 3,000억 거론되는 시점에 해보는 찹쌀떡 이름 정리🥄ㅣ돈슐랭 / 14F",
+    "views": 169088,
+    "gain": 6649
+   },
+   {
+    "id": "iYQlUI--iLY",
+    "title": "사주 봐주고 뽑기까지 하는 요즘 편의점 근황 / 14F",
+    "views": 23011,
+    "gain": 3334
+   }
+  ]
+ },
+ {
+  "at": "2026-12-30T12:14+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "HVumFeDz9iQ",
+    "title": "[시즌2 마지막 화] 친누나가 유명 작가면 생기는 일ㅣ우리 사이엔 편지가 있다2 EP.16 이찬희",
+    "views": 60786,
+    "gain": 138
+   },
+   {
+    "id": "7Y7XAARYwYY",
+    "title": "바닥에 드러누워도 사랑받던 어린 시절",
+    "views": 8235,
+    "gain": 18
+   },
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 35823,
+    "gain": 11
+   }
+  ]
+ },
+ {
+  "at": "2026-12-30T12:14+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-30T12:14+09:00",
+  "key": "syukaworld",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-30T12:14+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "mlvX1LzwvzU",
+   "IoWRd5n2IQo",
+   "9a6clK2S0sU",
+   "9z58eFqqi1A",
+   "O4JAycBRsO0",
+   "KNt2FGhmEdg",
+   "Kb-9vhEVEvg",
+   "5GlzyE2fbOA",
+   "_HK3sJpeH8A",
+   "fHsbEWbj8xc",
+   "WDLlKbKxIPo",
+   "Du27HzIiePA",
+   "e5ymT8MdakU",
+   "gD_1jA2TJW0",
+   "3jSTlH9G7HM"
+  ],
+  "top": [
+   {
+    "id": "O4JAycBRsO0",
+    "title": "러시아, 치명적 실수에 결국…나토 영공서 터진 '초유의 사태' [에디터픽] / YTN",
+    "views": 6596,
+    "gain": null
+   },
+   {
+    "id": "9z58eFqqi1A",
+    "title": "트럼프가 오히려 중국의 침공 부추기나...분노 폭발한 타이완 [에디터픽] / YTN",
+    "views": 5299,
+    "gain": null
+   },
+   {
+    "id": "IoWRd5n2IQo",
+    "title": "미국이 쿠바 때린 이유가 이거였나...이스라엘서 건너온 '뜻밖의 첩보' [에디터픽] / YTN",
+    "views": 1786,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-30T12:14+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [
+   "otXBKA667z4"
+  ],
+  "top": [
+   {
+    "id": "d0GGwj29StM",
+    "title": "손흥민 베프 토트넘 벤 데이비스 근황 - 21세기 팀 수비수 최다 출장 1위의 명예 하지만",
+    "views": 25740,
+    "gain": 4387
+   },
+   {
+    "id": "I8zH4EEINNo",
+    "title": "손흥민 광신도 캐러거는 영국 최고의 독설가 - 다른 팀 선수가 아니라 토트넘 레전드로 존중",
+    "views": 243943,
+    "gain": 1403
+   },
+   {
+    "id": "ADEDh00y3Hg",
+    "title": "김민수 감독 놀라운 신뢰가 감동인 이유 - 오직 레인저스를 꿈꿨던 아빠와 아들 그리고",
+    "views": 58984,
+    "gain": 1231
+   }
+  ]
  }
 ]
