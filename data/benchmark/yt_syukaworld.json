@@ -3,20 +3,72 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-30T05:26+09:00",
+ "checkedAt": "2026-12-30T21:38+09:00",
  "videos": [
+  {
+   "id": "UssKrOA5G7g",
+   "title": "코스피가 다시 부활하려면",
+   "published": "2026-12-30T09:00:21+00:00",
+   "url": "https://www.youtube.com/watch?v=UssKrOA5G7g",
+   "shorts": false,
+   "views": 61126,
+   "likes": 954,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 100363.0,
+   "multiple": 0.6
+  },
+  {
+   "id": "yfPLeRt6NKw",
+   "title": "대주주 1주 = 소액주주 1주",
+   "published": "2026-12-30T08:00:39+00:00",
+   "url": "https://www.youtube.com/shorts/yfPLeRt6NKw",
+   "shorts": true,
+   "views": 40390,
+   "likes": 584,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 111137,
+   "multiple": 0.4
+  },
+  {
+   "id": "20R9PK3OZ0Y",
+   "title": "🔴 LIVE [슈카의 시황방송] 12월30일",
+   "published": "2026-12-30T06:44:35+00:00",
+   "url": "https://www.youtube.com/watch?v=20R9PK3OZ0Y",
+   "shorts": false,
+   "views": 89048,
+   "likes": 642,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 100363.0,
+   "multiple": 0.9
+  },
+  {
+   "id": "HjdHBNm5fe4",
+   "title": "미국이 답이다",
+   "published": "2026-12-30T03:00:01+00:00",
+   "url": "https://www.youtube.com/shorts/HjdHBNm5fe4",
+   "shorts": true,
+   "views": 63377,
+   "likes": 508,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 111137,
+   "multiple": 0.6
+  },
   {
    "id": "-YBxxZSWw68",
    "title": "니니) 저 망했어요?",
    "published": "2026-12-29T07:55:05+00:00",
    "url": "https://www.youtube.com/shorts/-YBxxZSWw68",
    "shorts": true,
-   "views": 110536,
-   "likes": 671,
-   "viewsGain": 10792,
+   "views": 156367,
+   "likes": 836,
+   "viewsGain": 45831,
    "isNew": false,
-   "median": 148761.5,
-   "multiple": 0.7
+   "median": 111137,
+   "multiple": 1.4
   },
   {
    "id": "rY6dFLL_seU",
@@ -24,12 +76,12 @@
    "published": "2026-12-29T06:48:12+00:00",
    "url": "https://www.youtube.com/watch?v=rY6dFLL_seU",
    "shorts": false,
-   "views": 93606,
-   "likes": 713,
-   "viewsGain": 1236,
+   "views": 97940,
+   "likes": 726,
+   "viewsGain": 4334,
    "isNew": false,
-   "median": 189564,
-   "multiple": 0.5
+   "median": 100363.0,
+   "multiple": 1.0
   },
   {
    "id": "nj37kUh2XR0",
@@ -37,12 +89,12 @@
    "published": "2026-12-28T08:00:18+00:00",
    "url": "https://www.youtube.com/shorts/nj37kUh2XR0",
    "shorts": true,
-   "views": 102114,
-   "likes": 1112,
-   "viewsGain": 1637,
+   "views": 111137,
+   "likes": 1224,
+   "viewsGain": 9023,
    "isNew": false,
-   "median": 148761.5,
-   "multiple": 0.7
+   "median": 111137,
+   "multiple": 1.0
   },
   {
    "id": "qkhqxY8GHXA",
@@ -50,12 +102,12 @@
    "published": "2026-12-26T09:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=qkhqxY8GHXA",
    "shorts": false,
-   "views": 263267,
-   "likes": 1992,
-   "viewsGain": 676,
+   "views": 270088,
+   "likes": 2020,
+   "viewsGain": 6821,
    "isNew": false,
-   "median": 189564,
-   "multiple": 1.4
+   "median": 100363.0,
+   "multiple": 2.7
   },
   {
    "id": "pqq8pvb1WOg",
@@ -63,12 +115,12 @@
    "published": "2026-12-26T08:00:36+00:00",
    "url": "https://www.youtube.com/shorts/pqq8pvb1WOg",
    "shorts": true,
-   "views": 258611,
-   "likes": 1829,
-   "viewsGain": 656,
+   "views": 265876,
+   "likes": 1864,
+   "viewsGain": 7265,
    "isNew": false,
-   "median": 148761.5,
-   "multiple": 1.7
+   "median": 111137,
+   "multiple": 2.4
   },
   {
    "id": "7E7MLpAIIxk",
@@ -76,12 +128,12 @@
    "published": "2026-12-26T03:00:28+00:00",
    "url": "https://www.youtube.com/shorts/7E7MLpAIIxk",
    "shorts": true,
-   "views": 266960,
-   "likes": 2511,
-   "viewsGain": 382,
+   "views": 270787,
+   "likes": 2530,
+   "viewsGain": 3827,
    "isNew": false,
-   "median": 148761.5,
-   "multiple": 1.8
+   "median": 111137,
+   "multiple": 2.4
   },
   {
    "id": "vCNuWrmPPKU",
@@ -89,12 +141,12 @@
    "published": "2026-12-25T08:00:34+00:00",
    "url": "https://www.youtube.com/shorts/vCNuWrmPPKU",
    "shorts": true,
-   "views": 334619,
-   "likes": 3937,
-   "viewsGain": 1067,
+   "views": 346380,
+   "likes": 4043,
+   "viewsGain": 11761,
    "isNew": false,
-   "median": 148761.5,
-   "multiple": 2.2
+   "median": 111137,
+   "multiple": 3.1
   },
   {
    "id": "LftRTVSG0-Q",
@@ -102,12 +154,12 @@
    "published": "2026-12-24T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=LftRTVSG0-Q",
    "shorts": false,
-   "views": 191113,
-   "likes": 1813,
-   "viewsGain": 245,
+   "views": 194396,
+   "likes": 1830,
+   "viewsGain": 3283,
    "isNew": false,
-   "median": 189564,
-   "multiple": 1.0
+   "median": 100363.0,
+   "multiple": 1.9
   },
   {
    "id": "3A0_K8TygvA",
@@ -115,12 +167,12 @@
    "published": "2026-12-24T08:41:25+00:00",
    "url": "https://www.youtube.com/shorts/3A0_K8TygvA",
    "shorts": true,
-   "views": 87312,
-   "likes": 717,
-   "viewsGain": 108,
+   "views": 88247,
+   "likes": 725,
+   "viewsGain": 935,
    "isNew": false,
-   "median": 148761.5,
-   "multiple": 0.6
+   "median": 111137,
+   "multiple": 0.8
   },
   {
    "id": "hHdptwYBs7M",
@@ -128,12 +180,12 @@
    "published": "2026-12-24T07:17:10+00:00",
    "url": "https://www.youtube.com/shorts/hHdptwYBs7M",
    "shorts": true,
-   "views": 93923,
-   "likes": 785,
-   "viewsGain": 231,
+   "views": 94600,
+   "likes": 790,
+   "viewsGain": 677,
    "isNew": false,
-   "median": 148761.5,
-   "multiple": 0.6
+   "median": 111137,
+   "multiple": 0.9
   },
   {
    "id": "iYNCyZ3GGY0",
@@ -141,79 +193,41 @@
    "published": "2026-12-24T06:39:09+00:00",
    "url": "https://www.youtube.com/watch?v=iYNCyZ3GGY0",
    "shorts": false,
-   "views": 102559,
+   "views": 102786,
    "likes": 828,
-   "viewsGain": 74,
+   "viewsGain": 227,
    "isNew": false,
-   "median": 189564,
-   "multiple": 0.5
-  },
-  {
-   "id": "NZeiisiXLU4",
-   "title": "청약통장 유지하세요",
-   "published": "2026-12-24T03:30:23+00:00",
-   "url": "https://www.youtube.com/shorts/NZeiisiXLU4",
-   "shorts": true,
-   "views": 186987,
-   "likes": 1268,
-   "viewsGain": 505,
-   "isNew": false,
-   "median": 148761.5,
-   "multiple": 1.3
-  },
-  {
-   "id": "VsjTqfbL088",
-   "title": "미래를 위해 해지하지 마세요",
-   "published": "2026-12-23T09:00:16+00:00",
-   "url": "https://www.youtube.com/watch?v=VsjTqfbL088",
-   "shorts": false,
-   "views": 486756,
-   "likes": 1826,
-   "viewsGain": 415,
-   "isNew": false,
-   "median": 189564,
-   "multiple": 2.6
-  },
-  {
-   "id": "Ijjj6KPtX8o",
-   "title": "🔴 LIVE [슈카의 시황방송] 12월23일 l AI 모델 한정 판매, 문제와 정답을 모두 판매하려는 AI 업체들?",
-   "published": "2026-12-23T06:36:57+00:00",
-   "url": "https://www.youtube.com/watch?v=Ijjj6KPtX8o",
-   "shorts": false,
-   "views": 88485,
-   "likes": 917,
-   "viewsGain": 52,
-   "isNew": false,
-   "median": 189564,
-   "multiple": 0.5
-  },
-  {
-   "id": "YxV4qT9rdVo",
-   "title": "2030의 경쟁자는 AI가 아니라 AI 쓰는 부장님이에요",
-   "published": "2026-12-22T09:30:08+00:00",
-   "url": "https://www.youtube.com/watch?v=YxV4qT9rdVo",
-   "shorts": false,
-   "views": 189564,
-   "likes": 1116,
-   "viewsGain": 414,
-   "isNew": false,
-   "median": 189564,
+   "median": 100363.0,
    "multiple": 1.0
   }
  ],
  "viral": [
   {
-   "title": "미래를 위해 해지하지 마세요",
-   "url": "https://www.youtube.com/watch?v=VsjTqfbL088",
-   "views": 486756,
-   "multiple": 2.6,
+   "title": "너 요즘 이상하다",
+   "url": "https://www.youtube.com/shorts/vCNuWrmPPKU",
+   "views": 346380,
+   "multiple": 3.1,
+   "shorts": true
+  },
+  {
+   "title": "산타 카리나 차렷",
+   "url": "https://www.youtube.com/watch?v=qkhqxY8GHXA",
+   "views": 270088,
+   "multiple": 2.7,
    "shorts": false
   },
   {
-   "title": "너 요즘 이상하다",
-   "url": "https://www.youtube.com/shorts/vCNuWrmPPKU",
-   "views": 334619,
-   "multiple": 2.2,
+   "title": "니본부장의 무게",
+   "url": "https://www.youtube.com/shorts/pqq8pvb1WOg",
+   "views": 265876,
+   "multiple": 2.4,
+   "shorts": true
+  },
+  {
+   "title": "난 여기서 산을 타는 선택을 해버려",
+   "url": "https://www.youtube.com/shorts/7E7MLpAIIxk",
+   "views": 270787,
+   "multiple": 2.4,
    "shorts": true
   }
  ]

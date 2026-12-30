@@ -3,7 +3,7 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2026-12-30T12:14+09:00",
+ "checkedAt": "2026-12-30T21:38+09:00",
  "videos": [
   {
    "id": "otXBKA667z4",
@@ -11,12 +11,12 @@
    "published": "2026-12-29T23:42:22+00:00",
    "url": "https://www.youtube.com/watch?v=otXBKA667z4",
    "shorts": false,
-   "views": 9562,
-   "likes": 337,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 70394,
-   "multiple": 0.1
+   "views": 35864,
+   "likes": 633,
+   "viewsGain": 26302,
+   "isNew": false,
+   "median": 70706,
+   "multiple": 0.5
   },
   {
    "id": "d0GGwj29StM",
@@ -24,11 +24,11 @@
    "published": "2026-12-29T09:35:38+00:00",
    "url": "https://www.youtube.com/watch?v=d0GGwj29StM",
    "shorts": false,
-   "views": 25740,
-   "likes": 707,
-   "viewsGain": 4387,
+   "views": 30635,
+   "likes": 774,
+   "viewsGain": 4895,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 0.4
   },
   {
@@ -37,12 +37,12 @@
    "published": "2026-12-28T10:18:10+00:00",
    "url": "https://www.youtube.com/watch?v=ADEDh00y3Hg",
    "shorts": false,
-   "views": 58984,
-   "likes": 1020,
-   "viewsGain": 1231,
+   "views": 60953,
+   "likes": 1029,
+   "viewsGain": 1969,
    "isNew": false,
-   "median": 70394,
-   "multiple": 0.8
+   "median": 70706,
+   "multiple": 0.9
   },
   {
    "id": "kvq7ePLZPeo",
@@ -50,11 +50,11 @@
    "published": "2026-12-27T09:17:21+00:00",
    "url": "https://www.youtube.com/watch?v=kvq7ePLZPeo",
    "shorts": false,
-   "views": 61153,
-   "likes": 1130,
-   "viewsGain": 86,
+   "views": 61329,
+   "likes": 1131,
+   "viewsGain": 176,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 0.9
   },
   {
@@ -63,11 +63,11 @@
    "published": "2026-12-26T08:49:18+00:00",
    "url": "https://www.youtube.com/watch?v=UVfbvqsLv8g",
    "shorts": false,
-   "views": 72475,
-   "likes": 1060,
-   "viewsGain": 207,
+   "views": 72815,
+   "likes": 1062,
+   "viewsGain": 340,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 1.0
   },
   {
@@ -76,11 +76,11 @@
    "published": "2026-12-25T10:25:35+00:00",
    "url": "https://www.youtube.com/watch?v=OblETbaK1GE",
    "shorts": false,
-   "views": 70394,
-   "likes": 1334,
-   "viewsGain": 220,
+   "views": 70706,
+   "likes": 1340,
+   "viewsGain": 312,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 1.0
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-24T10:23:01+00:00",
    "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
    "shorts": false,
-   "views": 243943,
-   "likes": 1515,
-   "viewsGain": 1403,
+   "views": 246647,
+   "likes": 1519,
+   "viewsGain": 2704,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 3.5
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-23T10:09:55+00:00",
    "url": "https://www.youtube.com/watch?v=3mqjze-UVq0",
    "shorts": false,
-   "views": 37069,
-   "likes": 719,
-   "viewsGain": 21,
+   "views": 37140,
+   "likes": 721,
+   "viewsGain": 71,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 0.5
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-22T09:53:26+00:00",
    "url": "https://www.youtube.com/watch?v=r7Oz6pb-rzs",
    "shorts": false,
-   "views": 135869,
-   "likes": 1725,
-   "viewsGain": 288,
+   "views": 136494,
+   "likes": 1727,
+   "viewsGain": 625,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 1.9
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-20T23:17:34+00:00",
    "url": "https://www.youtube.com/watch?v=OCjNAmMWUNc",
    "shorts": false,
-   "views": 126459,
-   "likes": 2047,
-   "viewsGain": 82,
+   "views": 126647,
+   "likes": 2048,
+   "viewsGain": 188,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 1.8
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-19T23:18:19+00:00",
    "url": "https://www.youtube.com/watch?v=wNXoMeXCUnE",
    "shorts": false,
-   "views": 34504,
+   "views": 34653,
    "likes": 639,
-   "viewsGain": 62,
+   "viewsGain": 149,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 0.5
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-19T10:24:29+00:00",
    "url": "https://www.youtube.com/watch?v=gwj08v1CWug",
    "shorts": false,
-   "views": 120668,
-   "likes": 1251,
-   "viewsGain": 712,
+   "views": 121609,
+   "likes": 1254,
+   "viewsGain": 941,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 1.7
   },
   {
@@ -167,11 +167,11 @@
    "published": "2026-12-18T10:08:49+00:00",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
    "shorts": false,
-   "views": 168375,
-   "likes": 1691,
-   "viewsGain": 327,
+   "views": 169669,
+   "likes": 1696,
+   "viewsGain": 1294,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 2.4
   },
   {
@@ -180,11 +180,11 @@
    "published": "2026-12-17T10:03:15+00:00",
    "url": "https://www.youtube.com/watch?v=wkucZM-RRW8",
    "shorts": false,
-   "views": 83628,
+   "views": 83807,
    "likes": 1379,
-   "viewsGain": 75,
+   "viewsGain": 179,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 1.2
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-16T10:32:24+00:00",
    "url": "https://www.youtube.com/watch?v=7tRd7_8tHVU",
    "shorts": false,
-   "views": 34838,
-   "likes": 763,
-   "viewsGain": 37,
+   "views": 34921,
+   "likes": 764,
+   "viewsGain": 83,
    "isNew": false,
-   "median": 70394,
+   "median": 70706,
    "multiple": 0.5
   }
  ],
@@ -205,14 +205,14 @@
   {
    "title": "손흥민 광신도 캐러거는 영국 최고의 독설가 - 다른 팀 선수가 아니라 토트넘 레전드로 존중",
    "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
-   "views": 243943,
+   "views": 246647,
    "multiple": 3.5,
    "shorts": false
   },
   {
    "title": "손흥민 여전한 영국 위상과 반응 - 토트넘 팬들이 아직도  챔스 시절을 그리워하는 이유",
    "url": "https://www.youtube.com/watch?v=RfSwDtor5CU",
-   "views": 168375,
+   "views": 169669,
    "multiple": 2.4,
    "shorts": false
   }
