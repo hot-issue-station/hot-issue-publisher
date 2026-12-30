@@ -151,5 +151,153 @@
     "gain": 2179
    }
   ]
+ },
+ {
+  "at": "2026-12-31T05:28+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "zYOVDRqaAZQ",
+    "title": "4시간짜리 연예대상 야무지게 압축해 왔습니다 | MBC 연예대상 16분 요약 / 14F",
+    "views": 386466,
+    "gain": 25338
+   },
+   {
+    "id": "9wHcoNvyu7E",
+    "title": "빈 병은 거짓말하지 않는다! 위스키 유튜버가 올해 진짜 바닥낸 술은? (2026 바틀 처형식) | 주락이월드 / 14F",
+    "views": 142600,
+    "gain": 20623
+   },
+   {
+    "id": "Ufp85RTlQNc",
+    "title": "반도체 호황이라는데… 왜 내 지갑은 그대로일까? (김광석X김덕진) ㅣ10분 토론",
+    "views": 33232,
+    "gain": 9282
+   }
+  ]
+ },
+ {
+  "at": "2026-12-31T05:28+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 35913,
+    "gain": 21
+   },
+   {
+    "id": "-PHLEpuwB3U",
+    "title": "운문형 인간이 가지고 있는 특징",
+    "views": 6437,
+    "gain": 17
+   },
+   {
+    "id": "VfFL0Vju4Ng",
+    "title": "편지에도 ‘칸새’가 있다",
+    "views": 5524,
+    "gain": 15
+   }
+  ]
+ },
+ {
+  "at": "2026-12-31T05:28+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-31T05:28+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "UssKrOA5G7g",
+    "title": "코스피가 다시 부활하려면",
+    "views": 199440,
+    "gain": 25920
+   },
+   {
+    "id": "yfPLeRt6NKw",
+    "title": "대주주 1주 = 소액주주 1주",
+    "views": 77687,
+    "gain": 9772
+   },
+   {
+    "id": "-YBxxZSWw68",
+    "title": "니니) 저 망했어요?",
+    "views": 170308,
+    "gain": 3754
+   }
+  ]
+ },
+ {
+  "at": "2026-12-31T05:28+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "Ujfl1ddKhBU",
+   "7tBO6vww-bU",
+   "Ne-9urQd41w",
+   "bfPzIHNaoKo",
+   "t9DmMfYFU9Q",
+   "LVgKc-su8xc",
+   "1w7V-CQmlyg",
+   "bsMO1H8ajH0",
+   "YB4B3GRMrUA",
+   "Wn4bl8alubo"
+  ],
+  "top": [
+   {
+    "id": "eitC08ZYJXE",
+    "title": "최불암에 안성기까지...잇따라 별이 된 국민배우 / YTN",
+    "views": 17693,
+    "gain": 15782
+   },
+   {
+    "id": "CeHWSOKf-fQ",
+    "title": "[기업] 삼성전자, CES 사전행사에서 게임용 모니터 6종 공개 / YTN",
+    "views": 7042,
+    "gain": 6454
+   },
+   {
+    "id": "dXRL6rkzPtQ",
+    "title": "거제 야호부터 왕들의 귀환까지...머무르 1위 충격도 / YTN",
+    "views": 5199,
+    "gain": 4884
+   }
+  ]
+ },
+ {
+  "at": "2026-12-31T05:28+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "otXBKA667z4",
+    "title": "엄지성 원맨쇼 1골 1도움 현장 반응 - 스완지 승격 못하면 무조건 PL 이적한단 영국 팬",
+    "views": 42062,
+    "gain": 1034
+   },
+   {
+    "id": "I8zH4EEINNo",
+    "title": "손흥민 광신도 캐러거는 영국 최고의 독설가 - 다른 팀 선수가 아니라 토트넘 레전드로 존중",
+    "views": 249323,
+    "gain": 497
+   },
+   {
+    "id": "d0GGwj29StM",
+    "title": "손흥민 베프 토트넘 벤 데이비스 근황 - 21세기 팀 수비수 최다 출장 1위의 명예 하지만",
+    "views": 33063,
+    "gain": 249
+   }
+  ]
  }
 ]
