@@ -3,20 +3,33 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2026-12-31T05:28+09:00",
+ "checkedAt": "2026-12-31T12:24+09:00",
  "videos": [
+  {
+   "id": "HQkmSfuNd4E",
+   "title": "가치투자는 없어요",
+   "published": "2026-12-31T02:48:43+00:00",
+   "url": "https://www.youtube.com/shorts/HQkmSfuNd4E",
+   "shorts": true,
+   "views": 5076,
+   "likes": 110,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 116973.0,
+   "multiple": 0.0
+  },
   {
    "id": "UssKrOA5G7g",
    "title": "코스피가 다시 부활하려면",
    "published": "2026-12-30T09:00:21+00:00",
    "url": "https://www.youtube.com/watch?v=UssKrOA5G7g",
    "shorts": false,
-   "views": 199440,
-   "likes": 1465,
-   "viewsGain": 25920,
+   "views": 290539,
+   "likes": 1868,
+   "viewsGain": 91099,
    "isNew": false,
-   "median": 149134.5,
-   "multiple": 1.3
+   "median": 195958,
+   "multiple": 1.5
   },
   {
    "id": "yfPLeRt6NKw",
@@ -24,12 +37,12 @@
    "published": "2026-12-30T08:00:39+00:00",
    "url": "https://www.youtube.com/shorts/yfPLeRt6NKw",
    "shorts": true,
-   "views": 77687,
-   "likes": 862,
-   "viewsGain": 9772,
+   "views": 116899,
+   "likes": 1193,
+   "viewsGain": 39212,
    "isNew": false,
-   "median": 113912,
-   "multiple": 0.7
+   "median": 116973.0,
+   "multiple": 1.0
   },
   {
    "id": "20R9PK3OZ0Y",
@@ -37,12 +50,12 @@
    "published": "2026-12-30T06:44:35+00:00",
    "url": "https://www.youtube.com/watch?v=20R9PK3OZ0Y",
    "shorts": false,
-   "views": 92445,
-   "likes": 660,
-   "viewsGain": 925,
+   "views": 93973,
+   "likes": 668,
+   "viewsGain": 1528,
    "isNew": false,
-   "median": 149134.5,
-   "multiple": 0.6
+   "median": 195958,
+   "multiple": 0.5
   },
   {
    "id": "HjdHBNm5fe4",
@@ -50,11 +63,11 @@
    "published": "2026-12-30T03:00:01+00:00",
    "url": "https://www.youtube.com/shorts/HjdHBNm5fe4",
    "shorts": true,
-   "views": 75522,
-   "likes": 580,
-   "viewsGain": 2475,
+   "views": 79686,
+   "likes": 604,
+   "viewsGain": 4164,
    "isNew": false,
-   "median": 113912,
+   "median": 116973.0,
    "multiple": 0.7
   },
   {
@@ -63,11 +76,11 @@
    "published": "2026-12-29T07:55:05+00:00",
    "url": "https://www.youtube.com/shorts/-YBxxZSWw68",
    "shorts": true,
-   "views": 170308,
-   "likes": 876,
-   "viewsGain": 3754,
+   "views": 176220,
+   "likes": 910,
+   "viewsGain": 5912,
    "isNew": false,
-   "median": 113912,
+   "median": 116973.0,
    "multiple": 1.5
   },
   {
@@ -76,12 +89,12 @@
    "published": "2026-12-29T06:48:12+00:00",
    "url": "https://www.youtube.com/watch?v=rY6dFLL_seU",
    "shorts": false,
-   "views": 98338,
-   "likes": 727,
-   "viewsGain": -84,
+   "views": 98613,
+   "likes": 726,
+   "viewsGain": 275,
    "isNew": false,
-   "median": 149134.5,
-   "multiple": 0.7
+   "median": 195958,
+   "multiple": 0.5
   },
   {
    "id": "nj37kUh2XR0",
@@ -89,11 +102,11 @@
    "published": "2026-12-28T08:00:18+00:00",
    "url": "https://www.youtube.com/shorts/nj37kUh2XR0",
    "shorts": true,
-   "views": 113912,
-   "likes": 1246,
-   "viewsGain": 649,
+   "views": 117047,
+   "likes": 1293,
+   "viewsGain": 3135,
    "isNew": false,
-   "median": 113912,
+   "median": 116973.0,
    "multiple": 1.0
   },
   {
@@ -102,12 +115,12 @@
    "published": "2026-12-26T09:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=qkhqxY8GHXA",
    "shorts": false,
-   "views": 272359,
-   "likes": 2027,
-   "viewsGain": 507,
+   "views": 274024,
+   "likes": 2037,
+   "viewsGain": 1665,
    "isNew": false,
-   "median": 149134.5,
-   "multiple": 1.8
+   "median": 195958,
+   "multiple": 1.4
   },
   {
    "id": "pqq8pvb1WOg",
@@ -115,12 +128,12 @@
    "published": "2026-12-26T08:00:36+00:00",
    "url": "https://www.youtube.com/shorts/pqq8pvb1WOg",
    "shorts": true,
-   "views": 268300,
-   "likes": 1875,
-   "viewsGain": 492,
+   "views": 270392,
+   "likes": 1892,
+   "viewsGain": 2092,
    "isNew": false,
-   "median": 113912,
-   "multiple": 2.4
+   "median": 116973.0,
+   "multiple": 2.3
   },
   {
    "id": "7E7MLpAIIxk",
@@ -128,12 +141,12 @@
    "published": "2026-12-26T03:00:28+00:00",
    "url": "https://www.youtube.com/shorts/7E7MLpAIIxk",
    "shorts": true,
-   "views": 272265,
-   "likes": 2543,
-   "viewsGain": 315,
+   "views": 273685,
+   "likes": 2555,
+   "viewsGain": 1420,
    "isNew": false,
-   "median": 113912,
-   "multiple": 2.4
+   "median": 116973.0,
+   "multiple": 2.3
   },
   {
    "id": "vCNuWrmPPKU",
@@ -141,12 +154,12 @@
    "published": "2026-12-25T08:00:34+00:00",
    "url": "https://www.youtube.com/shorts/vCNuWrmPPKU",
    "shorts": true,
-   "views": 349112,
-   "likes": 4056,
-   "viewsGain": 501,
+   "views": 352285,
+   "likes": 4075,
+   "viewsGain": 3173,
    "isNew": false,
-   "median": 113912,
-   "multiple": 3.1
+   "median": 116973.0,
+   "multiple": 3.0
   },
   {
    "id": "LftRTVSG0-Q",
@@ -154,12 +167,12 @@
    "published": "2026-12-24T09:00:28+00:00",
    "url": "https://www.youtube.com/watch?v=LftRTVSG0-Q",
    "shorts": false,
-   "views": 195386,
-   "likes": 1833,
-   "viewsGain": 186,
+   "views": 195958,
+   "likes": 1841,
+   "viewsGain": 572,
    "isNew": false,
-   "median": 149134.5,
-   "multiple": 1.3
+   "median": 195958,
+   "multiple": 1.0
   },
   {
    "id": "3A0_K8TygvA",
@@ -167,11 +180,11 @@
    "published": "2026-12-24T08:41:25+00:00",
    "url": "https://www.youtube.com/shorts/3A0_K8TygvA",
    "shorts": true,
-   "views": 88626,
-   "likes": 726,
-   "viewsGain": 21,
+   "views": 89022,
+   "likes": 728,
+   "viewsGain": 396,
    "isNew": false,
-   "median": 113912,
+   "median": 116973.0,
    "multiple": 0.8
   },
   {
@@ -180,47 +193,34 @@
    "published": "2026-12-24T07:17:10+00:00",
    "url": "https://www.youtube.com/shorts/hHdptwYBs7M",
    "shorts": true,
-   "views": 94925,
-   "likes": 791,
-   "viewsGain": 15,
+   "views": 95170,
+   "likes": 792,
+   "viewsGain": 245,
    "isNew": false,
-   "median": 113912,
+   "median": 116973.0,
    "multiple": 0.8
-  },
-  {
-   "id": "iYNCyZ3GGY0",
-   "title": "🔴 LIVE [슈카의 시황방송] 12월24일 l 자산불평등지수가 올라가고 있다",
-   "published": "2026-12-24T06:39:09+00:00",
-   "url": "https://www.youtube.com/watch?v=iYNCyZ3GGY0",
-   "shorts": false,
-   "views": 102883,
-   "likes": 829,
-   "viewsGain": 23,
-   "isNew": false,
-   "median": 149134.5,
-   "multiple": 0.7
   }
  ],
  "viral": [
   {
    "title": "너 요즘 이상하다",
    "url": "https://www.youtube.com/shorts/vCNuWrmPPKU",
-   "views": 349112,
-   "multiple": 3.1,
+   "views": 352285,
+   "multiple": 3.0,
    "shorts": true
   },
   {
    "title": "니본부장의 무게",
    "url": "https://www.youtube.com/shorts/pqq8pvb1WOg",
-   "views": 268300,
-   "multiple": 2.4,
+   "views": 270392,
+   "multiple": 2.3,
    "shorts": true
   },
   {
    "title": "난 여기서 산을 타는 선택을 해버려",
    "url": "https://www.youtube.com/shorts/7E7MLpAIIxk",
-   "views": 272265,
-   "multiple": 2.4,
+   "views": 273685,
+   "multiple": 2.3,
    "shorts": true
   }
  ]

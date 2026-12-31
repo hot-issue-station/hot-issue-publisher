@@ -299,5 +299,122 @@
     "gain": 249
    }
   ]
+ },
+ {
+  "at": "2026-12-31T12:24+09:00",
+  "key": "14f",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-31T12:24+09:00",
+  "key": "subusunews",
+  "ok": false,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2026-12-31T12:24+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2026-12-31T12:24+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [
+   "HQkmSfuNd4E"
+  ],
+  "top": [
+   {
+    "id": "UssKrOA5G7g",
+    "title": "코스피가 다시 부활하려면",
+    "views": 290539,
+    "gain": 91099
+   },
+   {
+    "id": "yfPLeRt6NKw",
+    "title": "대주주 1주 = 소액주주 1주",
+    "views": 116899,
+    "gain": 39212
+   },
+   {
+    "id": "-YBxxZSWw68",
+    "title": "니니) 저 망했어요?",
+    "views": 176220,
+    "gain": 5912
+   }
+  ]
+ },
+ {
+  "at": "2026-12-31T12:24+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "ziEAtXOs258",
+   "GQ2Y9-4wt3I",
+   "hoQCXa_VJu8",
+   "pWW-2rq8ESI",
+   "Ie5qdsveOe4",
+   "PiEAbiOTG9w",
+   "mKbSNgNpAic",
+   "xVFdsyK4e2A",
+   "RpfFgpB-FGI",
+   "OZdWvDtJ3lQ",
+   "qegopnlE-D0",
+   "d3DJTmzv0FY",
+   "AUqQ8bq2qyg",
+   "pIC-H2R_atU",
+   "CONa0Tzt9Oc"
+  ],
+  "top": [
+   {
+    "id": "hoQCXa_VJu8",
+    "title": "쿠바 벼랑 끝까지 몰아붙인 대가...트럼프에 돌아올 '치명적 부메랑'? [에디터픽] / YTN",
+    "views": 5134,
+    "gain": null
+   },
+   {
+    "id": "RpfFgpB-FGI",
+    "title": "화제성에도 여전히 묵묵…폼 미쳤다는 '이순채' 유료광고 정체 [지금이뉴스] / YTN",
+    "views": 2923,
+    "gain": null
+   },
+   {
+    "id": "OZdWvDtJ3lQ",
+    "title": "\"고립된 미국인 최대 만2천 명\"...쿠바 추방령 받은 외교관도 못 떠나 / YTN",
+    "views": 2191,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2026-12-31T12:24+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [
+   "vMHgJWOpxsw"
+  ],
+  "top": [
+   {
+    "id": "ADEDh00y3Hg",
+    "title": "김민수 감독 놀라운 신뢰가 감동인 이유 - 오직 레인저스를 꿈꿨던 아빠와 아들 그리고",
+    "views": 65144,
+    "gain": 3371
+   },
+   {
+    "id": "otXBKA667z4",
+    "title": "엄지성 원맨쇼 1골 1도움 현장 반응 - 스완지 승격 못하면 무조건 PL 이적한단 영국 팬",
+    "views": 43842,
+    "gain": 1780
+   },
+   {
+    "id": "gwj08v1CWug",
+    "title": "김민수 치솟는 가치 영국 기자 반응 - 레인저스의 신입생에서 유럽의 폭격기가 되는 여정",
+    "views": 123740,
+    "gain": 1724
+   }
+  ]
  }
 ]
