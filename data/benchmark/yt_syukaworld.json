@@ -3,7 +3,7 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2027-01-01T02:29+09:00",
+ "checkedAt": "2027-01-01T05:11+09:00",
  "videos": [
   {
    "id": "JKaNIVcR0WQ",
@@ -11,12 +11,12 @@
    "published": "2026-12-31T09:00:22+00:00",
    "url": "https://www.youtube.com/watch?v=JKaNIVcR0WQ",
    "shorts": false,
-   "views": 58527,
-   "likes": 577,
-   "viewsGain": 31185,
+   "views": 80024,
+   "likes": 603,
+   "viewsGain": 21497,
    "isNew": false,
-   "median": 105717.5,
-   "multiple": 0.6
+   "median": 106927.0,
+   "multiple": 0.7
   },
   {
    "id": "uFIzuaRs9xY",
@@ -24,11 +24,11 @@
    "published": "2026-12-31T08:00:09+00:00",
    "url": "https://www.youtube.com/shorts/uFIzuaRs9xY",
    "shorts": true,
-   "views": 46811,
-   "likes": 482,
-   "viewsGain": 17033,
+   "views": 53737,
+   "likes": 497,
+   "viewsGain": 6926,
    "isNew": false,
-   "median": 155424,
+   "median": 159833,
    "multiple": 0.3
   },
   {
@@ -37,11 +37,11 @@
    "published": "2026-12-31T06:18:11+00:00",
    "url": "https://www.youtube.com/watch?v=HASUpqox4kk",
    "shorts": false,
-   "views": 112360,
-   "likes": 1059,
-   "viewsGain": 3329,
+   "views": 114731,
+   "likes": 1063,
+   "viewsGain": 2371,
    "isNew": false,
-   "median": 105717.5,
+   "median": 106927.0,
    "multiple": 1.1
   },
   {
@@ -50,11 +50,11 @@
    "published": "2026-12-31T02:48:43+00:00",
    "url": "https://www.youtube.com/shorts/HQkmSfuNd4E",
    "shorts": true,
-   "views": 76129,
-   "likes": 616,
-   "viewsGain": 6625,
+   "views": 80901,
+   "likes": 633,
+   "viewsGain": 4772,
    "isNew": false,
-   "median": 155424,
+   "median": 159833,
    "multiple": 0.5
   },
   {
@@ -63,12 +63,12 @@
    "published": "2026-12-30T09:00:21+00:00",
    "url": "https://www.youtube.com/watch?v=UssKrOA5G7g",
    "shorts": false,
-   "views": 422369,
-   "likes": 2223,
-   "viewsGain": 18248,
+   "views": 437437,
+   "likes": 2228,
+   "viewsGain": 15068,
    "isNew": false,
-   "median": 105717.5,
-   "multiple": 4.0
+   "median": 106927.0,
+   "multiple": 4.1
   },
   {
    "id": "yfPLeRt6NKw",
@@ -76,11 +76,11 @@
    "published": "2026-12-30T08:00:39+00:00",
    "url": "https://www.youtube.com/shorts/yfPLeRt6NKw",
    "shorts": true,
-   "views": 155424,
-   "likes": 1547,
-   "viewsGain": 5940,
+   "views": 159833,
+   "likes": 1566,
+   "viewsGain": 4409,
    "isNew": false,
-   "median": 155424,
+   "median": 159833,
    "multiple": 1.0
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-30T06:44:35+00:00",
    "url": "https://www.youtube.com/watch?v=20R9PK3OZ0Y",
    "shorts": false,
-   "views": 95923,
+   "views": 96108,
    "likes": 672,
-   "viewsGain": 196,
+   "viewsGain": 185,
    "isNew": false,
-   "median": 105717.5,
+   "median": 106927.0,
    "multiple": 0.9
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-30T03:00:01+00:00",
    "url": "https://www.youtube.com/shorts/HjdHBNm5fe4",
    "shorts": true,
-   "views": 83340,
-   "likes": 633,
-   "viewsGain": 403,
+   "views": 83639,
+   "likes": 634,
+   "viewsGain": 299,
    "isNew": false,
-   "median": 155424,
+   "median": 159833,
    "multiple": 0.5
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-29T07:55:05+00:00",
    "url": "https://www.youtube.com/shorts/-YBxxZSWw68",
    "shorts": true,
-   "views": 185864,
-   "likes": 944,
-   "viewsGain": 2525,
+   "views": 188876,
+   "likes": 947,
+   "viewsGain": 3012,
    "isNew": false,
-   "median": 155424,
+   "median": 159833,
    "multiple": 1.2
   },
   {
@@ -128,11 +128,11 @@
    "published": "2026-12-29T06:48:12+00:00",
    "url": "https://www.youtube.com/watch?v=rY6dFLL_seU",
    "shorts": false,
-   "views": 99075,
+   "views": 99123,
    "likes": 728,
-   "viewsGain": 60,
+   "viewsGain": 48,
    "isNew": false,
-   "median": 105717.5,
+   "median": 106927.0,
    "multiple": 0.9
   },
   {
@@ -141,11 +141,11 @@
    "published": "2026-12-28T08:00:18+00:00",
    "url": "https://www.youtube.com/shorts/nj37kUh2XR0",
    "shorts": true,
-   "views": 124084,
-   "likes": 1381,
-   "viewsGain": 1413,
+   "views": 125217,
+   "likes": 1384,
+   "viewsGain": 1133,
    "isNew": false,
-   "median": 155424,
+   "median": 159833,
    "multiple": 0.8
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-26T09:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=qkhqxY8GHXA",
    "shorts": false,
-   "views": 277858,
-   "likes": 2047,
-   "viewsGain": 652,
+   "views": 278311,
+   "likes": 2048,
+   "viewsGain": 453,
    "isNew": false,
-   "median": 105717.5,
+   "median": 106927.0,
    "multiple": 2.6
   },
   {
@@ -167,12 +167,12 @@
    "published": "2026-12-26T08:00:36+00:00",
    "url": "https://www.youtube.com/shorts/pqq8pvb1WOg",
    "shorts": true,
-   "views": 275575,
-   "likes": 1914,
-   "viewsGain": 1009,
+   "views": 276387,
+   "likes": 1916,
+   "viewsGain": 812,
    "isNew": false,
-   "median": 155424,
-   "multiple": 1.8
+   "median": 159833,
+   "multiple": 1.7
   },
   {
    "id": "7E7MLpAIIxk",
@@ -180,12 +180,12 @@
    "published": "2026-12-26T03:00:28+00:00",
    "url": "https://www.youtube.com/shorts/7E7MLpAIIxk",
    "shorts": true,
-   "views": 276045,
-   "likes": 2573,
-   "viewsGain": 411,
+   "views": 276431,
+   "likes": 2576,
+   "viewsGain": 386,
    "isNew": false,
-   "median": 155424,
-   "multiple": 1.8
+   "median": 159833,
+   "multiple": 1.7
   },
   {
    "id": "vCNuWrmPPKU",
@@ -193,11 +193,11 @@
    "published": "2026-12-25T08:00:34+00:00",
    "url": "https://www.youtube.com/shorts/vCNuWrmPPKU",
    "shorts": true,
-   "views": 359491,
-   "likes": 4117,
-   "viewsGain": 1270,
+   "views": 360640,
+   "likes": 4119,
+   "viewsGain": 1149,
    "isNew": false,
-   "median": 155424,
+   "median": 159833,
    "multiple": 2.3
   }
  ],
@@ -205,21 +205,21 @@
   {
    "title": "코스피가 다시 부활하려면",
    "url": "https://www.youtube.com/watch?v=UssKrOA5G7g",
-   "views": 422369,
-   "multiple": 4.0,
+   "views": 437437,
+   "multiple": 4.1,
    "shorts": false
   },
   {
    "title": "산타 카리나 차렷",
    "url": "https://www.youtube.com/watch?v=qkhqxY8GHXA",
-   "views": 277858,
+   "views": 278311,
    "multiple": 2.6,
    "shorts": false
   },
   {
    "title": "너 요즘 이상하다",
    "url": "https://www.youtube.com/shorts/vCNuWrmPPKU",
-   "views": 359491,
+   "views": 360640,
    "multiple": 2.3,
    "shorts": true
   }
