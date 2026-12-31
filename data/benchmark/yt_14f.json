@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2026-12-31T21:55+09:00",
+ "checkedAt": "2027-01-01T02:29+09:00",
  "videos": [
   {
    "id": "4kW1kTwG3uk",
@@ -11,12 +11,12 @@
    "published": "2026-12-31T09:30:15+00:00",
    "url": "https://www.youtube.com/watch?v=4kW1kTwG3uk",
    "shorts": false,
-   "views": 17475,
-   "likes": 151,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 43348,
-   "multiple": 0.4
+   "views": 43291,
+   "likes": 195,
+   "viewsGain": 25816,
+   "isNew": false,
+   "median": 43543,
+   "multiple": 1.0
   },
   {
    "id": "Ch34HcOjmWY",
@@ -24,12 +24,12 @@
    "published": "2026-12-31T08:53:01+00:00",
    "url": "https://www.youtube.com/watch?v=Ch34HcOjmWY",
    "shorts": false,
-   "views": 4551,
-   "likes": 73,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 43348,
-   "multiple": 0.1
+   "views": 9439,
+   "likes": 92,
+   "viewsGain": 4888,
+   "isNew": false,
+   "median": 43543,
+   "multiple": 0.2
   },
   {
    "id": "BhL0jP5l8JI",
@@ -37,12 +37,12 @@
    "published": "2026-12-31T04:00:38+00:00",
    "url": "https://www.youtube.com/shorts/BhL0jP5l8JI",
    "shorts": true,
-   "views": 2503,
-   "likes": 17,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 2819.0,
-   "multiple": 0.9
+   "views": 2872,
+   "likes": 22,
+   "viewsGain": 369,
+   "isNew": false,
+   "median": 2972.5,
+   "multiple": 1.0
   },
   {
    "id": "zOpPu5B_uog",
@@ -50,11 +50,11 @@
    "published": "2026-12-30T23:00:06+00:00",
    "url": "https://www.youtube.com/shorts/zOpPu5B_uog",
    "shorts": true,
-   "views": 2609,
-   "likes": 23,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 2819.0,
+   "views": 2728,
+   "likes": 26,
+   "viewsGain": 119,
+   "isNew": false,
+   "median": 2972.5,
    "multiple": 0.9
   },
   {
@@ -63,12 +63,12 @@
    "published": "2026-12-30T10:30:16+00:00",
    "url": "https://www.youtube.com/watch?v=9wHcoNvyu7E",
    "shorts": false,
-   "views": 222806,
-   "likes": 1845,
-   "viewsGain": 80206,
+   "views": 235395,
+   "likes": 1920,
+   "viewsGain": 12589,
    "isNew": false,
-   "median": 43348,
-   "multiple": 5.1
+   "median": 43543,
+   "multiple": 5.4
   },
   {
    "id": "NY2tcVa40ac",
@@ -76,11 +76,11 @@
    "published": "2026-12-30T09:56:57+00:00",
    "url": "https://www.youtube.com/watch?v=NY2tcVa40ac",
    "shorts": false,
-   "views": 42309,
-   "likes": 185,
-   "viewsGain": 20899,
+   "views": 43543,
+   "likes": 195,
+   "viewsGain": 1234,
    "isNew": false,
-   "median": 43348,
+   "median": 43543,
    "multiple": 1.0
   },
   {
@@ -89,12 +89,12 @@
    "published": "2026-12-30T08:30:18+00:00",
    "url": "https://www.youtube.com/watch?v=RD17WPkMt_Y",
    "shorts": false,
-   "views": 16911,
-   "likes": 123,
-   "viewsGain": 4962,
+   "views": 29617,
+   "likes": 131,
+   "viewsGain": 12706,
    "isNew": false,
-   "median": 43348,
-   "multiple": 0.4
+   "median": 43543,
+   "multiple": 0.7
   },
   {
    "id": "5MITpJj1baA",
@@ -102,12 +102,12 @@
    "published": "2026-12-30T03:00:02+00:00",
    "url": "https://www.youtube.com/shorts/5MITpJj1baA",
    "shorts": true,
-   "views": 3029,
-   "likes": 22,
-   "viewsGain": 445,
+   "views": 3073,
+   "likes": 23,
+   "viewsGain": 44,
    "isNew": false,
-   "median": 2819.0,
-   "multiple": 1.1
+   "median": 2972.5,
+   "multiple": 1.0
   },
   {
    "id": "obH3xlZ8-cM",
@@ -115,12 +115,12 @@
    "published": "2026-12-29T23:00:33+00:00",
    "url": "https://www.youtube.com/shorts/obH3xlZ8-cM",
    "shorts": true,
-   "views": 3264,
-   "likes": 27,
-   "viewsGain": 385,
+   "views": 3292,
+   "likes": 29,
+   "viewsGain": 28,
    "isNew": false,
-   "median": 2819.0,
-   "multiple": 1.2
+   "median": 2972.5,
+   "multiple": 1.1
   },
   {
    "id": "zYOVDRqaAZQ",
@@ -128,12 +128,12 @@
    "published": "2026-12-29T22:44:06+00:00",
    "url": "https://www.youtube.com/watch?v=zYOVDRqaAZQ",
    "shorts": false,
-   "views": 527979,
-   "likes": 1659,
-   "viewsGain": 141513,
+   "views": 566305,
+   "likes": 1709,
+   "viewsGain": 38326,
    "isNew": false,
-   "median": 43348,
-   "multiple": 12.2
+   "median": 43543,
+   "multiple": 13.0
   },
   {
    "id": "iYQlUI--iLY",
@@ -141,11 +141,11 @@
    "published": "2026-12-29T09:35:26+00:00",
    "url": "https://www.youtube.com/watch?v=iYQlUI--iLY",
    "shorts": false,
-   "views": 29987,
+   "views": 30119,
    "likes": 152,
-   "viewsGain": 1612,
+   "viewsGain": 132,
    "isNew": false,
-   "median": 43348,
+   "median": 43543,
    "multiple": 0.7
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-29T09:00:14+00:00",
    "url": "https://www.youtube.com/watch?v=9zxMLC4h0sc",
    "shorts": false,
-   "views": 53957,
-   "likes": 495,
-   "viewsGain": 1785,
+   "views": 54156,
+   "likes": 496,
+   "viewsGain": 199,
    "isNew": false,
-   "median": 43348,
+   "median": 43543,
    "multiple": 1.2
   },
   {
@@ -167,12 +167,12 @@
    "published": "2026-12-29T08:30:05+00:00",
    "url": "https://www.youtube.com/watch?v=Ufp85RTlQNc",
    "shorts": false,
-   "views": 46348,
-   "likes": 135,
-   "viewsGain": 13116,
+   "views": 61084,
+   "likes": 143,
+   "viewsGain": 14736,
    "isNew": false,
-   "median": 43348,
-   "multiple": 1.1
+   "median": 43543,
+   "multiple": 1.4
   },
   {
    "id": "WNJ_OfjLpZ8",
@@ -180,11 +180,11 @@
    "published": "2026-12-28T09:30:22+00:00",
    "url": "https://www.youtube.com/watch?v=WNJ_OfjLpZ8",
    "shorts": false,
-   "views": 43348,
-   "likes": 195,
-   "viewsGain": 807,
+   "views": 43483,
+   "likes": 196,
+   "viewsGain": 135,
    "isNew": false,
-   "median": 43348,
+   "median": 43543,
    "multiple": 1.0
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-28T09:00:00+00:00",
    "url": "https://www.youtube.com/watch?v=6txyN9newJo",
    "shorts": false,
-   "views": 194402,
-   "likes": 872,
-   "viewsGain": 8529,
+   "views": 195827,
+   "likes": 875,
+   "viewsGain": 1425,
    "isNew": false,
-   "median": 43348,
+   "median": 43543,
    "multiple": 4.5
   }
  ],
@@ -205,21 +205,21 @@
   {
    "title": "4시간짜리 연예대상 야무지게 압축해 왔습니다 | MBC 연예대상 16분 요약 / 14F",
    "url": "https://www.youtube.com/watch?v=zYOVDRqaAZQ",
-   "views": 527979,
-   "multiple": 12.2,
+   "views": 566305,
+   "multiple": 13.0,
    "shorts": false
   },
   {
    "title": "빈 병은 거짓말하지 않는다! 위스키 유튜버가 올해 진짜 바닥낸 술은? (2026 바틀 처형식) | 주락이월드 / 14F",
    "url": "https://www.youtube.com/watch?v=9wHcoNvyu7E",
-   "views": 222806,
-   "multiple": 5.1,
+   "views": 235395,
+   "multiple": 5.4,
    "shorts": false
   },
   {
    "title": "한정선 매각 3,000억 거론되는 시점에 해보는 찹쌀떡 이름 정리🥄ㅣ돈슐랭 / 14F",
    "url": "https://www.youtube.com/watch?v=6txyN9newJo",
-   "views": 194402,
+   "views": 195827,
    "multiple": 4.5,
    "shorts": false
   }

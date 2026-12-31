@@ -1,9 +1,17 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2026-12-31T21:55+09:00",
+ "checkedAt": "2027-01-01T02:29+09:00",
  "subscribers": "146만",
  "videos": [
+  {
+   "id": "-TPb9HOwBpc",
+   "title": "새해 소원 때문에 고통받는다는 동물들 #새해 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "kGMDzk7sKco",
    "title": "새해 복 많이 받으세요 #새해 #shorts #스브스뉴스",
@@ -311,14 +319,6 @@
   {
    "id": "G6texdptLGQ",
    "title": "※실제상황※ MZ 무당한테 ‘이것’까지 들켜버린 유병권",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "MdmfCOl25cE",
-   "title": "최악의 소개팅 질문",
    "views": null,
    "viewsText": "",
    "published": "",
