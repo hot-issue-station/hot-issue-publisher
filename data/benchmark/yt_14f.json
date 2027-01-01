@@ -3,7 +3,7 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2027-01-01T22:28+09:00",
+ "checkedAt": "2027-01-02T02:41+09:00",
  "videos": [
   {
    "id": "3nLiiTVMgOk",
@@ -11,12 +11,12 @@
    "published": "2027-01-01T05:00:22+00:00",
    "url": "https://www.youtube.com/watch?v=3nLiiTVMgOk",
    "shorts": false,
-   "views": 36169,
-   "likes": 252,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 51036,
-   "multiple": 0.7
+   "views": 48648,
+   "likes": 313,
+   "viewsGain": 12479,
+   "isNew": false,
+   "median": 52308,
+   "multiple": 0.9
   },
   {
    "id": "sjB1AVyO1jo",
@@ -24,12 +24,12 @@
    "published": "2027-01-01T04:00:28+00:00",
    "url": "https://www.youtube.com/shorts/sjB1AVyO1jo",
    "shorts": true,
-   "views": 2724,
+   "views": 3075,
    "likes": 17,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 3500.5,
-   "multiple": 0.8
+   "viewsGain": 351,
+   "isNew": false,
+   "median": 3607.0,
+   "multiple": 0.9
   },
   {
    "id": "yRdGVpJSAmY",
@@ -37,12 +37,12 @@
    "published": "2027-01-01T03:00:06+00:00",
    "url": "https://www.youtube.com/shorts/yRdGVpJSAmY",
    "shorts": true,
-   "views": 4841,
-   "likes": 60,
-   "viewsGain": null,
-   "isNew": true,
-   "median": 3500.5,
-   "multiple": 1.4
+   "views": 5766,
+   "likes": 66,
+   "viewsGain": 925,
+   "isNew": false,
+   "median": 3607.0,
+   "multiple": 1.6
   },
   {
    "id": "4kW1kTwG3uk",
@@ -50,12 +50,12 @@
    "published": "2026-12-31T09:30:15+00:00",
    "url": "https://www.youtube.com/watch?v=4kW1kTwG3uk",
    "shorts": false,
-   "views": 99739,
-   "likes": 280,
-   "viewsGain": 42717,
+   "views": 107283,
+   "likes": 294,
+   "viewsGain": 7544,
    "isNew": false,
-   "median": 51036,
-   "multiple": 2.0
+   "median": 52308,
+   "multiple": 2.1
   },
   {
    "id": "Ch34HcOjmWY",
@@ -63,12 +63,12 @@
    "published": "2026-12-31T08:53:01+00:00",
    "url": "https://www.youtube.com/watch?v=Ch34HcOjmWY",
    "shorts": false,
-   "views": 22741,
-   "likes": 140,
-   "viewsGain": 10662,
+   "views": 24390,
+   "likes": 146,
+   "viewsGain": 1649,
    "isNew": false,
-   "median": 51036,
-   "multiple": 0.4
+   "median": 52308,
+   "multiple": 0.5
   },
   {
    "id": "BhL0jP5l8JI",
@@ -76,11 +76,11 @@
    "published": "2026-12-31T04:00:38+00:00",
    "url": "https://www.youtube.com/shorts/BhL0jP5l8JI",
    "shorts": true,
-   "views": 4491,
-   "likes": 31,
-   "viewsGain": 1371,
+   "views": 4787,
+   "likes": 33,
+   "viewsGain": 296,
    "isNew": false,
-   "median": 3500.5,
+   "median": 3607.0,
    "multiple": 1.3
   },
   {
@@ -89,11 +89,11 @@
    "published": "2026-12-30T23:00:06+00:00",
    "url": "https://www.youtube.com/shorts/zOpPu5B_uog",
    "shorts": true,
-   "views": 3442,
-   "likes": 34,
-   "viewsGain": 609,
+   "views": 3570,
+   "likes": 36,
+   "viewsGain": 128,
    "isNew": false,
-   "median": 3500.5,
+   "median": 3607.0,
    "multiple": 1.0
   },
   {
@@ -102,11 +102,11 @@
    "published": "2026-12-30T10:30:16+00:00",
    "url": "https://www.youtube.com/watch?v=9wHcoNvyu7E",
    "shorts": false,
-   "views": 274940,
-   "likes": 2081,
-   "viewsGain": 27782,
+   "views": 282878,
+   "likes": 2116,
+   "viewsGain": 7938,
    "isNew": false,
-   "median": 51036,
+   "median": 52308,
    "multiple": 5.4
   },
   {
@@ -115,11 +115,11 @@
    "published": "2026-12-30T09:56:57+00:00",
    "url": "https://www.youtube.com/watch?v=NY2tcVa40ac",
    "shorts": false,
-   "views": 51036,
-   "likes": 220,
-   "viewsGain": 6379,
+   "views": 52308,
+   "likes": 222,
+   "viewsGain": 1272,
    "isNew": false,
-   "median": 51036,
+   "median": 52308,
    "multiple": 1.0
   },
   {
@@ -128,12 +128,12 @@
    "published": "2026-12-30T08:30:18+00:00",
    "url": "https://www.youtube.com/watch?v=RD17WPkMt_Y",
    "shorts": false,
-   "views": 44703,
-   "likes": 141,
-   "viewsGain": 10496,
+   "views": 51614,
+   "likes": 145,
+   "viewsGain": 6911,
    "isNew": false,
-   "median": 51036,
-   "multiple": 0.9
+   "median": 52308,
+   "multiple": 1.0
   },
   {
    "id": "5MITpJj1baA",
@@ -141,11 +141,11 @@
    "published": "2026-12-30T03:00:02+00:00",
    "url": "https://www.youtube.com/shorts/5MITpJj1baA",
    "shorts": true,
-   "views": 3449,
+   "views": 3497,
    "likes": 23,
-   "viewsGain": 376,
+   "viewsGain": 48,
    "isNew": false,
-   "median": 3500.5,
+   "median": 3607.0,
    "multiple": 1.0
   },
   {
@@ -154,11 +154,11 @@
    "published": "2026-12-29T23:00:33+00:00",
    "url": "https://www.youtube.com/shorts/obH3xlZ8-cM",
    "shorts": true,
-   "views": 3552,
-   "likes": 33,
-   "viewsGain": 246,
+   "views": 3644,
+   "likes": 34,
+   "viewsGain": 92,
    "isNew": false,
-   "median": 3500.5,
+   "median": 3607.0,
    "multiple": 1.0
   },
   {
@@ -167,12 +167,12 @@
    "published": "2026-12-29T22:44:06+00:00",
    "url": "https://www.youtube.com/watch?v=zYOVDRqaAZQ",
    "shorts": false,
-   "views": 683655,
-   "likes": 1827,
-   "viewsGain": 86138,
+   "views": 695662,
+   "likes": 1847,
+   "viewsGain": 12007,
    "isNew": false,
-   "median": 51036,
-   "multiple": 13.4
+   "median": 52308,
+   "multiple": 13.3
   },
   {
    "id": "iYQlUI--iLY",
@@ -180,11 +180,11 @@
    "published": "2026-12-29T09:35:26+00:00",
    "url": "https://www.youtube.com/watch?v=iYQlUI--iLY",
    "shorts": false,
-   "views": 31065,
-   "likes": 158,
-   "viewsGain": 783,
+   "views": 31313,
+   "likes": 159,
+   "viewsGain": 248,
    "isNew": false,
-   "median": 51036,
+   "median": 52308,
    "multiple": 0.6
   },
   {
@@ -193,11 +193,11 @@
    "published": "2026-12-29T09:00:14+00:00",
    "url": "https://www.youtube.com/watch?v=9zxMLC4h0sc",
    "shorts": false,
-   "views": 55072,
+   "views": 55227,
    "likes": 501,
-   "viewsGain": 849,
+   "viewsGain": 155,
    "isNew": false,
-   "median": 51036,
+   "median": 52308,
    "multiple": 1.1
   }
  ],
@@ -205,22 +205,22 @@
   {
    "title": "4시간짜리 연예대상 야무지게 압축해 왔습니다 | MBC 연예대상 16분 요약 / 14F",
    "url": "https://www.youtube.com/watch?v=zYOVDRqaAZQ",
-   "views": 683655,
-   "multiple": 13.4,
+   "views": 695662,
+   "multiple": 13.3,
    "shorts": false
   },
   {
    "title": "빈 병은 거짓말하지 않는다! 위스키 유튜버가 올해 진짜 바닥낸 술은? (2026 바틀 처형식) | 주락이월드 / 14F",
    "url": "https://www.youtube.com/watch?v=9wHcoNvyu7E",
-   "views": 274940,
+   "views": 282878,
    "multiple": 5.4,
    "shorts": false
   },
   {
    "title": "진짜 쩝쩝박사들 피셜… ‘2027년 외식 업계’ 주요 키워드 모음 / 14F",
    "url": "https://www.youtube.com/watch?v=4kW1kTwG3uk",
-   "views": 99739,
-   "multiple": 2.0,
+   "views": 107283,
+   "multiple": 2.1,
    "shorts": false
   }
  ]
