@@ -1,9 +1,17 @@
 {
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
- "checkedAt": "2027-01-01T05:11+09:00",
+ "checkedAt": "2027-01-01T12:30+09:00",
  "subscribers": "238만",
  "videos": [
+  {
+   "id": "yRdGVpJSAmY",
+   "title": "찹쌀떡은 왜 안 굳을까 #shorts",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "BhL0jP5l8JI",
    "title": "기상청 예보관 피셜 : '슈퍼 엘니뇨'라는 말은 없다!? #shorts",
@@ -311,14 +319,6 @@
   {
    "id": "gRThiyajPxQ",
    "title": "남대문 사장님들 입담이 왜 이리 좋아 #shorts",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "t0Zs4V5j-uA",
-   "title": "한국 프랜차이즈가 매력적인 이유 #shorts",
    "views": null,
    "viewsText": "",
    "published": "",

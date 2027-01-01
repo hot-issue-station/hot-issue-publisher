@@ -1,9 +1,17 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2027-01-01T05:11+09:00",
+ "checkedAt": "2027-01-01T12:30+09:00",
  "subscribers": "545만",
  "videos": [
+  {
+   "id": "pY3cfJl0aD0",
+   "title": "AI '딸깍'으로 4억 #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "jvoa7rQDbI4",
    "title": "\"절망의 구렁텅이\" #shorts / YTN",
@@ -311,14 +319,6 @@
   {
    "id": "f1S1Xa6NXx8",
    "title": "\"12시간 동안 턱걸이 5천개\" #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "AjHOWzixrks",
-   "title": "손사래 쳤는데도 '덥석' #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",

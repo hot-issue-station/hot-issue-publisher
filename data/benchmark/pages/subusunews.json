@@ -1,9 +1,17 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2027-01-01T05:11+09:00",
+ "checkedAt": "2027-01-01T12:30+09:00",
  "subscribers": "146만",
  "videos": [
+  {
+   "id": "DY9KEAkRn8Q",
+   "title": "피자스쿨은 여기서 이런 선택을 해버려 #피자 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "-TPb9HOwBpc",
    "title": "새해 소원 때문에 고통받는다는 동물들 #새해 #shorts #스브스뉴스",
@@ -311,14 +319,6 @@
   {
    "id": "HGkBhkO3-aw",
    "title": "돈이 있어야 낭만도 가능한 거임?",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "G6texdptLGQ",
-   "title": "※실제상황※ MZ 무당한테 ‘이것’까지 들켜버린 유병권",
    "views": null,
    "viewsText": "",
    "published": "",
