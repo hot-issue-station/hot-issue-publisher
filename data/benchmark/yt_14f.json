@@ -3,20 +3,59 @@
  "name": "14F 일사에프 (MBC)",
  "channel": "https://www.youtube.com/@14FMBC",
  "channelId": "UCLKuglhGlMmDteQKoniENIQ",
- "checkedAt": "2027-01-01T05:11+09:00",
+ "checkedAt": "2027-01-01T22:28+09:00",
  "videos": [
+  {
+   "id": "3nLiiTVMgOk",
+   "title": "해인사는 왜 100년 걸린다는 대장경을 다시 새기려 할까? / 14F",
+   "published": "2027-01-01T05:00:22+00:00",
+   "url": "https://www.youtube.com/watch?v=3nLiiTVMgOk",
+   "shorts": false,
+   "views": 36169,
+   "likes": 252,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 51036,
+   "multiple": 0.7
+  },
+  {
+   "id": "sjB1AVyO1jo",
+   "title": "환경 보호가 돈이 되는 이유 #shorts",
+   "published": "2027-01-01T04:00:28+00:00",
+   "url": "https://www.youtube.com/shorts/sjB1AVyO1jo",
+   "shorts": true,
+   "views": 2724,
+   "likes": 17,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 3500.5,
+   "multiple": 0.8
+  },
+  {
+   "id": "yRdGVpJSAmY",
+   "title": "찹쌀떡은 왜 안 굳을까 #shorts",
+   "published": "2027-01-01T03:00:06+00:00",
+   "url": "https://www.youtube.com/shorts/yRdGVpJSAmY",
+   "shorts": true,
+   "views": 4841,
+   "likes": 60,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 3500.5,
+   "multiple": 1.4
+  },
   {
    "id": "4kW1kTwG3uk",
    "title": "진짜 쩝쩝박사들 피셜… ‘2027년 외식 업계’ 주요 키워드 모음 / 14F",
    "published": "2026-12-31T09:30:15+00:00",
    "url": "https://www.youtube.com/watch?v=4kW1kTwG3uk",
    "shorts": false,
-   "views": 57022,
-   "likes": 207,
-   "viewsGain": 13731,
+   "views": 99739,
+   "likes": 280,
+   "viewsGain": 42717,
    "isNew": false,
-   "median": 54223,
-   "multiple": 1.1
+   "median": 51036,
+   "multiple": 2.0
   },
   {
    "id": "Ch34HcOjmWY",
@@ -24,12 +63,12 @@
    "published": "2026-12-31T08:53:01+00:00",
    "url": "https://www.youtube.com/watch?v=Ch34HcOjmWY",
    "shorts": false,
-   "views": 12079,
-   "likes": 95,
-   "viewsGain": 2640,
+   "views": 22741,
+   "likes": 140,
+   "viewsGain": 10662,
    "isNew": false,
-   "median": 54223,
-   "multiple": 0.2
+   "median": 51036,
+   "multiple": 0.4
   },
   {
    "id": "BhL0jP5l8JI",
@@ -37,12 +76,12 @@
    "published": "2026-12-31T04:00:38+00:00",
    "url": "https://www.youtube.com/shorts/BhL0jP5l8JI",
    "shorts": true,
-   "views": 3120,
-   "likes": 24,
-   "viewsGain": 248,
+   "views": 4491,
+   "likes": 31,
+   "viewsGain": 1371,
    "isNew": false,
-   "median": 3096.5,
-   "multiple": 1.0
+   "median": 3500.5,
+   "multiple": 1.3
   },
   {
    "id": "zOpPu5B_uog",
@@ -50,12 +89,12 @@
    "published": "2026-12-30T23:00:06+00:00",
    "url": "https://www.youtube.com/shorts/zOpPu5B_uog",
    "shorts": true,
-   "views": 2833,
-   "likes": 28,
-   "viewsGain": 105,
+   "views": 3442,
+   "likes": 34,
+   "viewsGain": 609,
    "isNew": false,
-   "median": 3096.5,
-   "multiple": 0.9
+   "median": 3500.5,
+   "multiple": 1.0
   },
   {
    "id": "9wHcoNvyu7E",
@@ -63,12 +102,12 @@
    "published": "2026-12-30T10:30:16+00:00",
    "url": "https://www.youtube.com/watch?v=9wHcoNvyu7E",
    "shorts": false,
-   "views": 247158,
-   "likes": 1935,
-   "viewsGain": 11763,
+   "views": 274940,
+   "likes": 2081,
+   "viewsGain": 27782,
    "isNew": false,
-   "median": 54223,
-   "multiple": 4.6
+   "median": 51036,
+   "multiple": 5.4
   },
   {
    "id": "NY2tcVa40ac",
@@ -76,12 +115,12 @@
    "published": "2026-12-30T09:56:57+00:00",
    "url": "https://www.youtube.com/watch?v=NY2tcVa40ac",
    "shorts": false,
-   "views": 44657,
-   "likes": 195,
-   "viewsGain": 1114,
+   "views": 51036,
+   "likes": 220,
+   "viewsGain": 6379,
    "isNew": false,
-   "median": 54223,
-   "multiple": 0.8
+   "median": 51036,
+   "multiple": 1.0
   },
   {
    "id": "RD17WPkMt_Y",
@@ -89,12 +128,12 @@
    "published": "2026-12-30T08:30:18+00:00",
    "url": "https://www.youtube.com/watch?v=RD17WPkMt_Y",
    "shorts": false,
-   "views": 34207,
-   "likes": 131,
-   "viewsGain": 4590,
+   "views": 44703,
+   "likes": 141,
+   "viewsGain": 10496,
    "isNew": false,
-   "median": 54223,
-   "multiple": 0.6
+   "median": 51036,
+   "multiple": 0.9
   },
   {
    "id": "5MITpJj1baA",
@@ -102,11 +141,11 @@
    "published": "2026-12-30T03:00:02+00:00",
    "url": "https://www.youtube.com/shorts/5MITpJj1baA",
    "shorts": true,
-   "views": 3073,
+   "views": 3449,
    "likes": 23,
-   "viewsGain": 0,
+   "viewsGain": 376,
    "isNew": false,
-   "median": 3096.5,
+   "median": 3500.5,
    "multiple": 1.0
   },
   {
@@ -115,12 +154,12 @@
    "published": "2026-12-29T23:00:33+00:00",
    "url": "https://www.youtube.com/shorts/obH3xlZ8-cM",
    "shorts": true,
-   "views": 3306,
-   "likes": 29,
-   "viewsGain": 14,
+   "views": 3552,
+   "likes": 33,
+   "viewsGain": 246,
    "isNew": false,
-   "median": 3096.5,
-   "multiple": 1.1
+   "median": 3500.5,
+   "multiple": 1.0
   },
   {
    "id": "zYOVDRqaAZQ",
@@ -128,12 +167,12 @@
    "published": "2026-12-29T22:44:06+00:00",
    "url": "https://www.youtube.com/watch?v=zYOVDRqaAZQ",
    "shorts": false,
-   "views": 597517,
-   "likes": 1714,
-   "viewsGain": 31212,
+   "views": 683655,
+   "likes": 1827,
+   "viewsGain": 86138,
    "isNew": false,
-   "median": 54223,
-   "multiple": 11.0
+   "median": 51036,
+   "multiple": 13.4
   },
   {
    "id": "iYQlUI--iLY",
@@ -141,11 +180,11 @@
    "published": "2026-12-29T09:35:26+00:00",
    "url": "https://www.youtube.com/watch?v=iYQlUI--iLY",
    "shorts": false,
-   "views": 30282,
-   "likes": 152,
-   "viewsGain": 163,
+   "views": 31065,
+   "likes": 158,
+   "viewsGain": 783,
    "isNew": false,
-   "median": 54223,
+   "median": 51036,
    "multiple": 0.6
   },
   {
@@ -154,73 +193,34 @@
    "published": "2026-12-29T09:00:14+00:00",
    "url": "https://www.youtube.com/watch?v=9zxMLC4h0sc",
    "shorts": false,
-   "views": 54223,
-   "likes": 496,
-   "viewsGain": 67,
+   "views": 55072,
+   "likes": 501,
+   "viewsGain": 849,
    "isNew": false,
-   "median": 54223,
-   "multiple": 1.0
-  },
-  {
-   "id": "Ufp85RTlQNc",
-   "title": "반도체 호황이라는데… 왜 내 지갑은 그대로일까? (김광석X김덕진) ㅣ10분 토론",
-   "published": "2026-12-29T08:30:05+00:00",
-   "url": "https://www.youtube.com/watch?v=Ufp85RTlQNc",
-   "shorts": false,
-   "views": 64406,
-   "likes": 146,
-   "viewsGain": 3322,
-   "isNew": false,
-   "median": 54223,
-   "multiple": 1.2
-  },
-  {
-   "id": "WNJ_OfjLpZ8",
-   "title": "진짜 AI 맞아?... GPT 테마 뒤에 숨은 ‘가짜 AI’ 정체 / 14F",
-   "published": "2026-12-28T09:30:22+00:00",
-   "url": "https://www.youtube.com/watch?v=WNJ_OfjLpZ8",
-   "shorts": false,
-   "views": 43607,
-   "likes": 196,
-   "viewsGain": 124,
-   "isNew": false,
-   "median": 54223,
-   "multiple": 0.8
-  },
-  {
-   "id": "6txyN9newJo",
-   "title": "한정선 매각 3,000억 거론되는 시점에 해보는 찹쌀떡 이름 정리🥄ㅣ돈슐랭 / 14F",
-   "published": "2026-12-28T09:00:00+00:00",
-   "url": "https://www.youtube.com/watch?v=6txyN9newJo",
-   "shorts": false,
-   "views": 196563,
-   "likes": 876,
-   "viewsGain": 736,
-   "isNew": false,
-   "median": 54223,
-   "multiple": 3.6
+   "median": 51036,
+   "multiple": 1.1
   }
  ],
  "viral": [
   {
    "title": "4시간짜리 연예대상 야무지게 압축해 왔습니다 | MBC 연예대상 16분 요약 / 14F",
    "url": "https://www.youtube.com/watch?v=zYOVDRqaAZQ",
-   "views": 597517,
-   "multiple": 11.0,
+   "views": 683655,
+   "multiple": 13.4,
    "shorts": false
   },
   {
    "title": "빈 병은 거짓말하지 않는다! 위스키 유튜버가 올해 진짜 바닥낸 술은? (2026 바틀 처형식) | 주락이월드 / 14F",
    "url": "https://www.youtube.com/watch?v=9wHcoNvyu7E",
-   "views": 247158,
-   "multiple": 4.6,
+   "views": 274940,
+   "multiple": 5.4,
    "shorts": false
   },
   {
-   "title": "한정선 매각 3,000억 거론되는 시점에 해보는 찹쌀떡 이름 정리🥄ㅣ돈슐랭 / 14F",
-   "url": "https://www.youtube.com/watch?v=6txyN9newJo",
-   "views": 196563,
-   "multiple": 3.6,
+   "title": "진짜 쩝쩝박사들 피셜… ‘2027년 외식 업계’ 주요 키워드 모음 / 14F",
+   "url": "https://www.youtube.com/watch?v=4kW1kTwG3uk",
+   "views": 99739,
+   "multiple": 2.0,
    "shorts": false
   }
  ]

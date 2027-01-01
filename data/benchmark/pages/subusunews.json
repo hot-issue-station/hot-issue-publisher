@@ -1,9 +1,33 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2027-01-01T12:30+09:00",
+ "checkedAt": "2027-01-01T22:28+09:00",
  "subscribers": "146만",
  "videos": [
+  {
+   "id": "7HMRqBafYM4",
+   "title": "버스 뒤에 매달려 목숨 건 무임승차 #버스 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "rHax12pe9jU",
+   "title": "자본주의가 드디어 내 쓰레기까지 해결해 줌. #분리배출 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
+  {
+   "id": "rR3IJ-hFwPk",
+   "title": "무안공항 참사 2년, 여전히 멈춰 있는 진상 규명 #무안공항 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "DY9KEAkRn8Q",
    "title": "피자스쿨은 여기서 이런 선택을 해버려 #피자 #shorts #스브스뉴스",
@@ -295,30 +319,6 @@
   {
    "id": "jDV28ItjFA8",
    "title": "늙크크들은 절대 이해 못 하는 ‘이’ 소개팅",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "O9G-do6TBr4",
-   "title": "산타가 산타가 아님 #크리스마스 #shorts #스브스뉴스",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "aU95pODdo7M",
-   "title": "메리 크리스마스! #크리스마스 #shorts #스브스뉴스",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "HGkBhkO3-aw",
-   "title": "돈이 있어야 낭만도 가능한 거임?",
    "views": null,
    "viewsText": "",
    "published": "",

@@ -1,9 +1,17 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2027-01-01T12:30+09:00",
+ "checkedAt": "2027-01-01T22:28+09:00",
  "subscribers": "545만",
  "videos": [
+  {
+   "id": "QKEAKueILZE",
+   "title": "'이 에너지는 우리 공연장 아니고는 볼 수 없겠구나' / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "pY3cfJl0aD0",
    "title": "AI '딸깍'으로 4억 #shorts / YTN",
@@ -311,14 +319,6 @@
   {
    "id": "0TNTHcly648",
    "title": "AI: 나 교체하면 네 비밀 다 말해 버릴 거야 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "f1S1Xa6NXx8",
-   "title": "\"12시간 동안 턱걸이 5천개\" #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",

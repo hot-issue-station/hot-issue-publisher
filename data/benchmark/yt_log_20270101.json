@@ -377,5 +377,165 @@
   "key": "storyk",
   "ok": false,
   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2027-01-01T22:28+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [
+   "3nLiiTVMgOk",
+   "sjB1AVyO1jo",
+   "yRdGVpJSAmY"
+  ],
+  "top": [
+   {
+    "id": "zYOVDRqaAZQ",
+    "title": "4시간짜리 연예대상 야무지게 압축해 왔습니다 | MBC 연예대상 16분 요약 / 14F",
+    "views": 683655,
+    "gain": 86138
+   },
+   {
+    "id": "4kW1kTwG3uk",
+    "title": "진짜 쩝쩝박사들 피셜… ‘2027년 외식 업계’ 주요 키워드 모음 / 14F",
+    "views": 99739,
+    "gain": 42717
+   },
+   {
+    "id": "9wHcoNvyu7E",
+    "title": "빈 병은 거짓말하지 않는다! 위스키 유튜버가 올해 진짜 바닥낸 술은? (2026 바틀 처형식) | 주락이월드 / 14F",
+    "views": 274940,
+    "gain": 27782
+   }
+  ]
+ },
+ {
+  "at": "2027-01-01T22:28+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "HVumFeDz9iQ",
+    "title": "[시즌2 마지막 화] 친누나가 유명 작가면 생기는 일ㅣ우리 사이엔 편지가 있다2 EP.16 이찬희",
+    "views": 61613,
+    "gain": 190
+   },
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 36005,
+    "gain": 33
+   },
+   {
+    "id": "-PHLEpuwB3U",
+    "title": "운문형 인간이 가지고 있는 특징",
+    "views": 6491,
+    "gain": 24
+   }
+  ]
+ },
+ {
+  "at": "2027-01-01T22:28+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2027-01-01T22:28+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [
+   "4t6NAXs71tg"
+  ],
+  "top": [
+   {
+    "id": "JKaNIVcR0WQ",
+    "title": "2027년 코스피의 운세",
+    "views": 141474,
+    "gain": 61450
+   },
+   {
+    "id": "UssKrOA5G7g",
+    "title": "코스피가 다시 부활하려면",
+    "views": 491815,
+    "gain": 54378
+   },
+   {
+    "id": "yfPLeRt6NKw",
+    "title": "대주주 1주 = 소액주주 1주",
+    "views": 188574,
+    "gain": 28741
+   }
+  ]
+ },
+ {
+  "at": "2027-01-01T22:28+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "SzVwGMszLB0",
+   "6mM9W1iS5hs",
+   "TFQtvPjTdJ0",
+   "36Qs0etHIPA",
+   "DVBN7NcTE48",
+   "23uAGbM7gfs",
+   "90wLCJUEI2w",
+   "jweJXAWssWs",
+   "d9AQ9315ZCk",
+   "OEgZXV36A0g",
+   "FuCJ9skcUA4",
+   "CS8CiHEihQc",
+   "E99Kt314Dd0",
+   "DYCnVaqnDus"
+  ],
+  "top": [
+   {
+    "id": "t3SRTvWuw7U",
+    "title": "\"쿠바 난민들이 바다 건너 미국으로\"…걷잡을 수 없는 트럼프발 '후폭풍' [에디터픽] / YTN",
+    "views": 48842,
+    "gain": 33690
+   },
+   {
+    "id": "FuCJ9skcUA4",
+    "title": "푸틴 마음 돌렸나 '추가 합의'…러우 전쟁, 새해 휴전 첫날 벌어진 '기적' [에디터픽] / YTN",
+    "views": 233026,
+    "gain": null
+   },
+   {
+    "id": "6mM9W1iS5hs",
+    "title": "\"미국 중재에 감사하다\"…러우 전쟁, 새해 휴전 첫날 또다시 '깜짝 합의' [이슈픽] / YTN",
+    "views": 9053,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2027-01-01T22:28+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [
+   "wC9XX1ACUO0"
+  ],
+  "top": [
+   {
+    "id": "bLp_i6U9lTg",
+    "title": "김민수 멀티골 영국 전국 언론들 극찬 세례 - 레인저스 우승을 이끌 미친 재능이란 평판",
+    "views": 64732,
+    "gain": 14648
+   },
+   {
+    "id": "vMHgJWOpxsw",
+    "title": "김민수 멀티골 역대급 현지 반응 - 지난 20년간 레인저스 선수 중 최고이자 현재 리그 최고",
+    "views": 134142,
+    "gain": 12215
+   },
+   {
+    "id": "ADEDh00y3Hg",
+    "title": "김민수 감독 놀라운 신뢰가 감동인 이유 - 오직 레인저스를 꿈꿨던 아빠와 아들 그리고",
+    "views": 77709,
+    "gain": 7786
+   }
+  ]
  }
 ]
