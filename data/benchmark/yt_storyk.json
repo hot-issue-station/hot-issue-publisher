@@ -3,20 +3,33 @@
  "name": "스토리K (손흥민 레전드 비교 특집 벤치마킹, 10/31)",
  "channel": "https://www.youtube.com/@story_k",
  "channelId": "UCqzNZeBt0546jG-vDlAQlZg",
- "checkedAt": "2027-01-02T05:27+09:00",
+ "checkedAt": "2027-01-02T20:59+09:00",
  "videos": [
+  {
+   "id": "qnN1ekpui0k",
+   "title": "엄지성 7경기 6골 유럽 팬들 미친 반응 - 스완지 에이스를 넘어 리그 최고 선수라는 열광",
+   "published": "2027-01-02T09:14:44+00:00",
+   "url": "https://www.youtube.com/watch?v=qnN1ekpui0k",
+   "shorts": false,
+   "views": 8184,
+   "likes": 391,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 71806,
+   "multiple": 0.1
+  },
   {
    "id": "wC9XX1ACUO0",
    "title": "김민수 향한 레인저스 팬덤 압도적인 화력 - 전 세계 300만 서포터 보유한 놀라운 규모",
    "published": "2027-01-01T10:10:34+00:00",
    "url": "https://www.youtube.com/watch?v=wC9XX1ACUO0",
    "shorts": false,
-   "views": 58930,
-   "likes": 1148,
-   "viewsGain": 5024,
+   "views": 72895,
+   "likes": 1337,
+   "viewsGain": 13965,
    "isNew": false,
-   "median": 71603,
-   "multiple": 0.8
+   "median": 71806,
+   "multiple": 1.0
   },
   {
    "id": "bLp_i6U9lTg",
@@ -24,11 +37,11 @@
    "published": "2026-12-31T10:05:08+00:00",
    "url": "https://www.youtube.com/watch?v=bLp_i6U9lTg",
    "shorts": false,
-   "views": 65065,
-   "likes": 1185,
-   "viewsGain": 144,
+   "views": 65924,
+   "likes": 1202,
+   "viewsGain": 859,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 0.9
   },
   {
@@ -37,11 +50,11 @@
    "published": "2026-12-30T23:05:39+00:00",
    "url": "https://www.youtube.com/watch?v=vMHgJWOpxsw",
    "shorts": false,
-   "views": 135057,
-   "likes": 2209,
-   "viewsGain": 270,
+   "views": 136994,
+   "likes": 2222,
+   "viewsGain": 1937,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 1.9
   },
   {
@@ -50,11 +63,11 @@
    "published": "2026-12-29T23:42:22+00:00",
    "url": "https://www.youtube.com/watch?v=otXBKA667z4",
    "shorts": false,
-   "views": 46839,
-   "likes": 743,
-   "viewsGain": 274,
+   "views": 47671,
+   "likes": 747,
+   "viewsGain": 832,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 0.7
   },
   {
@@ -63,11 +76,11 @@
    "published": "2026-12-29T09:35:38+00:00",
    "url": "https://www.youtube.com/watch?v=d0GGwj29StM",
    "shorts": false,
-   "views": 37048,
-   "likes": 857,
-   "viewsGain": 0,
+   "views": 37608,
+   "likes": 861,
+   "viewsGain": 560,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 0.5
   },
   {
@@ -76,11 +89,11 @@
    "published": "2026-12-28T10:18:10+00:00",
    "url": "https://www.youtube.com/watch?v=ADEDh00y3Hg",
    "shorts": false,
-   "views": 78724,
-   "likes": 1168,
-   "viewsGain": 297,
+   "views": 82508,
+   "likes": 1190,
+   "viewsGain": 3784,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 1.1
   },
   {
@@ -89,11 +102,11 @@
    "published": "2026-12-27T09:17:21+00:00",
    "url": "https://www.youtube.com/watch?v=kvq7ePLZPeo",
    "shorts": false,
-   "views": 62671,
+   "views": 62787,
    "likes": 1138,
-   "viewsGain": 18,
+   "viewsGain": 116,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 0.9
   },
   {
@@ -102,11 +115,11 @@
    "published": "2026-12-26T08:49:18+00:00",
    "url": "https://www.youtube.com/watch?v=UVfbvqsLv8g",
    "shorts": false,
-   "views": 76309,
-   "likes": 1077,
-   "viewsGain": 154,
+   "views": 77305,
+   "likes": 1081,
+   "viewsGain": 996,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 1.1
   },
   {
@@ -115,11 +128,11 @@
    "published": "2026-12-25T10:25:35+00:00",
    "url": "https://www.youtube.com/watch?v=OblETbaK1GE",
    "shorts": false,
-   "views": 71603,
+   "views": 71806,
    "likes": 1352,
-   "viewsGain": 10,
+   "viewsGain": 203,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 1.0
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-12-24T10:23:01+00:00",
    "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
    "shorts": false,
-   "views": 257100,
-   "likes": 1533,
-   "viewsGain": 208,
+   "views": 259022,
+   "likes": 1540,
+   "viewsGain": 1922,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 3.6
   },
   {
@@ -141,11 +154,11 @@
    "published": "2026-12-23T10:09:55+00:00",
    "url": "https://www.youtube.com/watch?v=3mqjze-UVq0",
    "shorts": false,
-   "views": 37358,
+   "views": 37409,
    "likes": 722,
-   "viewsGain": 38,
+   "viewsGain": 51,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 0.5
   },
   {
@@ -154,12 +167,12 @@
    "published": "2026-12-22T09:53:26+00:00",
    "url": "https://www.youtube.com/watch?v=r7Oz6pb-rzs",
    "shorts": false,
-   "views": 145267,
-   "likes": 1783,
-   "viewsGain": 192,
+   "views": 147841,
+   "likes": 1803,
+   "viewsGain": 2574,
    "isNew": false,
-   "median": 71603,
-   "multiple": 2.0
+   "median": 71806,
+   "multiple": 2.1
   },
   {
    "id": "OCjNAmMWUNc",
@@ -167,11 +180,11 @@
    "published": "2026-12-20T23:17:34+00:00",
    "url": "https://www.youtube.com/watch?v=OCjNAmMWUNc",
    "shorts": false,
-   "views": 128687,
-   "likes": 2056,
-   "viewsGain": 25,
+   "views": 129005,
+   "likes": 2057,
+   "viewsGain": 318,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 1.8
   },
   {
@@ -180,40 +193,27 @@
    "published": "2026-12-19T23:18:19+00:00",
    "url": "https://www.youtube.com/watch?v=wNXoMeXCUnE",
    "shorts": false,
-   "views": 35140,
-   "likes": 641,
-   "viewsGain": 44,
+   "views": 35329,
+   "likes": 642,
+   "viewsGain": 189,
    "isNew": false,
-   "median": 71603,
+   "median": 71806,
    "multiple": 0.5
-  },
-  {
-   "id": "gwj08v1CWug",
-   "title": "김민수 치솟는 가치 영국 기자 반응 - 레인저스의 신입생에서 유럽의 폭격기가 되는 여정",
-   "published": "2026-12-19T10:24:29+00:00",
-   "url": "https://www.youtube.com/watch?v=gwj08v1CWug",
-   "shorts": false,
-   "views": 130963,
-   "likes": 1292,
-   "viewsGain": 193,
-   "isNew": false,
-   "median": 71603,
-   "multiple": 1.8
   }
  ],
  "viral": [
   {
    "title": "손흥민 광신도 캐러거는 영국 최고의 독설가 - 다른 팀 선수가 아니라 토트넘 레전드로 존중",
    "url": "https://www.youtube.com/watch?v=I8zH4EEINNo",
-   "views": 257100,
+   "views": 259022,
    "multiple": 3.6,
    "shorts": false
   },
   {
    "title": "김민수 득점과 인성에 현지 반응 상상 초월인 이유 - 레인저스의 역사적인 시즌을 꿈꾸는 에이스",
    "url": "https://www.youtube.com/watch?v=r7Oz6pb-rzs",
-   "views": 145267,
-   "multiple": 2.0,
+   "views": 147841,
+   "multiple": 2.1,
    "shorts": false
   }
  ]

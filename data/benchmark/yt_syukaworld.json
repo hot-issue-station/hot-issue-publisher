@@ -3,20 +3,33 @@
  "name": "슈카월드",
  "channel": "https://www.youtube.com/@syukaworld",
  "channelId": "UCJo6G1u0e_-wS-JQn3T-zEw",
- "checkedAt": "2027-01-02T05:27+09:00",
+ "checkedAt": "2027-01-02T20:59+09:00",
  "videos": [
+  {
+   "id": "ZtnqJ2uNTWQ",
+   "title": "너네 많이 컸다?",
+   "published": "2027-01-02T09:00:26+00:00",
+   "url": "https://www.youtube.com/watch?v=ZtnqJ2uNTWQ",
+   "shorts": false,
+   "views": 32302,
+   "likes": 576,
+   "viewsGain": null,
+   "isNew": true,
+   "median": 122197,
+   "multiple": 0.3
+  },
   {
    "id": "4t6NAXs71tg",
    "title": "오늘 무슨날인지 알지?",
    "published": "2027-01-01T08:00:23+00:00",
    "url": "https://www.youtube.com/shorts/4t6NAXs71tg",
    "shorts": true,
-   "views": 173325,
-   "likes": 2255,
-   "viewsGain": 8409,
+   "views": 201545,
+   "likes": 2627,
+   "viewsGain": 28220,
    "isNew": false,
-   "median": 173325,
-   "multiple": 1.0
+   "median": 168711.0,
+   "multiple": 1.2
   },
   {
    "id": "JKaNIVcR0WQ",
@@ -24,12 +37,12 @@
    "published": "2026-12-31T09:00:22+00:00",
    "url": "https://www.youtube.com/watch?v=JKaNIVcR0WQ",
    "shorts": false,
-   "views": 150946,
-   "likes": 896,
-   "viewsGain": 1843,
+   "views": 166744,
+   "likes": 977,
+   "viewsGain": 15798,
    "isNew": false,
-   "median": 135914.5,
-   "multiple": 1.1
+   "median": 122197,
+   "multiple": 1.4
   },
   {
    "id": "uFIzuaRs9xY",
@@ -37,11 +50,11 @@
    "published": "2026-12-31T08:00:09+00:00",
    "url": "https://www.youtube.com/shorts/uFIzuaRs9xY",
    "shorts": true,
-   "views": 70364,
-   "likes": 641,
-   "viewsGain": 389,
+   "views": 74039,
+   "likes": 681,
+   "viewsGain": 3675,
    "isNew": false,
-   "median": 173325,
+   "median": 168711.0,
    "multiple": 0.4
   },
   {
@@ -50,12 +63,12 @@
    "published": "2026-12-31T06:18:11+00:00",
    "url": "https://www.youtube.com/watch?v=HASUpqox4kk",
    "shorts": false,
-   "views": 120883,
-   "likes": 1079,
-   "viewsGain": 218,
+   "views": 122197,
+   "likes": 1087,
+   "viewsGain": 1314,
    "isNew": false,
-   "median": 135914.5,
-   "multiple": 0.9
+   "median": 122197,
+   "multiple": 1.0
   },
   {
    "id": "HQkmSfuNd4E",
@@ -63,12 +76,12 @@
    "published": "2026-12-31T02:48:43+00:00",
    "url": "https://www.youtube.com/shorts/HQkmSfuNd4E",
    "shorts": true,
-   "views": 102150,
-   "likes": 754,
-   "viewsGain": 1683,
+   "views": 113277,
+   "likes": 843,
+   "viewsGain": 11127,
    "isNew": false,
-   "median": 173325,
-   "multiple": 0.6
+   "median": 168711.0,
+   "multiple": 0.7
   },
   {
    "id": "UssKrOA5G7g",
@@ -76,12 +89,12 @@
    "published": "2026-12-30T09:00:21+00:00",
    "url": "https://www.youtube.com/watch?v=UssKrOA5G7g",
    "shorts": false,
-   "views": 501373,
-   "likes": 2426,
-   "viewsGain": 2305,
+   "views": 526759,
+   "likes": 2520,
+   "viewsGain": 25386,
    "isNew": false,
-   "median": 135914.5,
-   "multiple": 3.7
+   "median": 122197,
+   "multiple": 4.3
   },
   {
    "id": "yfPLeRt6NKw",
@@ -89,12 +102,12 @@
    "published": "2026-12-30T08:00:39+00:00",
    "url": "https://www.youtube.com/shorts/yfPLeRt6NKw",
    "shorts": true,
-   "views": 201707,
-   "likes": 2004,
-   "viewsGain": 3215,
+   "views": 221127,
+   "likes": 2182,
+   "viewsGain": 19420,
    "isNew": false,
-   "median": 173325,
-   "multiple": 1.2
+   "median": 168711.0,
+   "multiple": 1.3
   },
   {
    "id": "20R9PK3OZ0Y",
@@ -102,12 +115,12 @@
    "published": "2026-12-30T06:44:35+00:00",
    "url": "https://www.youtube.com/watch?v=20R9PK3OZ0Y",
    "shorts": false,
-   "views": 96814,
-   "likes": 672,
-   "viewsGain": -147,
+   "views": 97064,
+   "likes": 673,
+   "viewsGain": 250,
    "isNew": false,
-   "median": 135914.5,
-   "multiple": 0.7
+   "median": 122197,
+   "multiple": 0.8
   },
   {
    "id": "HjdHBNm5fe4",
@@ -115,11 +128,11 @@
    "published": "2026-12-30T03:00:01+00:00",
    "url": "https://www.youtube.com/shorts/HjdHBNm5fe4",
    "shorts": true,
-   "views": 87688,
-   "likes": 658,
-   "viewsGain": 267,
+   "views": 89947,
+   "likes": 674,
+   "viewsGain": 2259,
    "isNew": false,
-   "median": 173325,
+   "median": 168711.0,
    "multiple": 0.5
   },
   {
@@ -128,11 +141,11 @@
    "published": "2026-12-29T07:55:05+00:00",
    "url": "https://www.youtube.com/shorts/-YBxxZSWw68",
    "shorts": true,
-   "views": 201127,
-   "likes": 1010,
-   "viewsGain": 912,
+   "views": 205741,
+   "likes": 1025,
+   "viewsGain": 4614,
    "isNew": false,
-   "median": 173325,
+   "median": 168711.0,
    "multiple": 1.2
   },
   {
@@ -141,12 +154,12 @@
    "published": "2026-12-29T06:48:12+00:00",
    "url": "https://www.youtube.com/watch?v=rY6dFLL_seU",
    "shorts": false,
-   "views": 99457,
+   "views": 99631,
    "likes": 730,
-   "viewsGain": 83,
+   "viewsGain": 174,
    "isNew": false,
-   "median": 135914.5,
-   "multiple": 0.7
+   "median": 122197,
+   "multiple": 0.8
   },
   {
    "id": "nj37kUh2XR0",
@@ -154,11 +167,11 @@
    "published": "2026-12-28T08:00:18+00:00",
    "url": "https://www.youtube.com/shorts/nj37kUh2XR0",
    "shorts": true,
-   "views": 133003,
-   "likes": 1472,
-   "viewsGain": 548,
+   "views": 135877,
+   "likes": 1502,
+   "viewsGain": 2874,
    "isNew": false,
-   "median": 173325,
+   "median": 168711.0,
    "multiple": 0.8
   },
   {
@@ -167,12 +180,12 @@
    "published": "2026-12-26T09:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=qkhqxY8GHXA",
    "shorts": false,
-   "views": 283714,
-   "likes": 2060,
-   "viewsGain": 338,
+   "views": 286131,
+   "likes": 2069,
+   "viewsGain": 2417,
    "isNew": false,
-   "median": 135914.5,
-   "multiple": 2.1
+   "median": 122197,
+   "multiple": 2.3
   },
   {
    "id": "pqq8pvb1WOg",
@@ -180,40 +193,27 @@
    "published": "2026-12-26T08:00:36+00:00",
    "url": "https://www.youtube.com/shorts/pqq8pvb1WOg",
    "shorts": true,
-   "views": 284237,
-   "likes": 1952,
-   "viewsGain": 322,
+   "views": 288940,
+   "likes": 1979,
+   "viewsGain": 4703,
    "isNew": false,
-   "median": 173325,
-   "multiple": 1.6
-  },
-  {
-   "id": "7E7MLpAIIxk",
-   "title": "난 여기서 산을 타는 선택을 해버려",
-   "published": "2026-12-26T03:00:28+00:00",
-   "url": "https://www.youtube.com/shorts/7E7MLpAIIxk",
-   "shorts": true,
-   "views": 280032,
-   "likes": 2602,
-   "viewsGain": 166,
-   "isNew": false,
-   "median": 173325,
-   "multiple": 1.6
+   "median": 168711.0,
+   "multiple": 1.7
   }
  ],
  "viral": [
   {
    "title": "코스피가 다시 부활하려면",
    "url": "https://www.youtube.com/watch?v=UssKrOA5G7g",
-   "views": 501373,
-   "multiple": 3.7,
+   "views": 526759,
+   "multiple": 4.3,
    "shorts": false
   },
   {
    "title": "산타 카리나 차렷",
    "url": "https://www.youtube.com/watch?v=qkhqxY8GHXA",
-   "views": 283714,
-   "multiple": 2.1,
+   "views": 286131,
+   "multiple": 2.3,
    "shorts": false
   }
  ]

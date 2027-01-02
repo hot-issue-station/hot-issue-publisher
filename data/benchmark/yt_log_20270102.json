@@ -372,5 +372,162 @@
   "key": "storyk",
   "ok": false,
   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
+ {
+  "at": "2027-01-02T20:59+09:00",
+  "key": "14f",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "3nLiiTVMgOk",
+    "title": "해인사는 왜 100년 걸린다는 대장경을 다시 새기려 할까? / 14F",
+    "views": 86070,
+    "gain": 34108
+   },
+   {
+    "id": "4kW1kTwG3uk",
+    "title": "진짜 쩝쩝박사들 피셜… ‘2027년 외식 업계’ 주요 키워드 모음 / 14F",
+    "views": 126471,
+    "gain": 17623
+   },
+   {
+    "id": "9wHcoNvyu7E",
+    "title": "빈 병은 거짓말하지 않는다! 위스키 유튜버가 올해 진짜 바닥낸 술은? (2026 바틀 처형식) | 주락이월드 / 14F",
+    "views": 298422,
+    "gain": 13579
+   }
+  ]
+ },
+ {
+  "at": "2027-01-02T20:59+09:00",
+  "key": "subusunews",
+  "ok": true,
+  "new": [],
+  "top": [
+   {
+    "id": "HVumFeDz9iQ",
+    "title": "[시즌2 마지막 화] 친누나가 유명 작가면 생기는 일ㅣ우리 사이엔 편지가 있다2 EP.16 이찬희",
+    "views": 61851,
+    "gain": 131
+   },
+   {
+    "id": "Zdd65jcL2yE",
+    "title": "할아버지, 사랑해요",
+    "views": 36088,
+    "gain": 32
+   },
+   {
+    "id": "-PHLEpuwB3U",
+    "title": "운문형 인간이 가지고 있는 특징",
+    "views": 6525,
+    "gain": 20
+   }
+  ]
+ },
+ {
+  "at": "2027-01-02T20:59+09:00",
+  "key": "vstudio",
+  "ok": true,
+  "new": [],
+  "top": []
+ },
+ {
+  "at": "2027-01-02T20:59+09:00",
+  "key": "syukaworld",
+  "ok": true,
+  "new": [
+   "ZtnqJ2uNTWQ"
+  ],
+  "top": [
+   {
+    "id": "4t6NAXs71tg",
+    "title": "오늘 무슨날인지 알지?",
+    "views": 201545,
+    "gain": 28220
+   },
+   {
+    "id": "UssKrOA5G7g",
+    "title": "코스피가 다시 부활하려면",
+    "views": 526759,
+    "gain": 25386
+   },
+   {
+    "id": "yfPLeRt6NKw",
+    "title": "대주주 1주 = 소액주주 1주",
+    "views": 221127,
+    "gain": 19420
+   }
+  ]
+ },
+ {
+  "at": "2027-01-02T20:59+09:00",
+  "key": "ytn",
+  "ok": true,
+  "new": [
+   "9odyu2PukWg",
+   "zGMfUlwhpfY",
+   "qUENH1sgoKk",
+   "L-zdreig2D8",
+   "XQ2Wj1XurCM",
+   "UitfMvTZG7c",
+   "pCkhko0aGTQ",
+   "xfF8KIBfjuA",
+   "jfLzGDkJfB0",
+   "NWiQ7qsR3_A",
+   "txqePj-Vokc",
+   "bWyd-i92Mmc",
+   "MWWzNSLiAN0",
+   "Ul28ODL0CFU",
+   "XbmZTXd-tNY"
+  ],
+  "top": [
+   {
+    "id": "txqePj-Vokc",
+    "title": "\"시신 확인해야\" 트럼프 입 열었다...모즈타바 생사 촉각 [자막뉴스] / YTN",
+    "views": 28153,
+    "gain": null
+   },
+   {
+    "id": "zGMfUlwhpfY",
+    "title": "이란, 중동 전역에 보복 공격...원유 선적 차단 선언  / YTN",
+    "views": 13001,
+    "gain": null
+   },
+   {
+    "id": "jfLzGDkJfB0",
+    "title": "'제2의 참수 작전'...트럼프 \"사망 여부 48시간 내 확인\" / YTN",
+    "views": 8737,
+    "gain": null
+   }
+  ]
+ },
+ {
+  "at": "2027-01-02T20:59+09:00",
+  "key": "storyk",
+  "ok": true,
+  "new": [
+   "qnN1ekpui0k"
+  ],
+  "top": [
+   {
+    "id": "wC9XX1ACUO0",
+    "title": "김민수 향한 레인저스 팬덤 압도적인 화력 - 전 세계 300만 서포터 보유한 놀라운 규모",
+    "views": 72895,
+    "gain": 13965
+   },
+   {
+    "id": "ADEDh00y3Hg",
+    "title": "김민수 감독 놀라운 신뢰가 감동인 이유 - 오직 레인저스를 꿈꿨던 아빠와 아들 그리고",
+    "views": 82508,
+    "gain": 3784
+   },
+   {
+    "id": "r7Oz6pb-rzs",
+    "title": "김민수 득점과 인성에 현지 반응 상상 초월인 이유 - 레인저스의 역사적인 시즌을 꿈꾸는 에이스",
+    "views": 147841,
+    "gain": 2574
+   }
+  ]
  }
 ]
