@@ -1,9 +1,17 @@
 {
  "name": "스브스뉴스 (SBS)",
  "channel": "https://www.youtube.com/@subusunews",
- "checkedAt": "2027-01-02T05:26+09:00",
+ "checkedAt": "2027-01-02T12:05+09:00",
  "subscribers": "146만",
  "videos": [
+  {
+   "id": "Vd9j9feIwCs",
+   "title": "2030에게 직접 물어봄 #분리배출 #shorts #스브스뉴스",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "7HMRqBafYM4",
    "title": "버스 뒤에 매달려 목숨 건 무임승차 #버스 #shorts #스브스뉴스",
@@ -311,14 +319,6 @@
   {
    "id": "NSFqzPgU5k4",
    "title": "연애 사주를 다 같이 보면 안 되는 이유",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "jDV28ItjFA8",
-   "title": "늙크크들은 절대 이해 못 하는 ‘이’ 소개팅",
    "views": null,
    "viewsText": "",
    "published": "",

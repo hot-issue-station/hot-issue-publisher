@@ -1,9 +1,17 @@
 {
  "name": "YTN",
  "channel": "https://www.youtube.com/@ytnnews24",
- "checkedAt": "2027-01-02T05:26+09:00",
+ "checkedAt": "2027-01-02T12:05+09:00",
  "subscribers": "545만",
  "videos": [
+  {
+   "id": "qpnf2HCZNic",
+   "title": "요즘 안과 수준...ㄷㄷ #shorts / YTN",
+   "views": null,
+   "viewsText": "",
+   "published": "",
+   "kind": "short"
+  },
   {
    "id": "QKEAKueILZE",
    "title": "'이 에너지는 우리 공연장 아니고는 볼 수 없겠구나' / YTN",
@@ -311,14 +319,6 @@
   {
    "id": "ApeAwg1nnZw",
    "title": "뽑기왕의 비법 #shorts / YTN",
-   "views": null,
-   "viewsText": "",
-   "published": "",
-   "kind": "short"
-  },
-  {
-   "id": "0TNTHcly648",
-   "title": "AI: 나 교체하면 네 비밀 다 말해 버릴 거야 #shorts / YTN",
    "views": null,
    "viewsText": "",
    "published": "",
